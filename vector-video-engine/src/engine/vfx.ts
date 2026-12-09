@@ -2,6 +2,10 @@ import type { SceneSpec } from '../types/storyboard';
 import { clamp, easeOutCubic, lerp, mulberry32 } from './math';
 import { drawHermitEnvironment, drawHermitVfx } from './hermitWorld';
 import { drawKelThuzadEnvironment, drawKelThuzadVfx } from './kelthuzadWorld';
+import {
+  drawPatientPsychologistEnvironment,
+  drawPatientPsychologistVfx,
+} from './patientPsychologistWorld';
 
 export function drawEnvironment(
   ctx: CanvasRenderingContext2D,
@@ -35,6 +39,9 @@ export function drawEnvironment(
     return;
   }
   if (drawKelThuzadEnvironment(ctx, scene, width, height, localFrame)) {
+    return;
+  }
+  if (drawPatientPsychologistEnvironment(ctx, scene, width, height, localFrame)) {
     return;
   }
 
@@ -763,7 +770,12 @@ export function drawVfxLayer(
   localFrame: number
 ): void {
   const accent = scene.theme.accentGlow;
+  const isEditorial =
+    scene.subtitleLayout === 'editorialLeft' || scene.subtitleLayout === 'diegeticCenter';
   const impactFrame = scene.subtitle.impactFrame ?? scene.startFrame + 30;
+  const shouldFlashImpact = !isEditorial || scene.subtitle.impactFrame !== undefined;
+
+  drawPatientPsychologistVfx(ctx, scene, width, height, frame, localFrame);
 
   for (const fx of scene.vfx) {
     if (drawHermitVfx(ctx, scene, width, height, frame, localFrame, fx)) {
@@ -1414,8 +1426,8 @@ export function drawVfxLayer(
   }
 
   // Impact flash frame
-  if (frame === impactFrame || frame === impactFrame + 1) {
-    ctx.fillStyle = 'rgba(255,255,255,0.45)';
+  if (shouldFlashImpact && (frame === impactFrame || frame === impactFrame + 1)) {
+    ctx.fillStyle = isEditorial ? 'rgba(255,250,240,0.22)' : 'rgba(255,255,255,0.45)';
     ctx.fillRect(0, 0, width, height);
   }
 }

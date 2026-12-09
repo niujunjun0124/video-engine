@@ -11,7 +11,7 @@ export interface PosterCoverProps {
   quote?: string;
   accent?: string;
   rimLight?: string;
-  fxStyle?: 'electric' | 'ember' | 'frost' | 'none';
+  fxStyle?: 'electric' | 'ember' | 'frost' | 'empathy' | 'none';
   actors?: ActorSpec[];
 }
 
@@ -264,6 +264,39 @@ export const PosterCover: React.FC<PosterCoverProps> = ({
         ctx.beginPath();
         ctx.arc(ex, ey, r, 0, Math.PI * 2);
         ctx.fill();
+        ctx.restore();
+      }
+    } else if (fxStyle === 'empathy') {
+      // Golden Empathy Silk Thread + Concentric Whistle Ripples connecting Ada & Emil
+      if (fakeScene.actors.length >= 2) {
+        const a0 = fakeScene.actors[0];
+        const a1 = fakeScene.actors[1];
+        const ax = a0.x + 60;
+        const ay = a0.y - 230 * (a0.scale ?? 1) * 0.52;
+        const bx = a1.x - 60;
+        const by = a1.y - 230 * (a1.scale ?? 1) * 0.52;
+        const mx = (ax + bx) * 0.5;
+        const my = (ay + by) * 0.5 - 55;
+        ctx.save();
+        ctx.globalCompositeOperation = 'lighter';
+        // Outer concentric golden soundwave rings around Ada's whistle
+        for (const r of [65, 118, 175]) {
+          ctx.strokeStyle = 'rgba(255, 214, 112, 0.28)';
+          ctx.lineWidth = 2.5;
+          ctx.beginPath();
+          ctx.arc(ax, ay - 45, r, 0, Math.PI * 2);
+          ctx.stroke();
+        }
+        // Golden Empathy ribbon
+        ctx.strokeStyle = 'rgba(255, 206, 98, 0.42)';
+        ctx.lineWidth = 14;
+        ctx.beginPath();
+        ctx.moveTo(ax, ay);
+        ctx.quadraticCurveTo(mx, my, bx, by);
+        ctx.stroke();
+        ctx.strokeStyle = '#fff9e6';
+        ctx.lineWidth = 3.5;
+        ctx.stroke();
         ctx.restore();
       }
     }

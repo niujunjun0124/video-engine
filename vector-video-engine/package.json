@@ -4,7 +4,7 @@
   "description": "Data-driven 2D cel-shaded vector motion graphics video engine for Remotion + HTML5 Canvas",
   "scripts": {
     "dev": "remotion studio src/index.ts",
-    "render:demo": "remotion render src/index.ts EpicVectorVideo out/wow-illidan-10s.mp4 --props=./stories/wow-illidan-10s.json",
+    "render:demo": "remotion render src/index.ts EpicVectorVideo out/idv-hermit-prisoner-bgm.mp4 --props=./stories/idv-hermit-prisoner-bgm.json",
     "batch": "node scripts/batch-render.mjs",
     "typecheck": "tsc --noEmit"
   },

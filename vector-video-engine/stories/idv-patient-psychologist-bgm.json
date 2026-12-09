@@ -1,0 +1,533 @@
+{
+  "projectId": "idv-patient-psychologist-bgm",
+  "seriesTitle": "第五人格 · 病患与心理学家",
+  "styleMode": "ethanEditorial",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "audio": {
+    "bgmPath": "audio/bgm-1209-1.mp3",
+    "volume": 0.94,
+    "loop": false
+  },
+  "scenes": [
+    {
+      "id": "s01-mist-back-to-back",
+      "chapterLabel": "— 欧利蒂丝庄园",
+      "startFrame": 0,
+      "endFrame": 108,
+      "environment": "asylumMistManor",
+      "transition": "flash",
+      "subtitleLayout": "editorialLeft",
+      "theme": { "bgTop": "#020a14", "bgBottom": "#121e30", "accentGlow": "#f6cf70", "rimLight": "#cfe2f5" },
+      "camera": { "startScale": 1.0, "endScale": 1.1, "startOffsetX": 0, "endOffsetX": -30 },
+      "actors": [
+        { "rigId": "ada", "variant": "manor", "pose": "idle", "x": 1160, "y": 900, "scale": 1.62, "flipX": true },
+        { "rigId": "emil", "variant": "manor", "pose": "idle", "x": 1275, "y": 900, "scale": 1.64 }
+      ],
+      "vfx": ["diagonalGodRays", "bokehMotes", "empathyGoldThread"],
+      "subtitle": { "text": "《第五人格》· 病患与心理学家：\n整个庄园里，唯一双向奔赴的恋人。", "highlight": "唯一双向奔赴" }
+    },
+    {
+      "id": "s02-whistle-closeup",
+      "chapterLabel": "— 白沙街疯人院",
+      "startFrame": 109,
+      "endFrame": 210,
+      "environment": "whistleCloseupVoid",
+      "transition": "whiteFlash",
+      "subtitleLayout": "editorialLeft",
+      "theme": { "bgTop": "#04080e", "bgBottom": "#0c1b29", "accentGlow": "#f6cf70", "rimLight": "#d1e3f5" },
+      "camera": { "startScale": 1.02, "endScale": 1.18 },
+      "actors": [],
+      "vfx": ["diagonalGodRays", "bokehMotes"],
+      "subtitle": { "text": "开局却是一场，\n最疯狂的催眠实验。", "highlight": "催眠实验" }
+    },
+    {
+      "id": "s03-split-props",
+      "chapterLabel": "— 欧利蒂丝庄园",
+      "startFrame": 211,
+      "endFrame": 313,
+      "environment": "splitPropsBoard",
+      "transition": "slashCut",
+      "subtitleLayout": "editorialLeft",
+      "theme": { "bgTop": "#04080e", "bgBottom": "#160d14", "accentGlow": "#f6cf70", "rimLight": "#d1e3f5" },
+      "camera": { "startScale": 1.0, "endScale": 1.07 },
+      "actors": [],
+      "vfx": ["bokehMotes"],
+      "subtitle": { "text": "一枚挂着爱心锁的金属口哨，\n一双缠满拘束带的血色钩爪。", "highlight": "金属口哨" }
+    },
+    {
+      "id": "s04-ring-touch",
+      "chapterLabel": "— 命运起点",
+      "startFrame": 314,
+      "endFrame": 415,
+      "environment": "ringTouchVoid",
+      "transition": "flash",
+      "subtitleLayout": "editorialLeft",
+      "theme": { "bgTop": "#00050d", "bgBottom": "#07131f", "accentGlow": "#f6cf70", "rimLight": "#fff2cf" },
+      "camera": { "startScale": 1.0, "endScale": 1.12 },
+      "actors": [],
+      "vfx": ["warmDustMotes"],
+      "subtitle": { "text": "命运把两个破碎的人，\n锁进了同一场救赎。", "highlight": "同一场救赎" }
+    },
+    {
+      "id": "s05-lecture-rejection",
+      "chapterLabel": "— 学术讲堂",
+      "startFrame": 416,
+      "endFrame": 517,
+      "environment": "lectureRejection",
+      "transition": "wipeLeft",
+      "subtitleLayout": "editorialLeft",
+      "theme": { "bgTop": "#0e080d", "bgBottom": "#1c1018", "accentGlow": "#e8c26a", "rimLight": "#dadbdf" },
+      "camera": { "startScale": 1.1, "endScale": 1.0 },
+      "actors": [
+        { "rigId": "adaEmilSupport", "variant": "critics", "x": 1220, "endX": 1340, "y": 900, "scale": 1.38 },
+        { "rigId": "ada", "variant": "scholar", "pose": "holdClipboard", "x": 1160, "y": 910, "scale": 1.56 }
+      ],
+      "vfx": ["bokehMotes"],
+      "subtitle": { "text": "相遇之前，\n艾达是屡遭嘲笑的“异端学者”。", "highlight": "“异端学者”" }
+    },
+    {
+      "id": "s06-study-desk",
+      "chapterLabel": "— 深夜书房",
+      "startFrame": 518,
+      "endFrame": 620,
+      "environment": "studyDeskLamp",
+      "transition": "flash",
+      "subtitleLayout": "editorialLeft",
+      "theme": { "bgTop": "#04080e", "bgBottom": "#0c151c", "accentGlow": "#f2c05c", "rimLight": "#d1e3f5" },
+      "camera": { "startScale": 1.0, "endScale": 1.1, "startOffsetX": 20, "endOffsetX": -25 },
+      "actors": [],
+      "vfx": ["warmDustMotes"],
+      "subtitle": { "text": "她坚信催眠能抹平痛苦，\n却始终找不到完美的病例。", "highlight": "完美的病例" }
+    },
+    {
+      "id": "s07-dog-pit-cage",
+      "chapterLabel": "— 地下斗犬场",
+      "startFrame": 621,
+      "endFrame": 722,
+      "environment": "dogPitCage",
+      "transition": "slashCut",
+      "subtitleLayout": "editorialLeft",
+      "theme": { "bgTop": "#160d14", "bgBottom": "#3d1b18", "accentGlow": "#e09f7d", "rimLight": "#f5d5c6" },
+      "camera": { "startScale": 1.02, "endScale": 1.12, "startOffsetX": 35, "endOffsetX": -25 },
+      "actors": [
+        { "rigId": "emil", "variant": "dogPit", "pose": "crouchCage", "x": 1220, "y": 915, "scale": 1.62 }
+      ],
+      "vfx": ["bokehMotes"],
+      "subtitle": { "text": "而铁笼另一端，\n埃米尔连自己的名字都已遗忘。", "highlight": "名字" }
+    },
+    {
+      "id": "s08-dog-pit-hounds-pov",
+      "chapterLabel": "— 地下斗犬场",
+      "startFrame": 723,
+      "endFrame": 825,
+      "environment": "dogPitHoundsPov",
+      "transition": "zoomSnap",
+      "subtitleLayout": "editorialLeft",
+      "theme": { "bgTop": "#1c0a0d", "bgBottom": "#4f1a18", "accentGlow": "#ff5a52", "rimLight": "#ffc4be" },
+      "camera": { "startScale": 1.0, "endScale": 1.24, "handheldShake": 5, "shakeAtFrame": 768, "shakeIntensity": 14 },
+      "actors": [],
+      "vfx": ["bokehMotes"],
+      "subtitle": { "text": "斗犬场的铁链、恶犬与嘶吼，\n撕碎了他全部的记忆。", "highlight": "全部的记忆", "impactFrame": 768 }
+    },
+    {
+      "id": "s09-asylum-rain-gate",
+      "chapterLabel": "— 白沙街疯人院",
+      "startFrame": 826,
+      "endFrame": 927,
+      "environment": "asylumRainGate",
+      "transition": "wipeRight",
+      "subtitleLayout": "editorialLeft",
+      "theme": { "bgTop": "#020a14", "bgBottom": "#111f32", "accentGlow": "#91b8d8", "rimLight": "#cfe2f5" },
+      "camera": { "startScale": 1.0, "endScale": 1.08 },
+      "actors": [
+        { "rigId": "adaEmilSupport", "variant": "orderlies", "x": 1120, "endX": 1220, "y": 920, "scale": 1.48 },
+        { "rigId": "emil", "variant": "dogPit", "pose": "crouchCage", "x": 1120, "endX": 1220, "y": 920, "scale": 1.38 }
+      ],
+      "vfx": ["rainSlant", "diagonalGodRays"],
+      "subtitle": { "text": "一场高烧之后，\n他被拖进了阴冷的白沙街疯人院。", "highlight": "白沙街疯人院" }
+    },
+    {
+      "id": "s10-electro-ward",
+      "chapterLabel": "— 白沙街 · 电疗室",
+      "startFrame": 928,
+      "endFrame": 1029,
+      "environment": "electroWard",
+      "transition": "whiteFlash",
+      "subtitleLayout": "editorialLeft",
+      "theme": { "bgTop": "#030b12", "bgBottom": "#0b1e29", "accentGlow": "#7dd3fc", "rimLight": "#d8f3ff" },
+      "camera": { "startScale": 1.06, "endScale": 1.18, "handheldShake": 4, "shakeAtFrame": 958, "shakeIntensity": 12 },
+      "actors": [
+        { "rigId": "emil", "variant": "asylum", "pose": "electroStruggle", "x": 1190, "y": 905, "scale": 1.62 }
+      ],
+      "vfx": ["bokehMotes"],
+      "subtitle": { "text": "电击、捆绑、失控尖叫——\n所有人都当他是一头疯兽。", "highlight": "一头疯兽", "impactFrame": 958 }
+    },
+    {
+      "id": "s11-asylum-door-beam",
+      "chapterLabel": "— 白沙街 · 深处病房",
+      "startFrame": 1030,
+      "endFrame": 1132,
+      "environment": "asylumDoorBeam",
+      "transition": "irisOpen",
+      "subtitleLayout": "editorialLeft",
+      "theme": { "bgTop": "#04080e", "bgBottom": "#091520", "accentGlow": "#f6cf70", "rimLight": "#ffe9b8" },
+      "camera": { "startScale": 1.0, "endScale": 1.1 },
+      "actors": [
+        { "rigId": "ada", "variant": "asylum", "pose": "walk", "x": 1040, "endX": 1140, "y": 920, "scale": 1.56 }
+      ],
+      "vfx": ["warmDustMotes"],
+      "subtitle": { "text": "直到那一天，\n艾达推开了最深处的铁门。", "highlight": "最深处的铁门" }
+    },
+    {
+      "id": "s12-whistle-calms-beast",
+      "chapterLabel": "— 白沙街 · 病房",
+      "startFrame": 1133,
+      "endFrame": 1234,
+      "environment": "asylumWardCalm",
+      "transition": "flash",
+      "subtitleLayout": "editorialLeft",
+      "theme": { "bgTop": "#050d15", "bgBottom": "#0e1e2b", "accentGlow": "#f6cf70", "rimLight": "#ffe6a8" },
+      "camera": { "startScale": 1.0, "endScale": 1.08 },
+      "actors": [
+        { "rigId": "ada", "variant": "asylum", "pose": "whistleBlow", "x": 860, "y": 910, "scale": 1.56 },
+        { "rigId": "emil", "variant": "asylum", "pose": "calmFreeze", "x": 1410, "endX": 1350, "y": 910, "scale": 1.58, "flipX": true }
+      ],
+      "vfx": ["whistleGoldRings", "warmDustMotes"],
+      "subtitle": { "text": "刺耳的躁动中，\n只有她的一声哨响让他彻底安静。", "highlight": "一声哨响" }
+    },
+    {
+      "id": "s13-observation-emil",
+      "chapterLabel": "— 诊疗观察室",
+      "startFrame": 1235,
+      "endFrame": 1336,
+      "environment": "observationDesk",
+      "transition": "flash",
+      "subtitleLayout": "editorialLeft",
+      "theme": { "bgTop": "#040910", "bgBottom": "#0d1a26", "accentGlow": "#f6cf70", "rimLight": "#d8e7f5" },
+      "camera": { "startScale": 1.04, "endScale": 1.15 },
+      "actors": [
+        { "rigId": "ada", "variant": "asylum", "pose": "holdClipboard", "x": 1520, "y": 980, "scale": 1.9, "flipX": true }
+      ],
+      "vfx": ["bokehMotes"],
+      "subtitle": { "text": "她惊喜地握紧笔：\n他就是她寻找半生的完美实验品。", "highlight": "完美实验品" }
+    },
+    {
+      "id": "s14-hypnosis-clutch",
+      "chapterLabel": "— 催眠诊疗室",
+      "startFrame": 1337,
+      "endFrame": 1439,
+      "environment": "hypnosisRoom",
+      "transition": "flash",
+      "subtitleLayout": "editorialLeft",
+      "theme": { "bgTop": "#00050d", "bgBottom": "#05121f", "accentGlow": "#9bc6de", "rimLight": "#d1e8f7" },
+      "camera": { "startScale": 1.04, "endScale": 1.14, "handheldShake": 2 },
+      "actors": [
+        { "rigId": "ada", "variant": "asylum", "pose": "idle", "x": 1290, "y": 910, "scale": 1.58, "flipX": true },
+        { "rigId": "emil", "variant": "asylum", "pose": "kneelClutch", "x": 1110, "endX": 1150, "y": 915, "scale": 1.58 }
+      ],
+      "vfx": ["bokehMotes"],
+      "subtitle": { "text": "可催眠伴随剧痛，\n他在颤抖中死死攥住她的衣角。", "highlight": "衣角" }
+    },
+    {
+      "id": "s15-only-anchor",
+      "chapterLabel": "— 催眠诊疗室",
+      "startFrame": 1440,
+      "endFrame": 1541,
+      "environment": "hypnosisRoom",
+      "transition": "flash",
+      "subtitleLayout": "editorialLeft",
+      "theme": { "bgTop": "#16100e", "bgBottom": "#08060a", "accentGlow": "#f6cf70", "rimLight": "#ffe5a8" },
+      "camera": { "startScale": 1.08, "endScale": 1.18, "offsetY": 35 },
+      "actors": [
+        { "rigId": "ada", "variant": "asylum", "pose": "kneelSoothe", "x": 1070, "y": 915, "scale": 1.62 },
+        { "rigId": "emil", "variant": "asylum", "pose": "soothed", "x": 1245, "y": 920, "scale": 1.6, "flipX": true }
+      ],
+      "vfx": ["warmDustMotes"],
+      "subtitle": { "text": "黑夜太冷，\n她成了他混沌世界里唯一的锚点。", "highlight": "唯一的锚点" }
+    },
+    {
+      "id": "s16-moonlit-rings",
+      "chapterLabel": "— 深夜走廊",
+      "startFrame": 1542,
+      "endFrame": 1643,
+      "environment": "asylumCorridorMoon",
+      "transition": "flash",
+      "subtitleLayout": "editorialLeft",
+      "theme": { "bgTop": "#1f130d", "bgBottom": "#0e0807", "accentGlow": "#f6cf70", "rimLight": "#ffebbd" },
+      "camera": { "startScale": 1.0, "endScale": 1.1 },
+      "actors": [],
+      "vfx": ["warmDustMotes"],
+      "subtitle": { "text": "不知从哪天起理性瓦解，\n两只左手套上了相同的戒指。", "highlight": "相同的戒指" }
+    },
+    {
+      "id": "s17-cut-restraints",
+      "chapterLabel": "— 白沙街 · 暴雨夜",
+      "startFrame": 1644,
+      "endFrame": 1746,
+      "environment": "restraintCutNight",
+      "transition": "whiteFlash",
+      "subtitleLayout": "editorialLeft",
+      "theme": { "bgTop": "#040d1a", "bgBottom": "#102238", "accentGlow": "#93c5fd", "rimLight": "#e0f2fe" },
+      "camera": { "startScale": 1.04, "endScale": 1.18, "shakeAtFrame": 1682, "shakeIntensity": 10 },
+      "actors": [],
+      "vfx": ["rainSlant"],
+      "subtitle": { "text": "合约将满的暴雨夜，\n艾达亲手剪断了他的拘束带。", "highlight": "拘束带", "impactFrame": 1682 }
+    },
+    {
+      "id": "s18-asylum-escape",
+      "chapterLabel": "— 疯人院外墙",
+      "startFrame": 1747,
+      "endFrame": 1899,
+      "environment": "asylumEscapeRun",
+      "transition": "slashCut",
+      "subtitleLayout": "editorialLeft",
+      "theme": { "bgTop": "#020a14", "bgBottom": "#122338", "accentGlow": "#bae6fd", "rimLight": "#e0f2fe" },
+      "camera": { "startScale": 1.0, "endScale": 1.08, "handheldShake": 3 },
+      "actors": [
+        { "rigId": "ada", "variant": "asylum", "pose": "run", "x": 860, "endX": 1320, "y": 910, "scale": 1.54, "ghostTrail": true },
+        { "rigId": "emil", "variant": "free", "pose": "runEscape", "x": 700, "endX": 1160, "y": 910, "scale": 1.56, "ghostTrail": true }
+      ],
+      "vfx": ["rainSlant", "diagonalGodRays"],
+      "subtitle": { "text": "她赌上一切，\n带他逃出了吃人的白沙街疯人院。", "highlight": "白沙街疯人院" }
+    },
+    {
+      "id": "s19-warm-clinic",
+      "chapterLabel": "— 隐秘诊室",
+      "startFrame": 1900,
+      "endFrame": 2104,
+      "environment": "warmClinicRoom",
+      "transition": "flash",
+      "subtitleLayout": "editorialLeft",
+      "theme": { "bgTop": "#29150c", "bgBottom": "#130905", "accentGlow": "#f5b84b", "rimLight": "#ffe19e" },
+      "camera": { "startScale": 1.0, "endScale": 1.07 },
+      "actors": [
+        { "rigId": "ada", "variant": "clinic", "pose": "idle", "x": 1030, "y": 915, "scale": 1.56 },
+        { "rigId": "emil", "variant": "free", "pose": "tendWound", "x": 1200, "y": 920, "scale": 1.56, "flipX": true }
+      ],
+      "vfx": ["warmDustMotes"],
+      "subtitle": { "text": "暖黄台灯下，\n疯兽学会了笨拙地替她擦拭伤痕。", "highlight": "替她擦拭伤痕" }
+    },
+    {
+      "id": "s20-only-ada-in-eyes",
+      "chapterLabel": "— 隐秘诊室",
+      "startFrame": 2105,
+      "endFrame": 2258,
+      "environment": "clinicWindowShadow",
+      "transition": "flash",
+      "subtitleLayout": "editorialLeft",
+      "theme": { "bgTop": "#26140c", "bgBottom": "#120905", "accentGlow": "#f5b84b", "rimLight": "#ffde96" },
+      "camera": { "startScale": 1.02, "endScale": 1.1, "startOffsetX": -30, "endOffsetX": 20 },
+      "actors": [
+        { "rigId": "ada", "variant": "clinic", "pose": "idle", "x": 980, "y": 915, "scale": 1.56 },
+        { "rigId": "emil", "variant": "free", "pose": "anxiousShrink", "x": 1270, "endX": 1150, "y": 915, "scale": 1.58, "flipX": true }
+      ],
+      "vfx": ["warmDustMotes"],
+      "subtitle": { "text": "外面的世界很大，\n可他的眼里只容得下艾达一人。", "highlight": "只容得下艾达一人" }
+    },
+    {
+      "id": "s21-twilight-reunion",
+      "chapterLabel": "— 暮色长廊",
+      "startFrame": 2259,
+      "endFrame": 2462,
+      "environment": "twilightCorridor",
+      "transition": "flash",
+      "subtitleLayout": "editorialLeft",
+      "theme": { "bgTop": "#2b1c12", "bgBottom": "#140d0c", "accentGlow": "#f6cf70", "rimLight": "#ffe6a8" },
+      "camera": { "startScale": 1.0, "endScale": 1.12 },
+      "actors": [
+        { "rigId": "ada", "variant": "clinic", "pose": "whistleBlow", "x": 760, "endX": 1030, "y": 910, "scale": 1.56 },
+        { "rigId": "emil", "variant": "free", "pose": "grappleDash", "x": 1580, "endX": 1170, "y": 910, "scale": 1.58, "flipX": true, "ghostTrail": true }
+      ],
+      "vfx": ["whistleGoldRings", "warmDustMotes"],
+      "subtitle": { "text": "只要听见她的哨声，\n他能穿过任何黑暗奔向她。", "highlight": "奔向她" }
+    },
+    {
+      "id": "s22-relapse-freeze",
+      "chapterLabel": "— 隐秘诊室 · 骤变",
+      "startFrame": 2463,
+      "endFrame": 2565,
+      "environment": "clinicFreezeShift",
+      "transition": "flash",
+      "subtitleLayout": "editorialLeft",
+      "theme": { "bgTop": "#29150c", "bgBottom": "#130905", "accentGlow": "#7dd3fc", "rimLight": "#cfe8ff" },
+      "camera": { "startScale": 1.0, "endScale": 1.14, "shakeAtFrame": 2500, "shakeIntensity": 14, "handheldShake": 3 },
+      "actors": [
+        { "rigId": "emil", "variant": "free", "pose": "headacheCollapse", "x": 1140, "y": 915, "scale": 1.6 }
+      ],
+      "vfx": ["rainSlant"],
+      "subtitle": { "text": "可平静还没过多久，\n残酷的旧疾再次发作。", "highlight": "再次发作", "impactFrame": 2500 }
+    },
+    {
+      "id": "s23-memory-fracture",
+      "chapterLabel": "— 记忆裂隙",
+      "startFrame": 2566,
+      "endFrame": 2718,
+      "environment": "memoryFractureAbyss",
+      "transition": "zoomSnap",
+      "subtitleLayout": "editorialLeft",
+      "theme": { "bgTop": "#00050d", "bgBottom": "#05121f", "accentGlow": "#ef4444", "rimLight": "#b8e1f5" },
+      "camera": { "startScale": 1.04, "endScale": 1.16, "handheldShake": 4 },
+      "actors": [
+        { "rigId": "ada", "variant": "clinic", "pose": "walk", "x": 890, "endX": 960, "y": 900, "scale": 1.54 },
+        { "rigId": "emil", "variant": "free", "pose": "recoilMemory", "x": 1240, "endX": 1350, "y": 900, "scale": 1.58, "flipX": true }
+      ],
+      "vfx": ["memoryCracks", "bokehMotes"],
+      "subtitle": { "text": "记忆碎片疯狂反噬，\n他痛到甚至快认不出她的脸。", "highlight": "认不出她的脸" }
+    },
+    {
+      "id": "s24-novelist-despair",
+      "chapterLabel": "— 诊室门口",
+      "startFrame": 2719,
+      "endFrame": 2872,
+      "environment": "clinicDoorNovelist",
+      "transition": "wipeLeft",
+      "subtitleLayout": "editorialLeft",
+      "theme": { "bgTop": "#0e080d", "bgBottom": "#1c1016", "accentGlow": "#e2a4a8", "rimLight": "#e6d5d8" },
+      "camera": { "startScale": 1.0, "endScale": 1.08, "startOffsetY": -15, "endOffsetY": 25 },
+      "actors": [
+        { "rigId": "adaEmilSupport", "variant": "novelist", "x": 1390, "y": 910, "scale": 1.56 },
+        { "rigId": "ada", "variant": "clinic", "pose": "slumpDoor", "x": 1080, "y": 920, "scale": 1.54 }
+      ],
+      "vfx": ["bokehMotes"],
+      "subtitle": { "text": "曾严词拒绝小说家的艾达，\n第一次感到了彻骨的绝望。", "highlight": "彻骨的绝望" }
+    },
+    {
+      "id": "s25-archive-cabinet",
+      "chapterLabel": "— 书柜暗格",
+      "startFrame": 2873,
+      "endFrame": 3077,
+      "environment": "archiveCabinet",
+      "transition": "flash",
+      "subtitleLayout": "editorialLeft",
+      "theme": { "bgTop": "#04080e", "bgBottom": "#0c1520", "accentGlow": "#f6cf70", "rimLight": "#e4edf8" },
+      "camera": { "startScale": 1.0, "endScale": 1.15 },
+      "actors": [
+        { "rigId": "ada", "variant": "asylum", "pose": "holdArchive", "x": 1470, "endX": 1410, "y": 950, "scale": 1.66, "flipX": true }
+      ],
+      "vfx": ["warmDustMotes"],
+      "subtitle": { "text": "为了换取“治好他的新疗法”，\n她违背了一生坚守的底线。", "highlight": "底线" }
+    },
+    {
+      "id": "s26-rain-alley-deal",
+      "chapterLabel": "— 暗巷交易",
+      "startFrame": 3078,
+      "endFrame": 3281,
+      "environment": "rainAlleyDeal",
+      "transition": "slashCut",
+      "subtitleLayout": "editorialLeft",
+      "theme": { "bgTop": "#260912", "bgBottom": "#47111e", "accentGlow": "#ef4444", "rimLight": "#f7b2ba" },
+      "camera": { "startScale": 1.02, "endScale": 1.12 },
+      "actors": [
+        { "rigId": "ada", "variant": "asylum", "pose": "handEnvelope", "x": 960, "y": 910, "scale": 1.56 },
+        { "rigId": "adaEmilSupport", "variant": "broker", "x": 1340, "y": 910, "scale": 1.56 }
+      ],
+      "vfx": ["rainSlant", "bokehMotes"],
+      "subtitle": { "text": "交出疯人院全部病人名单，\n理智的医生甘愿坠入深渊。", "highlight": "坠入深渊" }
+    },
+    {
+      "id": "s27-enter-oletus-manor",
+      "chapterLabel": "— 欧利蒂丝庄园",
+      "startFrame": 3282,
+      "endFrame": 3435,
+      "environment": "asylumMistManor",
+      "transition": "whiteFlash",
+      "subtitleLayout": "editorialLeft",
+      "theme": { "bgTop": "#020a14", "bgBottom": "#132238", "accentGlow": "#f6cf70", "rimLight": "#d4e6fa" },
+      "camera": { "startScale": 1.0, "endScale": 1.12 },
+      "actors": [
+        { "rigId": "ada", "variant": "manor", "pose": "walk", "x": 940, "endX": 1160, "y": 915, "scale": 1.54 },
+        { "rigId": "emil", "variant": "manor", "pose": "walk", "x": 1060, "endX": 1280, "y": 915, "scale": 1.56 }
+      ],
+      "vfx": ["diagonalGodRays", "bokehMotes"],
+      "subtitle": { "text": "一封漆黑的邀请函，\n将两人一同引向欧利蒂丝庄园。", "highlight": "欧利蒂丝庄园" }
+    },
+    {
+      "id": "s28-empathy-transfer",
+      "chapterLabel": "— 庄园迷雾",
+      "startFrame": 3436,
+      "endFrame": 3640,
+      "environment": "manorFogChase",
+      "transition": "flash",
+      "subtitleLayout": "editorialLeft",
+      "theme": { "bgTop": "#1a1018", "bgBottom": "#4d201d", "accentGlow": "#f6cf70", "rimLight": "#ffd8a8" },
+      "camera": { "startScale": 1.02, "endScale": 1.12, "shakeAtFrame": 3480, "shakeIntensity": 10 },
+      "actors": [
+        { "rigId": "emil", "variant": "manor", "pose": "injuredKneel", "x": 820, "y": 915, "scale": 1.58 },
+        { "rigId": "ada", "variant": "manor", "pose": "empathyTake", "x": 1410, "y": 910, "scale": 1.58, "flipX": true }
+      ],
+      "vfx": ["whistleGoldRings", "empathyGoldThread", "warmDustMotes"],
+      "subtitle": { "text": "迷雾降临、追杀响起，\n她把他的伤痛全部扛进自己身体。", "highlight": "全部扛进自己身体", "impactFrame": 3480 }
+    },
+    {
+      "id": "s29-grapple-shield",
+      "chapterLabel": "— 庄园高墙",
+      "startFrame": 3641,
+      "endFrame": 3844,
+      "environment": "manorWallLeap",
+      "transition": "slashCut",
+      "subtitleLayout": "editorialLeft",
+      "theme": { "bgTop": "#1c0e14", "bgBottom": "#57211d", "accentGlow": "#ff7a59", "rimLight": "#ffe1d6" },
+      "camera": { "startScale": 1.04, "endScale": 1.18, "handheldShake": 4, "shakeAtFrame": 3685, "shakeIntensity": 14 },
+      "actors": [
+        { "rigId": "adaEmilSupport", "variant": "hunter", "x": 1540, "endX": 1460, "y": 915, "scale": 1.66 },
+        { "rigId": "ada", "variant": "manor", "pose": "idle", "x": 855, "y": 915, "scale": 1.54 },
+        { "rigId": "emil", "variant": "manor", "pose": "grappleLeap", "x": 860, "endX": 1220, "y": 910, "scale": 1.62, "ghostTrail": true }
+      ],
+      "vfx": ["grappleSlash", "warmDustMotes"],
+      "subtitle": { "text": "他甩出钩爪撞碎绝望，\n哪怕满身是血也要挡在她身前。", "highlight": "挡在她身前", "impactFrame": 3685 }
+    },
+    {
+      "id": "s30-split-timeline-merge",
+      "chapterLabel": "— 宿命交汇",
+      "startFrame": 3845,
+      "endFrame": 4049,
+      "environment": "splitTimelineMerge",
+      "transition": "flash",
+      "subtitleLayout": "editorialLeft",
+      "theme": { "bgTop": "#0b1526", "bgBottom": "#3b131c", "accentGlow": "#f6cf70", "rimLight": "#fff2cc" },
+      "camera": { "startScale": 1.0, "endScale": 1.14 },
+      "actors": [
+        { "rigId": "ada", "variant": "asylum", "pose": "backView", "x": 635, "endX": 910, "y": 935, "scale": 1.68 },
+        { "rigId": "emil", "variant": "asylum", "pose": "backView", "x": 765, "endX": 1005, "y": 935, "scale": 1.68, "fadeAlpha": 0.78 },
+        { "rigId": "ada", "variant": "manor", "pose": "backView", "x": 1155, "endX": 910, "y": 935, "scale": 1.68, "fadeAlpha": 0.78 },
+        { "rigId": "emil", "variant": "manor", "pose": "backView", "x": 1285, "endX": 1005, "y": 935, "scale": 1.68 }
+      ],
+      "vfx": ["warmDustMotes", "whiteoutShockwave"],
+      "subtitle": { "text": "曾是医生与病患，\n如今成了彼此唯一的归途。", "highlight": "唯一的归途" }
+    },
+    {
+      "id": "s31-diegetic-gold-quote",
+      "chapterLabel": "— 迷雾深处",
+      "startFrame": 4050,
+      "endFrame": 4203,
+      "environment": "diegeticGoldQuote",
+      "transition": "whiteFlash",
+      "subtitleLayout": "diegeticCenter",
+      "theme": { "bgTop": "#030710", "bgBottom": "#091322", "accentGlow": "#f6cf70", "rimLight": "#fff5d6" },
+      "camera": { "startScale": 1.0, "endScale": 1.06 },
+      "actors": [],
+      "vfx": ["warmDustMotes", "bokehMotes"],
+      "subtitle": { "text": "「成为只属于我的困兽吧」\n哪怕世界皆暗，我永远向你奔赴" }
+    },
+    {
+      "id": "s32-dawn-horizon-finale",
+      "chapterLabel": "— 欧利蒂丝庄园",
+      "startFrame": 4204,
+      "endFrame": 4440,
+      "environment": "manorDawnCorridor",
+      "transition": "flash",
+      "subtitleLayout": "editorialLeft",
+      "fadeOutFrames": 65,
+      "theme": { "bgTop": "#263348", "bgBottom": "#788491", "accentGlow": "#f6cf70", "rimLight": "#ffffff" },
+      "camera": { "startScale": 1.12, "endScale": 1.0 },
+      "actors": [
+        { "rigId": "ada", "variant": "manor", "pose": "walkAwayHold", "x": 925, "endX": 938, "y": 940, "endY": 845, "scale": 1.12 },
+        { "rigId": "emil", "variant": "manor", "pose": "walkAwayHold", "x": 995, "endX": 982, "y": 940, "endY": 845, "scale": 1.14 }
+      ],
+      "vfx": ["diagonalGodRays", "bokehMotes"],
+      "subtitle": { "text": "直到迷雾吞没庄园，\n他们依然紧握着无名指上的光。", "highlight": "无名指上的光" }
+    }
+  ]
+}

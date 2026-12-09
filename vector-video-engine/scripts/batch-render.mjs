@@ -20,9 +20,6 @@ for (const file of storyFiles) {
   const story = JSON.parse(fs.readFileSync(storyPath, 'utf-8'));
   const outputFile = path.join(outDir, `${story.projectId || path.parse(file).name}.mp4`);
 
-  // Remotion expects the root component props shape: { story: Storyboard }
-  const propsPayload = JSON.stringify({ story });
-
   console.log(`\n[Batch Render] Rendering ${file} -> ${outputFile}`);
   execFileSync(
     process.platform === 'win32' ? 'npx.cmd' : 'npx',
@@ -32,9 +29,9 @@ for (const file of storyFiles) {
       'src/index.ts',
       'EpicVectorVideo',
       outputFile,
-      `--props=${propsPayload}`,
+      `--props=${storyPath}`,
     ],
-    { stdio: 'inherit' }
+    { stdio: 'inherit', shell: process.platform === 'win32' }
   );
 }
 

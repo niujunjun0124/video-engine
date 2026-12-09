@@ -45,7 +45,37 @@ export type EnvironmentType =
   | 'phylacteryVault'
   | 'dragonblightSnow'
   | 'maldraxxusCitadel'
-  | 'sanctumDomination';
+  | 'sanctumDomination'
+  | 'asylumMistManor'
+  | 'whistleCloseupVoid'
+  | 'splitPropsBoard'
+  | 'ringTouchVoid'
+  | 'lectureRejection'
+  | 'studyDeskLamp'
+  | 'dogPitCage'
+  | 'dogPitHoundsPov'
+  | 'asylumRainGate'
+  | 'electroWard'
+  | 'asylumDoorBeam'
+  | 'asylumWardCalm'
+  | 'observationDesk'
+  | 'hypnosisRoom'
+  | 'asylumCorridorMoon'
+  | 'restraintCutNight'
+  | 'asylumEscapeRun'
+  | 'warmClinicRoom'
+  | 'clinicWindowShadow'
+  | 'twilightCorridor'
+  | 'clinicFreezeShift'
+  | 'memoryFractureAbyss'
+  | 'clinicDoorNovelist'
+  | 'archiveCabinet'
+  | 'rainAlleyDeal'
+  | 'manorFogChase'
+  | 'manorWallLeap'
+  | 'splitTimelineMerge'
+  | 'diegeticGoldQuote'
+  | 'manorDawnCorridor';
 
 export type TransitionType =
   | 'flash'
@@ -99,7 +129,16 @@ export type VfxType =
   | 'phylacteryGlow'
   | 'felSummonBeam'
   | 'dominationChains'
-  | 'arcaneOrbit';
+  | 'arcaneOrbit'
+  | 'diagonalGodRays'
+  | 'bokehMotes'
+  | 'empathyGoldThread'
+  | 'whistleGoldRings'
+  | 'grappleSlash'
+  | 'rainSlant'
+  | 'warmDustMotes'
+  | 'memoryCracks'
+  | 'whiteoutShockwave';
 
 export interface SceneTheme {
   bgTop: string;
@@ -134,6 +173,8 @@ export interface ActorSpec {
   scale?: number;
   flipX?: boolean;
   pose?: string;
+  fadeAlpha?: number;
+  ghostTrail?: boolean;
   params?: Record<string, number | string | boolean>;
 }
 
@@ -164,11 +205,14 @@ export interface SceneSpec {
   vfx: VfxType[];
   subtitle: SubtitleSpec;
   subtitles?: SubtitleCue[];
+  subtitleLayout?: 'bottomCenter' | 'editorialLeft' | 'diegeticCenter';
+  fadeOutFrames?: number;
 }
 
 export interface Storyboard {
   projectId: string;
   seriesTitle: string;
+  styleMode?: 'cel' | 'ethanEditorial';
   fps: number;
   width: number;
   height: number;

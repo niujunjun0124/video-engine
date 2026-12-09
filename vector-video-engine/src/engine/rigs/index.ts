@@ -15,6 +15,9 @@ import { drawLuca } from './luca';
 import { drawHermitCast } from './hermitCast';
 import { drawKelThuzad } from './kelthuzad';
 import { drawKelThuzadCast } from './kelthuzadCast';
+import { drawAda } from './ada';
+import { drawEmil } from './emil';
+import { drawAdaEmilSupport } from './adaEmilSupport';
 
 export interface RigContext {
   ctx: CanvasRenderingContext2D;
@@ -44,6 +47,9 @@ const REGISTRY: Record<string, RigRenderer> = {
   hermitCast: drawHermitCast,
   kelthuzad: drawKelThuzad,
   kelthuzadCast: drawKelThuzadCast,
+  ada: drawAda,
+  emil: drawEmil,
+  adaEmilSupport: drawAdaEmilSupport,
 };
 
 export function registerRig(id: string, renderer: RigRenderer): void {
@@ -55,7 +61,24 @@ export function drawActor(rc: RigContext): void {
   const { ctx, actor, progress } = rc;
   const curX = actor.endX !== undefined ? actor.x + (actor.endX - actor.x) * progress : actor.x;
   const curY = actor.endY !== undefined ? actor.y + (actor.endY - actor.y) * progress : actor.y;
+  const baseAlpha = actor.fadeAlpha ?? 1;
+
+  // Optional Ethan-style spirit/motion ghost trail
+  if (actor.ghostTrail) {
+    const offsets = [-34, -18];
+    const alphas = [0.16, 0.3];
+    for (let i = 0; i < offsets.length; i++) {
+      ctx.save();
+      ctx.globalAlpha = baseAlpha * alphas[i];
+      ctx.translate(curX + offsets[i], curY);
+      ctx.scale((actor.flipX ? -1 : 1) * (actor.scale ?? 1), actor.scale ?? 1);
+      fn(rc);
+      ctx.restore();
+    }
+  }
+
   ctx.save();
+  ctx.globalAlpha = baseAlpha;
   ctx.translate(curX, curY);
   ctx.scale((actor.flipX ? -1 : 1) * (actor.scale ?? 1), actor.scale ?? 1);
   fn(rc);

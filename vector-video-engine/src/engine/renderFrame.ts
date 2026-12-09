@@ -19,12 +19,13 @@ export function renderFrame(
   const progress = clamp(localFrame / duration);
 
   // Camera zoom + beat-cut transition punch + offset framing + impact shake
+  const isEthan = story.styleMode === 'ethanEditorial';
   const transition = scene.transition ?? 'flash';
   const transT = clamp(localFrame / 8);
   const cutPunch =
     transition === 'zoomSnap' && localFrame < 8
-      ? (1 - transT) * 0.14
-      : localFrame < 6
+      ? (1 - transT) * (isEthan ? 0.08 : 0.14)
+      : localFrame < 6 && !isEthan
         ? (1 - localFrame / 6) * 0.055
         : 0;
   const camScale =
@@ -110,13 +111,25 @@ export function renderFrame(
   if (frame > 0 && transition === 'whiteFlash' && localFrame === 0) {
     ctx.fillStyle = '#ffffff';
     ctx.fillRect(0, 0, width, height);
-  } else if (frame > 0 && localFrame < 4) {
+  } else if (frame > 0 && localFrame < 4 && (!isEthan || transition === 'whiteFlash')) {
     ctx.fillStyle = transition === 'whiteFlash' ? '#ffffff' : scene.theme.accentGlow;
     ctx.globalAlpha = (1 - localFrame / 4) * (transition === 'whiteFlash' ? 0.55 : 0.24);
     ctx.fillRect(0, 0, width, height);
     ctx.globalAlpha = 1;
   }
   drawOverlays(ctx, story, scene, frame);
+
+  // Optional cinema fade-out at end of final scene
+  if (scene.fadeOutFrames && scene.fadeOutFrames > 0) {
+    const remaining = scene.endFrame - frame;
+    if (remaining < scene.fadeOutFrames) {
+      const fadeA = clamp(1 - remaining / scene.fadeOutFrames);
+      ctx.fillStyle = '#03050a';
+      ctx.globalAlpha = fadeA;
+      ctx.fillRect(0, 0, width, height);
+      ctx.globalAlpha = 1;
+    }
+  }
 
   ctx.restore();
 }

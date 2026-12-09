@@ -128,3 +128,101 @@ export function boltPath(
   }
   c.lineTo(x1, y1);
 }
+
+/**
+ * Ethan Cinematic Style: lineless soft linear-gradient shape with optional crisp 1.5px rim highlight.
+ */
+export function flatGrad(
+  ctx: CanvasRenderingContext2D,
+  build: (c: CanvasRenderingContext2D) => void,
+  cStart: string,
+  cEnd: string,
+  x0: number,
+  y0: number,
+  x1: number,
+  y1: number,
+  opts: {
+    rim?: string;
+    rimWidth?: number;
+    rimShiftX?: number;
+    rimShiftY?: number;
+    outline?: string;
+    outlineWidth?: number;
+  } = {}
+): void {
+  ctx.save();
+  ctx.beginPath();
+  build(ctx);
+  const g = ctx.createLinearGradient(x0, y0, x1, y1);
+  g.addColorStop(0, cStart);
+  g.addColorStop(1, cEnd);
+  ctx.fillStyle = g;
+  ctx.fill();
+
+  if (opts.rim) {
+    ctx.save();
+    ctx.clip();
+    ctx.translate(opts.rimShiftX ?? -2, opts.rimShiftY ?? 1.5);
+    ctx.beginPath();
+    build(ctx);
+    ctx.strokeStyle = opts.rim;
+    ctx.lineWidth = opts.rimWidth ?? 2.2;
+    ctx.lineJoin = 'round';
+    ctx.stroke();
+    ctx.restore();
+  }
+
+  if (opts.outline) {
+    ctx.beginPath();
+    build(ctx);
+    ctx.strokeStyle = opts.outline;
+    ctx.lineWidth = opts.outlineWidth ?? 1.5;
+    ctx.lineJoin = 'round';
+    ctx.stroke();
+  }
+  ctx.restore();
+}
+
+/**
+ * Ethan T3 Villain / Crowd Silhouette: deep black fill + crisp 1.5px glowing rim stroke.
+ */
+export function rimSilhouette(
+  ctx: CanvasRenderingContext2D,
+  build: (c: CanvasRenderingContext2D) => void,
+  rimColor: string,
+  rimWidth = 1.6,
+  fillColor = '#07080d'
+): void {
+  ctx.save();
+  ctx.beginPath();
+  build(ctx);
+  ctx.fillStyle = fillColor;
+  ctx.fill();
+  ctx.strokeStyle = rimColor;
+  ctx.lineWidth = rimWidth;
+  ctx.lineJoin = 'round';
+  ctx.stroke();
+  ctx.restore();
+}
+
+/**
+ * Ethan Flat Concentric Stage Halo: 3 crisp geometric translucent discs (no muddy blur).
+ */
+export function concentricHalo(
+  ctx: CanvasRenderingContext2D,
+  x: number,
+  y: number,
+  radius: number,
+  rgb: string,
+  alphas: [number, number, number] = [0.09, 0.16, 0.28]
+): void {
+  ctx.save();
+  const scales = [1.0, 0.62, 0.34];
+  for (let i = 0; i < 3; i++) {
+    ctx.fillStyle = `rgba(${rgb}, ${alphas[i]})`;
+    ctx.beginPath();
+    ctx.arc(x, y, radius * scales[i], 0, Math.PI * 2);
+    ctx.fill();
+  }
+  ctx.restore();
+}
