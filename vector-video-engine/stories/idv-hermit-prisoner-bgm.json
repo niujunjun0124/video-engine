@@ -1,0 +1,523 @@
+{
+  "projectId": "idv-hermit-prisoner-bgm",
+  "seriesTitle": "第五人格 · 隐士与囚徒",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "audio": {
+    "bgmPath": "audio/bgm-1109-1.mp3",
+    "volume": 0.92,
+    "loop": false
+  },
+  "scenes": [
+    {
+      "id": "s01-flash-blueprint",
+      "chapterLabel": "— 序幕 · 极速闪切 ①",
+      "startFrame": 0,
+      "endFrame": 36,
+      "environment": "blueprintVoid",
+      "transition": "whiteFlash",
+      "theme": { "bgTop": "#04101f", "bgBottom": "#092342", "accentGlow": "#4fd8ff", "rimLight": "#bae6fd" },
+      "camera": { "startScale": 1.0, "endScale": 1.16 },
+      "actors": [],
+      "vfx": ["dustMotes"],
+      "subtitle": { "text": "一台永不停歇的完美机器", "highlight": "完美机器" }
+    },
+    {
+      "id": "s02-flash-explosion",
+      "chapterLabel": "— 序幕 · 极速闪切 ②",
+      "startFrame": 37,
+      "endFrame": 71,
+      "environment": "labExplosion",
+      "transition": "whiteFlash",
+      "theme": { "bgTop": "#1c0804", "bgBottom": "#4a1608", "accentGlow": "#ff6a1a", "rimLight": "#fde68a" },
+      "camera": { "startScale": 1.08, "endScale": 1.24, "handheldShake": 7 },
+      "actors": [
+        { "rigId": "luca", "variant": "injured", "pose": "electrocuted", "x": 960, "endX": 780, "y": 640, "endY": 600, "scale": 1.25 }
+      ],
+      "vfx": ["explosionBurst", "teslaArcs"],
+      "subtitle": { "text": "一场如出一辙的爆炸", "highlight": "爆炸" }
+    },
+    {
+      "id": "s03-flash-prison",
+      "chapterLabel": "— 序幕 · 极速闪切 ③",
+      "startFrame": 72,
+      "endFrame": 107,
+      "environment": "prisonCellStone",
+      "transition": "whiteFlash",
+      "theme": { "bgTop": "#0b0e14", "bgBottom": "#1b2230", "accentGlow": "#60a5fa", "rimLight": "#bfdbfe" },
+      "camera": { "startScale": 1.25, "endScale": 1.42, "startOffsetY": 60, "endOffsetY": 90 },
+      "actors": [
+        { "rigId": "luca", "variant": "prisoner", "pose": "chained", "x": 960, "y": 640, "scale": 1.2 }
+      ],
+      "vfx": ["dustMotes"],
+      "subtitle": { "text": "一个背负弑师罪名的囚徒", "highlight": "弑师罪名" }
+    },
+    {
+      "id": "s04-flash-hermit",
+      "chapterLabel": "— 序幕 · 极速闪切 ④",
+      "startFrame": 108,
+      "endFrame": 141,
+      "environment": "stormManor",
+      "transition": "slashCut",
+      "theme": { "bgTop": "#060812", "bgBottom": "#161d33", "accentGlow": "#a855f7", "rimLight": "#d8b4fe" },
+      "camera": { "startScale": 1.06, "endScale": 1.22, "startOffsetY": -30, "endOffsetY": 20 },
+      "actors": [
+        { "rigId": "alva", "variant": "hermit", "pose": "staffRaise", "x": 960, "y": 650, "scale": 1.22 }
+      ],
+      "vfx": ["lightningStrike", "rainMist"],
+      "subtitle": { "text": "隐士与囚徒：最痛的师徒反目", "highlight": "师徒反目" }
+    },
+    {
+      "id": "s05-act1-friends",
+      "chapterLabel": "第一幕 · 挚友与火焰",
+      "startFrame": 142,
+      "endFrame": 260,
+      "environment": "lorenzLab",
+      "transition": "irisOpen",
+      "theme": { "bgTop": "#26190d", "bgBottom": "#4d3319", "accentGlow": "#ffd15c", "rimLight": "#fff2b2" },
+      "camera": { "startScale": 1.0, "endScale": 1.1, "startOffsetX": -40, "endOffsetX": 40 },
+      "actors": [
+        { "rigId": "alva", "variant": "scholar", "pose": "lecture", "x": 760, "endX": 810, "y": 650, "scale": 1.12 },
+        { "rigId": "hermitCast", "variant": "herman", "pose": "work", "x": 1140, "endX": 1090, "y": 655, "scale": 1.12, "flipX": true }
+      ],
+      "vfx": ["dustMotes", "teslaArcs"],
+      "subtitle": { "text": "多年前，阿尔瓦与挚友赫尔曼共同追逐永恒的完美机器", "highlight": "永恒的完美机器" }
+    },
+    {
+      "id": "s06-act1-quarrel",
+      "chapterLabel": "第一幕 · 挚友与火焰",
+      "startFrame": 261,
+      "endFrame": 380,
+      "environment": "lorenzLab",
+      "transition": "wipeLeft",
+      "theme": { "bgTop": "#101726", "bgBottom": "#1f2c42", "accentGlow": "#4fd8ff", "rimLight": "#bae6fd" },
+      "camera": { "startScale": 1.18, "endScale": 1.32, "handheldShake": 3 },
+      "actors": [
+        { "rigId": "alva", "variant": "scholar", "pose": "shout", "x": 760, "endX": 820, "y": 650, "scale": 1.18 },
+        { "rigId": "hermitCast", "variant": "herman", "pose": "shout", "x": 1160, "endX": 1100, "y": 655, "scale": 1.18, "flipX": true }
+      ],
+      "vfx": ["teslaArcs"],
+      "subtitle": { "text": "两个天才理念不合，争吵日夜回荡", "highlight": "理念不合" }
+    },
+    {
+      "id": "s07-act1-firstfire",
+      "chapterLabel": "第一幕 · 第一场大火",
+      "startFrame": 381,
+      "endFrame": 499,
+      "environment": "labExplosion",
+      "transition": "whiteFlash",
+      "theme": { "bgTop": "#1f0603", "bgBottom": "#4d1208", "accentGlow": "#ff551a", "rimLight": "#fdba74" },
+      "camera": { "startScale": 1.0, "endScale": 1.18, "handheldShake": 6, "shakeAtFrame": 395, "shakeIntensity": 14 },
+      "actors": [
+        { "rigId": "hermitCast", "variant": "hermanSilhouette", "x": 960, "y": 640, "scale": 1.15 }
+      ],
+      "vfx": ["explosionBurst", "embers"],
+      "subtitle": { "text": "直到一场大火，吞没了整间实验室", "highlight": "大火", "impactFrame": 395 }
+    },
+    {
+      "id": "s08-act1-manuscripts",
+      "chapterLabel": "第一幕 · 遗留的手稿",
+      "startFrame": 500,
+      "endFrame": 618,
+      "environment": "labAshes",
+      "transition": "flash",
+      "theme": { "bgTop": "#111318", "bgBottom": "#242730", "accentGlow": "#fbbf24", "rimLight": "#fef08a" },
+      "camera": { "startScale": 1.12, "endScale": 1.28, "startOffsetY": 40, "endOffsetY": 80 },
+      "actors": [
+        { "rigId": "alva", "variant": "scholar", "pose": "kneel", "x": 960, "y": 640, "scale": 1.2 }
+      ],
+      "vfx": ["smokeWisps", "dustMotes"],
+      "subtitle": { "text": "浓烟散尽，赫尔曼葬身火海，只留下一叠手稿", "highlight": "一叠手稿" }
+    },
+    {
+      "id": "s09-act2-fame",
+      "chapterLabel": "第二幕 · 师徒相逢",
+      "startFrame": 619,
+      "endFrame": 736,
+      "environment": "lectureHall",
+      "transition": "wipeRight",
+      "theme": { "bgTop": "#24160b", "bgBottom": "#4a2e16", "accentGlow": "#ffd15c", "rimLight": "#fff2b2" },
+      "camera": { "startScale": 1.0, "endScale": 1.14 },
+      "actors": [
+        { "rigId": "alva", "variant": "scholar", "pose": "lecture", "x": 960, "y": 645, "scale": 1.16 }
+      ],
+      "vfx": ["dustMotes"],
+      "subtitle": { "text": "他带着挚友遗稿，成了名震全城的发明家", "highlight": "名震全城" }
+    },
+    {
+      "id": "s10-act2-luca-arrives",
+      "chapterLabel": "第二幕 · 师徒相逢",
+      "startFrame": 737,
+      "endFrame": 855,
+      "environment": "lorenzLab",
+      "transition": "wipeLeft",
+      "theme": { "bgTop": "#24180d", "bgBottom": "#47301a", "accentGlow": "#f59e0b", "rimLight": "#fde68a" },
+      "camera": { "startScale": 1.0, "endScale": 1.1 },
+      "actors": [
+        { "rigId": "luca", "variant": "apprentice", "pose": "bow", "x": 420, "endX": 760, "y": 655, "scale": 1.1 },
+        { "rigId": "alva", "variant": "scholar", "pose": "idle", "x": 1160, "y": 645, "scale": 1.14, "flipX": true }
+      ],
+      "vfx": ["dustMotes"],
+      "subtitle": { "text": "多年后，少年叩开他的门——赫尔曼之子，卢卡", "highlight": "赫尔曼之子，卢卡" }
+    },
+    {
+      "id": "s11-act2-teaching",
+      "chapterLabel": "第二幕 · 倾囊相授",
+      "startFrame": 856,
+      "endFrame": 972,
+      "environment": "lorenzLab",
+      "transition": "flash",
+      "theme": { "bgTop": "#21160c", "bgBottom": "#402b18", "accentGlow": "#ffd15c", "rimLight": "#fef08a" },
+      "camera": { "startScale": 1.12, "endScale": 1.24, "startOffsetX": 140, "endOffsetX": 100 },
+      "actors": [
+        { "rigId": "alva", "variant": "scholar", "pose": "lecture", "x": 620, "y": 645, "scale": 1.16 },
+        { "rigId": "luca", "variant": "apprentice", "pose": "work", "x": 960, "y": 655, "scale": 1.12, "flipX": true }
+      ],
+      "vfx": ["dustMotes"],
+      "subtitle": { "text": "阿尔瓦收他为徒，倾囊相授", "highlight": "倾囊相授" }
+    },
+    {
+      "id": "s12-act2-talent",
+      "chapterLabel": "第二幕 · 天才学徒",
+      "startFrame": 973,
+      "endFrame": 1090,
+      "environment": "blueprintVoid",
+      "transition": "zoomSnap",
+      "theme": { "bgTop": "#051426", "bgBottom": "#0b294d", "accentGlow": "#4fd8ff", "rimLight": "#bae6fd" },
+      "camera": { "startScale": 1.16, "endScale": 1.34, "startOffsetY": 30, "endOffsetY": 60 },
+      "actors": [
+        { "rigId": "luca", "variant": "apprentice", "pose": "work", "x": 960, "y": 660, "scale": 1.26 }
+      ],
+      "vfx": ["dustMotes"],
+      "subtitle": { "text": "少年天赋惊人，像父亲的影子重新活了过来", "highlight": "父亲的影子" }
+    },
+    {
+      "id": "s13-act2-finalstep",
+      "chapterLabel": "第二幕 · 咫尺巅峰",
+      "startFrame": 1091,
+      "endFrame": 1208,
+      "environment": "lorenzLab",
+      "transition": "flash",
+      "theme": { "bgTop": "#0c1424", "bgBottom": "#182845", "accentGlow": "#4fd8ff", "rimLight": "#a8ecff" },
+      "camera": { "startScale": 1.0, "endScale": 1.12 },
+      "actors": [
+        { "rigId": "alva", "variant": "scholar", "pose": "reachOut", "x": 740, "y": 645, "scale": 1.14 },
+        { "rigId": "luca", "variant": "apprentice", "pose": "work", "x": 1140, "y": 655, "scale": 1.12, "flipX": true }
+      ],
+      "vfx": ["teslaArcs", "dustMotes"],
+      "subtitle": { "text": "师徒并肩，离完美机器只差最后一步", "highlight": "最后一步" }
+    },
+    {
+      "id": "s14-act3-doubt",
+      "chapterLabel": "第三幕 · 裂痕与指控",
+      "startFrame": 1209,
+      "endFrame": 1326,
+      "environment": "lorenzLab",
+      "transition": "slashCut",
+      "theme": { "bgTop": "#0f111f", "bgBottom": "#221833", "accentGlow": "#f43f5e", "rimLight": "#fda4af" },
+      "camera": { "startScale": 1.1, "endScale": 1.24, "handheldShake": 3 },
+      "actors": [
+        { "rigId": "luca", "variant": "apprentice", "pose": "accuse", "x": 640, "endX": 740, "y": 655, "scale": 1.16 },
+        { "rigId": "alva", "variant": "scholar", "pose": "behindBack", "x": 1220, "y": 645, "scale": 1.16 }
+      ],
+      "vfx": ["teslaArcs"],
+      "subtitle": { "text": "可卢卡渐渐认定：老师窃取了父亲的成果", "highlight": "窃取了父亲的成果" }
+    },
+    {
+      "id": "s15-act3-scandal",
+      "chapterLabel": "第三幕 · 专利风波",
+      "startFrame": 1327,
+      "endFrame": 1444,
+      "environment": "cityStreetNews",
+      "transition": "wipeLeft",
+      "theme": { "bgTop": "#16131f", "bgBottom": "#2b2438", "accentGlow": "#f59e0b", "rimLight": "#fde68a" },
+      "camera": { "startScale": 1.0, "endScale": 1.14 },
+      "actors": [
+        { "rigId": "luca", "variant": "apprentice", "pose": "accuse", "x": 960, "y": 665, "scale": 1.15 }
+      ],
+      "vfx": ["flyingNewspapers"],
+      "subtitle": { "text": "他公开指控恩师是小偷，专利之争轰动全城", "highlight": "专利之争" }
+    },
+    {
+      "id": "s16-act3-silence",
+      "chapterLabel": "第三幕 · 冰冷沉默",
+      "startFrame": 1445,
+      "endFrame": 1564,
+      "environment": "lorenzLab",
+      "transition": "flash",
+      "theme": { "bgTop": "#0b0f1c", "bgBottom": "#161e36", "accentGlow": "#94a3b8", "rimLight": "#e2e8f0" },
+      "camera": { "startScale": 1.24, "endScale": 1.46, "startOffsetY": 90, "endOffsetY": 120 },
+      "actors": [
+        { "rigId": "alva", "variant": "scholar", "pose": "behindBack", "x": 960, "y": 650, "scale": 1.22 }
+      ],
+      "vfx": ["dustMotes"],
+      "subtitle": { "text": "高傲的阿尔瓦不屑辩解，师徒情谊名存实亡", "highlight": "师徒情谊" }
+    },
+    {
+      "id": "s17-act3-overload",
+      "chapterLabel": "第三幕 · 深夜过载",
+      "startFrame": 1565,
+      "endFrame": 1682,
+      "environment": "lorenzLab",
+      "transition": "zoomSnap",
+      "theme": { "bgTop": "#080f1f", "bgBottom": "#122447", "accentGlow": "#38bdf8", "rimLight": "#bae6fd" },
+      "camera": { "startScale": 1.06, "endScale": 1.22, "handheldShake": 5 },
+      "actors": [
+        { "rigId": "luca", "variant": "apprentice", "pose": "electrocuted", "x": 1160, "y": 655, "scale": 1.14, "flipX": true }
+      ],
+      "vfx": ["teslaArcs", "electroSparks"],
+      "subtitle": { "text": "某个深夜，实验室的线圈再一次过载", "highlight": "再一次过载" }
+    },
+    {
+      "id": "s18-act3-secondblast",
+      "chapterLabel": "第三幕 · 历史重演",
+      "startFrame": 1683,
+      "endFrame": 1799,
+      "environment": "labExplosion",
+      "transition": "whiteFlash",
+      "theme": { "bgTop": "#1f0704", "bgBottom": "#521408", "accentGlow": "#ff6a1a", "rimLight": "#fef08a" },
+      "camera": { "startScale": 1.04, "endScale": 1.26, "handheldShake": 8, "shakeAtFrame": 1694, "shakeIntensity": 18 },
+      "actors": [
+        { "rigId": "alva", "variant": "scholar", "pose": "fallen", "x": 760, "endX": 540, "y": 640, "endY": 620, "scale": 1.12 },
+        { "rigId": "luca", "variant": "injured", "pose": "electrocuted", "x": 1140, "endX": 1380, "y": 640, "endY": 600, "scale": 1.14 }
+      ],
+      "vfx": ["explosionBurst", "teslaArcs"],
+      "subtitle": { "text": "历史重演——如出一辙的爆炸", "highlight": "如出一辙的爆炸", "impactFrame": 1694 }
+    },
+    {
+      "id": "s19-act4-braininjury",
+      "chapterLabel": "第四幕 · 破碎的记忆",
+      "startFrame": 1800,
+      "endFrame": 1917,
+      "environment": "labAshes",
+      "transition": "flash",
+      "theme": { "bgTop": "#0e1118", "bgBottom": "#1d2433", "accentGlow": "#38bdf8", "rimLight": "#bae6fd" },
+      "camera": { "startScale": 1.18, "endScale": 1.36, "startOffsetY": -30, "endOffsetY": -10 },
+      "actors": [
+        { "rigId": "luca", "variant": "injured", "pose": "fallen", "x": 960, "y": 660, "scale": 1.22 }
+      ],
+      "vfx": ["smokeWisps"],
+      "subtitle": { "text": "卢卡的大脑被电流灼伤，记忆支离破碎", "highlight": "记忆支离破碎" }
+    },
+    {
+      "id": "s20-act4-trial",
+      "chapterLabel": "第四幕 · 罪名加身",
+      "startFrame": 1918,
+      "endFrame": 2034,
+      "environment": "courtroom",
+      "transition": "slashCut",
+      "theme": { "bgTop": "#170e09", "bgBottom": "#2e1c12", "accentGlow": "#ef4444", "rimLight": "#fca5a5" },
+      "camera": { "startScale": 1.0, "endScale": 1.16, "shakeAtFrame": 1952, "shakeIntensity": 10 },
+      "actors": [
+        { "rigId": "luca", "variant": "prisoner", "pose": "chained", "x": 1260, "y": 660, "scale": 1.14, "flipX": true }
+      ],
+      "vfx": ["dustMotes"],
+      "subtitle": { "text": "谋杀、盗窃专利……所有罪名都压在他身上", "highlight": "所有罪名", "impactFrame": 1952 }
+    },
+    {
+      "id": "s21-act4-gallows",
+      "chapterLabel": "第四幕 · 绞刑与囚笼",
+      "startFrame": 2035,
+      "endFrame": 2160,
+      "environment": "gallows",
+      "transition": "wipeRight",
+      "theme": { "bgTop": "#1c0d14", "bgBottom": "#4a1e24", "accentGlow": "#fb923c", "rimLight": "#fed7aa" },
+      "camera": { "startScale": 1.0, "endScale": 1.12 },
+      "actors": [
+        { "rigId": "luca", "variant": "prisoner", "pose": "chained", "x": 860, "y": 465, "scale": 0.85 }
+      ],
+      "vfx": ["smokeWisps"],
+      "subtitle": { "text": "他被判绞刑，最终身陷囹圄", "highlight": "绞刑" }
+    },
+    {
+      "id": "s22-act4-blackeye",
+      "chapterLabel": "第四幕 · 漆黑之眼",
+      "startFrame": 2161,
+      "endFrame": 2285,
+      "environment": "cultistChapel",
+      "transition": "irisOpen",
+      "theme": { "bgTop": "#0b0714", "bgBottom": "#1e1233", "accentGlow": "#a855f7", "rimLight": "#d8b4fe" },
+      "camera": { "startScale": 1.0, "endScale": 1.14 },
+      "actors": [
+        { "rigId": "hermitCast", "variant": "cultist", "x": 620, "endX": 700, "y": 650, "scale": 1.08 },
+        { "rigId": "hermitCast", "variant": "cultist", "x": 1300, "endX": 1220, "y": 650, "scale": 1.08, "flipX": true },
+        { "rigId": "alva", "variant": "scholar", "pose": "fallen", "x": 960, "y": 670, "scale": 1.08 }
+      ],
+      "vfx": ["dustMotes"],
+      "subtitle": { "text": "废墟中的阿尔瓦，被信奉漆黑之眼的信众救起", "highlight": "漆黑之眼" }
+    },
+    {
+      "id": "s23-act4-rebirth",
+      "chapterLabel": "第四幕 · 隐士诞生",
+      "startFrame": 2286,
+      "endFrame": 2411,
+      "environment": "cultistChapel",
+      "transition": "zoomSnap",
+      "theme": { "bgTop": "#090614", "bgBottom": "#1a1136", "accentGlow": "#4fd8ff", "rimLight": "#d8b4fe" },
+      "camera": { "startScale": 1.08, "endScale": 1.28, "startOffsetY": -30, "endOffsetY": 40 },
+      "actors": [
+        { "rigId": "alva", "variant": "hermit", "pose": "staffRaise", "x": 960, "y": 655, "scale": 1.22 }
+      ],
+      "vfx": ["lightningStrike", "dustMotes"],
+      "subtitle": { "text": "他执起法杖，化身掌控雷电的隐士", "highlight": "隐士" }
+    },
+    {
+      "id": "s24-act4-chalk",
+      "chapterLabel": "第四幕 · 未竟的蓝图",
+      "startFrame": 2412,
+      "endFrame": 2536,
+      "environment": "prisonCellStone",
+      "transition": "wipeLeft",
+      "theme": { "bgTop": "#0c1018", "bgBottom": "#1c2433", "accentGlow": "#93c5fd", "rimLight": "#dbeafe" },
+      "camera": { "startScale": 1.02, "endScale": 1.16, "startOffsetX": -30, "endOffsetX": 30 },
+      "actors": [
+        { "rigId": "luca", "variant": "prisoner", "pose": "drawChalk", "x": 860, "endX": 1020, "y": 655, "scale": 1.14 }
+      ],
+      "vfx": ["chalkReveal", "dustMotes"],
+      "subtitle": { "text": "牢房里，卢卡用残缺的记忆一遍遍画着蓝图", "highlight": "一遍遍画着蓝图" }
+    },
+    {
+      "id": "s25-act5-manor",
+      "chapterLabel": "第五幕 · 欧利蒂丝庄园",
+      "startFrame": 2537,
+      "endFrame": 2657,
+      "environment": "stormManor",
+      "transition": "flash",
+      "theme": { "bgTop": "#070b14", "bgBottom": "#141d30", "accentGlow": "#60a5fa", "rimLight": "#bfdbfe" },
+      "camera": { "startScale": 1.0, "endScale": 1.14 },
+      "actors": [
+        { "rigId": "luca", "variant": "prisoner", "pose": "walk", "x": 520, "endX": 960, "y": 665, "scale": 1.12 }
+      ],
+      "vfx": ["rainMist", "lightningStrike"],
+      "subtitle": { "text": "一封邀请函，把他带进了欧利蒂丝庄园", "highlight": "欧利蒂丝庄园" }
+    },
+    {
+      "id": "s26-act5-reunion",
+      "chapterLabel": "第五幕 · 宿命重逢",
+      "startFrame": 2658,
+      "endFrame": 2777,
+      "environment": "stormManor",
+      "transition": "slashCut",
+      "theme": { "bgTop": "#080717", "bgBottom": "#1b1438", "accentGlow": "#a855f7", "rimLight": "#d8b4fe" },
+      "camera": { "startScale": 1.02, "endScale": 1.18 },
+      "actors": [
+        { "rigId": "alva", "variant": "hermit", "pose": "idle", "x": 1240, "y": 560, "scale": 1.2, "flipX": true },
+        { "rigId": "luca", "variant": "prisoner", "pose": "lookUp", "x": 660, "endX": 740, "y": 670, "scale": 1.1 }
+      ],
+      "vfx": ["rainMist", "lightningStrike"],
+      "subtitle": { "text": "雷光之中，他再次见到了那个熟悉的身影", "highlight": "熟悉的身影" }
+    },
+    {
+      "id": "s27-act5-charges",
+      "chapterLabel": "第五幕 · 正负电荷",
+      "startFrame": 2778,
+      "endFrame": 2897,
+      "environment": "stormManor",
+      "transition": "whiteFlash",
+      "theme": { "bgTop": "#090717", "bgBottom": "#1f153b", "accentGlow": "#4fd8ff", "rimLight": "#e9d5ff" },
+      "camera": { "startScale": 1.06, "endScale": 1.22, "handheldShake": 4 },
+      "actors": [
+        { "rigId": "alva", "variant": "hermit", "pose": "castCharge", "x": 640, "endX": 720, "y": 650, "scale": 1.16 },
+        { "rigId": "luca", "variant": "prisoner", "pose": "accuse", "x": 1280, "endX": 1200, "y": 660, "scale": 1.14, "flipX": true }
+      ],
+      "vfx": ["chargeSymbols", "rainMist"],
+      "subtitle": { "text": "正负电荷相连，师徒命运再次锁在一起", "highlight": "正负电荷" }
+    },
+    {
+      "id": "s28-act5-split",
+      "chapterLabel": "第五幕 · 咫尺深渊",
+      "startFrame": 2898,
+      "endFrame": 3018,
+      "environment": "blueprintVoid",
+      "transition": "slashCut",
+      "theme": { "bgTop": "#050d1c", "bgBottom": "#121f3d", "accentGlow": "#c084fc", "rimLight": "#e9d5ff" },
+      "camera": { "startScale": 1.14, "endScale": 1.28 },
+      "actors": [
+        { "rigId": "luca", "variant": "prisoner", "pose": "reachOut", "x": 620, "endX": 720, "y": 660, "scale": 1.18 },
+        { "rigId": "alva", "variant": "hermit", "pose": "reachOut", "x": 1300, "endX": 1200, "y": 650, "scale": 1.18, "flipX": true }
+      ],
+      "vfx": ["chargeSymbols", "dustMotes"],
+      "subtitle": { "text": "一个想证明自己没错，一个再也不信人心", "highlight": "再也不信人心" }
+    },
+    {
+      "id": "s29-epilogue-memory",
+      "chapterLabel": "终章 · 如果当年",
+      "startFrame": 3019,
+      "endFrame": 3243,
+      "environment": "lorenzLab",
+      "transition": "whiteFlash",
+      "theme": { "bgTop": "#261a0e", "bgBottom": "#4d341a", "accentGlow": "#ffd15c", "rimLight": "#fff2b2" },
+      "camera": { "startScale": 1.0, "endScale": 1.12 },
+      "actors": [
+        { "rigId": "alva", "variant": "scholar", "pose": "lecture", "x": 780, "endX": 830, "y": 645, "scale": 1.14 },
+        { "rigId": "luca", "variant": "apprentice", "pose": "work", "x": 1120, "endX": 1070, "y": 655, "scale": 1.12, "flipX": true }
+      ],
+      "vfx": ["dustMotes", "soulFireflies"],
+      "subtitle": { "text": "如果当年多一句解释", "highlight": "多一句解释" },
+      "subtitles": [
+        { "startFrame": 3019, "endFrame": 3130, "text": "如果当年多一句解释", "highlight": "多一句解释" },
+        { "startFrame": 3131, "endFrame": 3243, "text": "如果当年少一分猜忌", "highlight": "少一分猜忌" }
+      ]
+    },
+    {
+      "id": "s30-epilogue-ashes",
+      "chapterLabel": "终章 · 完美机器",
+      "startFrame": 3244,
+      "endFrame": 3473,
+      "environment": "labAshes",
+      "transition": "flash",
+      "theme": { "bgTop": "#121318", "bgBottom": "#242630", "accentGlow": "#fb923c", "rimLight": "#fed7aa" },
+      "camera": { "startScale": 1.06, "endScale": 1.2 },
+      "actors": [
+        { "rigId": "alva", "variant": "scholar", "pose": "holdPapers", "x": 960, "y": 650, "scale": 1.18 }
+      ],
+      "vfx": ["embers", "smokeWisps"],
+      "subtitle": { "text": "那台完美的机器，或许早已造好", "highlight": "早已造好" },
+      "subtitles": [
+        { "startFrame": 3244, "endFrame": 3358, "text": "那台完美的机器，或许早已造好", "highlight": "早已造好" },
+        { "startFrame": 3359, "endFrame": 3473, "text": "坏掉的，只有人心", "highlight": "人心" }
+      ]
+    },
+    {
+      "id": "s31-epilogue-rain",
+      "chapterLabel": "终章 · 公式与人情",
+      "startFrame": 3474,
+      "endFrame": 3713,
+      "environment": "stormManor",
+      "transition": "irisOpen",
+      "theme": { "bgTop": "#060912", "bgBottom": "#131b2e", "accentGlow": "#4fd8ff", "rimLight": "#bae6fd" },
+      "camera": { "startScale": 1.0, "endScale": 1.1 },
+      "actors": [
+        { "rigId": "alva", "variant": "hermit", "pose": "behindBack", "x": 1160, "endX": 1460, "y": 640, "scale": 1.08 },
+        { "rigId": "luca", "variant": "prisoner", "pose": "idle", "x": 740, "y": 665, "scale": 1.08 }
+      ],
+      "vfx": ["rainMist", "soulFireflies"],
+      "subtitle": { "text": "公式能推演宇宙", "highlight": "宇宙" },
+      "subtitles": [
+        { "startFrame": 3474, "endFrame": 3593, "text": "公式能推演宇宙", "highlight": "宇宙" },
+        { "startFrame": 3594, "endFrame": 3713, "text": "却推演不出人情", "highlight": "人情" }
+      ]
+    },
+    {
+      "id": "s32-outro",
+      "chapterLabel": "终章 · 评论区互动",
+      "startFrame": 3714,
+      "endFrame": 3959,
+      "environment": "blueprintVoid",
+      "transition": "flash",
+      "theme": { "bgTop": "#040c1a", "bgBottom": "#0c1d38", "accentGlow": "#ffd15c", "rimLight": "#fff2b2" },
+      "camera": { "startScale": 1.0, "endScale": 1.08 },
+      "actors": [
+        { "rigId": "alva", "variant": "hermit", "pose": "idle", "x": 680, "y": 650, "scale": 1.12 },
+        { "rigId": "luca", "variant": "prisoner", "pose": "idle", "x": 1240, "y": 660, "scale": 1.12, "flipX": true }
+      ],
+      "vfx": ["chargeSymbols", "soulFireflies"],
+      "subtitle": { "text": "你站隐士，还是囚徒？", "highlight": "隐士" },
+      "subtitles": [
+        { "startFrame": 3714, "endFrame": 3836, "text": "你站隐士，还是囚徒？", "highlight": "隐士" },
+        { "startFrame": 3837, "endFrame": 3959, "text": "评论区告诉我你的答案", "highlight": "评论区告诉我" }
+      ]
+    }
+  ]
+}

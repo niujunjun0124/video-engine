@@ -2,7 +2,7 @@ import React from 'react';
 import { Composition } from 'remotion';
 import { EpicVectorVideo } from './compositions/EpicVectorVideo';
 import type { Storyboard } from './types/storyboard';
-import defaultStory from '../stories/idv-leo-emma-bgm.json';
+import defaultStory from '../stories/idv-hermit-prisoner-bgm.json';
 
 export const RemotionRoot: React.FC = () => {
   return (

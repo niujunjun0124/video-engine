@@ -1,0 +1,150 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EpicVectorStoryboard",
+  "type": "object",
+  "required": [
+    "projectId",
+    "seriesTitle",
+    "fps",
+    "width",
+    "height",
+    "scenes"
+  ],
+  "properties": {
+    "projectId": {
+      "type": "string"
+    },
+    "seriesTitle": {
+      "type": "string"
+    },
+    "fps": {
+      "type": "integer",
+      "default": 30
+    },
+    "width": {
+      "type": "integer",
+      "default": 1920
+    },
+    "height": {
+      "type": "integer",
+      "default": 1080
+    },
+    "audio": {
+      "type": "object",
+      "properties": {
+        "bgmPath": {
+          "type": "string"
+        },
+        "volume": {
+          "type": "number",
+          "default": 0.85
+        }
+      }
+    },
+    "scenes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "chapterLabel",
+          "startFrame",
+          "endFrame",
+          "theme",
+          "subtitle",
+          "actors"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "chapterLabel": {
+            "type": "string"
+          },
+          "startFrame": {
+            "type": "integer"
+          },
+          "endFrame": {
+            "type": "integer"
+          },
+          "environment": {
+            "type": "string",
+            "enum": [
+              "prison",
+              "icecrown",
+              "blackTemple",
+              "holyHall",
+              "voidStarfield"
+            ]
+          },
+          "theme": {
+            "type": "object",
+            "required": [
+              "bgTop",
+              "bgBottom",
+              "accentGlow",
+              "rimLight"
+            ],
+            "properties": {
+              "bgTop": {
+                "type": "string"
+              },
+              "bgBottom": {
+                "type": "string"
+              },
+              "accentGlow": {
+                "type": "string"
+              },
+              "rimLight": {
+                "type": "string"
+              }
+            }
+          },
+          "camera": {
+            "type": "object",
+            "properties": {
+              "startScale": {
+                "type": "number"
+              },
+              "endScale": {
+                "type": "number"
+              },
+              "shakeAtFrame": {
+                "type": "integer"
+              },
+              "shakeIntensity": {
+                "type": "number"
+              }
+            }
+          },
+          "actors": {
+            "type": "array"
+          },
+          "vfx": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "subtitle": {
+            "type": "object",
+            "required": [
+              "text"
+            ],
+            "properties": {
+              "text": {
+                "type": "string"
+              },
+              "highlight": {
+                "type": "string"
+              },
+              "impactFrame": {
+                "type": "integer"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

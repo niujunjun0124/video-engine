@@ -1,5 +1,6 @@
 import type { SceneSpec } from '../types/storyboard';
 import { clamp, easeOutCubic, lerp, mulberry32 } from './math';
+import { drawHermitEnvironment, drawHermitVfx } from './hermitWorld';
 
 export function drawEnvironment(
   ctx: CanvasRenderingContext2D,
@@ -28,6 +29,10 @@ export function drawEnvironment(
   glow.addColorStop(1, 'rgba(0,0,0,0)');
   ctx.fillStyle = glow;
   ctx.fillRect(0, 0, width, height);
+
+  if (drawHermitEnvironment(ctx, scene, width, height, localFrame)) {
+    return;
+  }
 
   if (scene.environment === 'prison') {
     // Vertical dungeon iron bars
@@ -757,6 +762,9 @@ export function drawVfxLayer(
   const impactFrame = scene.subtitle.impactFrame ?? scene.startFrame + 30;
 
   for (const fx of scene.vfx) {
+    if (drawHermitVfx(ctx, scene, width, height, frame, localFrame, fx)) {
+      continue;
+    }
     if (fx === 'magicCircle') {
       ctx.save();
       ctx.translate(width * 0.5, height * 0.79);

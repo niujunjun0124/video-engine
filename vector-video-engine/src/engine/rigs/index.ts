@@ -10,6 +10,9 @@ import { drawJailer } from './jailer';
 import { drawLeo } from './leo';
 import { drawEmma } from './emma';
 import { drawIdvSupport } from './idvSupport';
+import { drawAlva } from './alva';
+import { drawLuca } from './luca';
+import { drawHermitCast } from './hermitCast';
 
 export interface RigContext {
   ctx: CanvasRenderingContext2D;
@@ -34,6 +37,9 @@ const REGISTRY: Record<string, RigRenderer> = {
   leo: drawLeo,
   emma: drawEmma,
   idvSupport: drawIdvSupport,
+  alva: drawAlva,
+  luca: drawLuca,
+  hermitCast: drawHermitCast,
 };
 
 export function registerRig(id: string, renderer: RigRenderer): void {

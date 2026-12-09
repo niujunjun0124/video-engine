@@ -22,7 +22,18 @@ export type EnvironmentType =
   | 'asylumElectro'
   | 'oletusManor'
   | 'rocketChairGarden'
-  | 'armsFactoryRuins';
+  | 'armsFactoryRuins'
+  | 'lorenzLab'
+  | 'labExplosion'
+  | 'labAshes'
+  | 'lectureHall'
+  | 'cityStreetNews'
+  | 'courtroom'
+  | 'gallows'
+  | 'prisonCellStone'
+  | 'cultistChapel'
+  | 'stormManor'
+  | 'blueprintVoid';
 
 export type TransitionType =
   | 'flash'
@@ -61,7 +72,15 @@ export type VfxType =
   | 'electroSparks'
   | 'puppetEmbers'
   | 'thistlePetals'
-  | 'rainMist';
+  | 'rainMist'
+  | 'chalkReveal'
+  | 'teslaArcs'
+  | 'chargeSymbols'
+  | 'flyingNewspapers'
+  | 'lightningStrike'
+  | 'explosionBurst'
+  | 'dustMotes'
+  | 'smokeWisps';
 
 export interface SceneTheme {
   bgTop: string;
