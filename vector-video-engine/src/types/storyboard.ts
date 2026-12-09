@@ -1,0 +1,144 @@
+export type EnvironmentType =
+  | 'prison'
+  | 'icecrown'
+  | 'blackTemple'
+  | 'holyHall'
+  | 'voidStarfield'
+  | 'quelthalas'
+  | 'sunwell'
+  | 'lordaeronThrone'
+  | 'undercity'
+  | 'wrathgate'
+  | 'burningTree'
+  | 'shatteredSky'
+  | 'crackedIceReflection'
+  | 'silvermoonWall'
+  | 'mawAbyss'
+  | 'shadowlandsHall'
+  | 'soulAbyss'
+  | 'armsFactoryWarm'
+  | 'armsFactoryFire'
+  | 'whiteSandOrphanage'
+  | 'asylumElectro'
+  | 'oletusManor'
+  | 'rocketChairGarden'
+  | 'armsFactoryRuins';
+
+export type TransitionType =
+  | 'flash'
+  | 'wipeLeft'
+  | 'wipeRight'
+  | 'slashCut'
+  | 'irisOpen'
+  | 'zoomSnap'
+  | 'whiteFlash';
+
+export type VfxType =
+  | 'magicCircle'
+  | 'chains'
+  | 'chainShatter'
+  | 'clashSparks'
+  | 'hudTarget'
+  | 'felFlames'
+  | 'snow'
+  | 'shockwave'
+  | 'bansheeWail'
+  | 'shadowArrows'
+  | 'plagueMist'
+  | 'embers'
+  | 'tyndallRays'
+  | 'goldenLeaves'
+  | 'undeadHorde'
+  | 'frostmourneSoulRip'
+  | 'engulfingSmoke'
+  | 'venomArrowFlight'
+  | 'bansheeSmokeTransform'
+  | 'catapultMeteors'
+  | 'skyGlassShatter'
+  | 'ghostlyRuneChains'
+  | 'soulOrbMerge'
+  | 'soulFireflies'
+  | 'electroSparks'
+  | 'puppetEmbers'
+  | 'thistlePetals'
+  | 'rainMist';
+
+export interface SceneTheme {
+  bgTop: string;
+  bgBottom: string;
+  accentGlow: string;
+  rimLight: string;
+}
+
+export interface CameraSpec {
+  startScale?: number;
+  endScale?: number;
+  offsetX?: number;
+  offsetY?: number;
+  startOffsetX?: number;
+  endOffsetX?: number;
+  startOffsetY?: number;
+  endOffsetY?: number;
+  startRotation?: number;
+  endRotation?: number;
+  handheldShake?: number;
+  shakeAtFrame?: number;
+  shakeIntensity?: number;
+}
+
+export interface ActorSpec {
+  rigId: string;
+  variant?: string;
+  x: number;
+  y: number;
+  endX?: number;
+  endY?: number;
+  scale?: number;
+  flipX?: boolean;
+  pose?: string;
+  params?: Record<string, number | string | boolean>;
+}
+
+export interface SubtitleSpec {
+  text: string;
+  highlight?: string;
+  impactFrame?: number;
+}
+
+export interface SubtitleCue {
+  startFrame: number;
+  endFrame: number;
+  text: string;
+  highlight?: string;
+  impactFrame?: number;
+}
+
+export interface SceneSpec {
+  id: string;
+  chapterLabel: string;
+  startFrame: number;
+  endFrame: number;
+  environment: EnvironmentType;
+  transition?: TransitionType;
+  theme: SceneTheme;
+  camera?: CameraSpec;
+  actors: ActorSpec[];
+  vfx: VfxType[];
+  subtitle: SubtitleSpec;
+  subtitles?: SubtitleCue[];
+}
+
+export interface Storyboard {
+  projectId: string;
+  seriesTitle: string;
+  fps: number;
+  width: number;
+  height: number;
+  audio?: {
+    bgmPath?: string;
+    volume?: number;
+    loop?: boolean;
+    silenceRanges?: [number, number][];
+  };
+  scenes: SceneSpec[];
+}

@@ -1,0 +1,21 @@
+{
+  "name": "epic-vector-video-engine",
+  "version": "1.0.0",
+  "description": "Data-driven 2D cel-shaded vector motion graphics video engine for Remotion + HTML5 Canvas",
+  "scripts": {
+    "dev": "remotion studio src/index.ts",
+    "render:demo": "remotion render src/index.ts EpicVectorVideo out/wow-illidan-10s.mp4 --props=./stories/wow-illidan-10s.json",
+    "batch": "node scripts/batch-render.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.240",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.240"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "typescript": "^5.6.3"
+  }
+}

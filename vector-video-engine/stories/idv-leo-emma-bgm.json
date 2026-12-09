@@ -1,0 +1,512 @@
+{
+  "projectId": "idv-leo-emma-bgm",
+  "seriesTitle": "第五人格 · 厂长与园丁",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "audio": {
+    "bgmPath": "audio/bgm-1109-1.mp3",
+    "volume": 0.92,
+    "loop": false
+  },
+  "scenes": [
+    {
+      "id": "s01-flash-warm",
+      "chapterLabel": "— 序幕 · 极速闪切 ①",
+      "startFrame": 0,
+      "endFrame": 36,
+      "environment": "armsFactoryWarm",
+      "transition": "whiteFlash",
+      "theme": { "bgTop": "#24180c", "bgBottom": "#4a3016", "accentGlow": "#ffd15c", "rimLight": "#fff2b2" },
+      "camera": { "startScale": 1.06, "endScale": 1.2 },
+      "actors": [
+        { "rigId": "leo", "variant": "father", "pose": "patHead", "x": 850, "endX": 880, "y": 640, "scale": 1.1 },
+        { "rigId": "emma", "variant": "child", "pose": "holdDad", "x": 1070, "endX": 1015, "y": 690, "scale": 1.05 }
+      ],
+      "vfx": ["tyndallRays", "goldenLeaves"],
+      "subtitle": { "text": "昔日军工厂最温暖的父女", "highlight": "最温暖的父女" }
+    },
+    {
+      "id": "s02-flash-fire",
+      "chapterLabel": "— 序幕 · 极速闪切 ②",
+      "startFrame": 37,
+      "endFrame": 71,
+      "environment": "armsFactoryFire",
+      "transition": "whiteFlash",
+      "theme": { "bgTop": "#1c0704", "bgBottom": "#4a1208", "accentGlow": "#ff551a", "rimLight": "#ffb380" },
+      "camera": { "startScale": 1.1, "endScale": 1.26, "handheldShake": 4 },
+      "actors": [
+        { "rigId": "leo", "variant": "burning", "pose": "despair", "x": 960, "y": 640, "scale": 1.18 }
+      ],
+      "vfx": ["embers", "puppetEmbers"],
+      "subtitle": { "text": "一夜之间化作烈火灰烬", "highlight": "烈火灰烬" }
+    },
+    {
+      "id": "s03-flash-asylum",
+      "chapterLabel": "— 序幕 · 极速闪切 ③",
+      "startFrame": 72,
+      "endFrame": 107,
+      "environment": "asylumElectro",
+      "transition": "whiteFlash",
+      "theme": { "bgTop": "#06101c", "bgBottom": "#0f2438", "accentGlow": "#38bdf8", "rimLight": "#bae6fd" },
+      "camera": { "startScale": 1.12, "endScale": 1.25, "handheldShake": 6 },
+      "actors": [
+        { "rigId": "emma", "variant": "asylum", "pose": "electroshock", "x": 960, "y": 660, "scale": 1.2 }
+      ],
+      "vfx": ["electroSparks"],
+      "subtitle": { "text": "疯人院里被电击碾碎的记忆", "highlight": "碾碎的记忆" }
+    },
+    {
+      "id": "s04-flash-reunion",
+      "chapterLabel": "— 序幕 · 极速闪切 ④",
+      "startFrame": 108,
+      "endFrame": 141,
+      "environment": "armsFactoryRuins",
+      "transition": "slashCut",
+      "theme": { "bgTop": "#0b0d17", "bgBottom": "#1d2233", "accentGlow": "#ef4444", "rimLight": "#fca5a5" },
+      "camera": { "startScale": 1.05, "endScale": 1.18 },
+      "actors": [
+        { "rigId": "leo", "variant": "hunter", "pose": "swingShark", "x": 680, "y": 640, "scale": 1.15 },
+        { "rigId": "emma", "variant": "gardener", "pose": "faceFather", "x": 1240, "y": 670, "scale": 1.1, "flipX": true }
+      ],
+      "vfx": ["rainMist", "puppetEmbers"],
+      "subtitle": { "text": "相见不相识：欧利蒂丝庄园最虐父女局", "highlight": "相见不相识" }
+    },
+    {
+      "id": "s05-act1-dream",
+      "chapterLabel": "第一幕 · 军工厂的暖阳",
+      "startFrame": 142,
+      "endFrame": 260,
+      "environment": "armsFactoryWarm",
+      "transition": "irisOpen",
+      "theme": { "bgTop": "#26190d", "bgBottom": "#4d3319", "accentGlow": "#f59e0b", "rimLight": "#fde68a" },
+      "camera": { "startScale": 1.0, "endScale": 1.12, "startOffsetX": -30, "endOffsetX": 30 },
+      "actors": [
+        { "rigId": "leo", "variant": "father", "pose": "patHead", "x": 810, "endX": 865, "y": 650, "scale": 1.12 },
+        { "rigId": "emma", "variant": "child", "pose": "holdDad", "x": 1090, "endX": 995, "y": 700, "scale": 1.05 }
+      ],
+      "vfx": ["tyndallRays", "goldenLeaves"],
+      "subtitle": { "text": "那时的里奥，只是想给女儿丽莎一个温暖的家", "highlight": "温暖的家" }
+    },
+    {
+      "id": "s06-act1-factory",
+      "chapterLabel": "第一幕 · 军工厂的暖阳",
+      "startFrame": 261,
+      "endFrame": 380,
+      "environment": "armsFactoryWarm",
+      "transition": "wipeLeft",
+      "theme": { "bgTop": "#1f150c", "bgBottom": "#3d2814", "accentGlow": "#d97706", "rimLight": "#fcd34d" },
+      "camera": { "startScale": 1.04, "endScale": 1.14 },
+      "actors": [
+        { "rigId": "leo", "variant": "father", "pose": "idle", "x": 960, "y": 650, "scale": 1.16 }
+      ],
+      "vfx": ["tyndallRays"],
+      "subtitle": { "text": "他倾尽所有买下军工厂，以为幸福触手可及", "highlight": "军工厂" }
+    },
+    {
+      "id": "s07-act1-lawyer",
+      "chapterLabel": "第一幕 · 信任与背叛",
+      "startFrame": 381,
+      "endFrame": 499,
+      "environment": "armsFactoryWarm",
+      "transition": "wipeRight",
+      "theme": { "bgTop": "#14161f", "bgBottom": "#272b3d", "accentGlow": "#94a3b8", "rimLight": "#cbd5e1" },
+      "camera": { "startScale": 1.02, "endScale": 1.15 },
+      "actors": [
+        { "rigId": "leo", "variant": "father", "pose": "idle", "x": 740, "endX": 780, "y": 650, "scale": 1.1 },
+        { "rigId": "idvSupport", "variant": "lawyer", "x": 1280, "endX": 1120, "y": 665, "scale": 1.12 }
+      ],
+      "vfx": ["rainMist"],
+      "subtitle": { "text": "直到他最信任的朋友——律师弗雷迪走进工厂", "highlight": "律师弗雷迪" }
+    },
+    {
+      "id": "s08-act1-betrayal",
+      "chapterLabel": "第一幕 · 信任与背叛",
+      "startFrame": 500,
+      "endFrame": 618,
+      "environment": "armsFactoryRuins",
+      "transition": "slashCut",
+      "theme": { "bgTop": "#160d18", "bgBottom": "#2e162e", "accentGlow": "#e11d48", "rimLight": "#fda4af" },
+      "camera": { "startScale": 1.06, "endScale": 1.2, "handheldShake": 3 },
+      "actors": [
+        { "rigId": "idvSupport", "variant": "lawyer", "x": 1280, "y": 660, "scale": 1.12 },
+        { "rigId": "leo", "variant": "father", "pose": "despair", "x": 700, "y": 660, "scale": 1.12 }
+      ],
+      "vfx": ["rainMist"],
+      "subtitle": { "text": "卷走全部财产，拐走妻子，只留给他巨额债务", "highlight": "巨额债务" }
+    },
+    {
+      "id": "s09-act1-lockin",
+      "chapterLabel": "第一幕 · 烈火焚身",
+      "startFrame": 619,
+      "endFrame": 736,
+      "environment": "armsFactoryFire",
+      "transition": "zoomSnap",
+      "theme": { "bgTop": "#1f0805", "bgBottom": "#4d140a", "accentGlow": "#ff551a", "rimLight": "#fdba74" },
+      "camera": { "startScale": 1.05, "endScale": 1.24, "handheldShake": 5 },
+      "actors": [
+        { "rigId": "leo", "variant": "burning", "pose": "despair", "x": 960, "y": 650, "scale": 1.2 }
+      ],
+      "vfx": ["embers", "puppetEmbers"],
+      "subtitle": { "text": "绝望的里奥反锁厂门，点燃了吞噬一切的大火", "highlight": "点燃了大火" }
+    },
+    {
+      "id": "s10-act1-ash",
+      "chapterLabel": "第一幕 · 烈火焚身",
+      "startFrame": 737,
+      "endFrame": 855,
+      "environment": "armsFactoryFire",
+      "transition": "flash",
+      "theme": { "bgTop": "#170505", "bgBottom": "#3d0c0c", "accentGlow": "#ef4444", "rimLight": "#fca5a5" },
+      "camera": { "startScale": 1.15, "endScale": 1.3, "handheldShake": 6 },
+      "actors": [
+        { "rigId": "leo", "variant": "hunter", "pose": "swingShark", "x": 960, "y": 640, "scale": 1.22 }
+      ],
+      "vfx": ["embers", "puppetEmbers", "shockwave"],
+      "subtitle": { "text": "烈火没能烧尽怨念，慈父死去，监管者厂长诞生", "highlight": "监管者厂长" }
+    },
+    {
+      "id": "s11-act2-orphan",
+      "chapterLabel": "第二幕 · 白沙街噩梦",
+      "startFrame": 856,
+      "endFrame": 972,
+      "environment": "whiteSandOrphanage",
+      "transition": "wipeLeft",
+      "theme": { "bgTop": "#0c111a", "bgBottom": "#1a2333", "accentGlow": "#60a5fa", "rimLight": "#bfdbfe" },
+      "camera": { "startScale": 1.0, "endScale": 1.14 },
+      "actors": [
+        { "rigId": "emma", "variant": "child", "pose": "crying", "x": 960, "y": 700, "scale": 1.12 }
+      ],
+      "vfx": ["rainMist"],
+      "subtitle": { "text": "而无依无靠的小丽莎，被送进了白沙街孤儿院", "highlight": "白沙街孤儿院" }
+    },
+    {
+      "id": "s12-act2-lonely",
+      "chapterLabel": "第二幕 · 白沙街噩梦",
+      "startFrame": 973,
+      "endFrame": 1090,
+      "environment": "whiteSandOrphanage",
+      "transition": "flash",
+      "theme": { "bgTop": "#090e17", "bgBottom": "#162030", "accentGlow": "#3b82f6", "rimLight": "#93c5fd" },
+      "camera": { "startScale": 1.08, "endScale": 1.18, "startOffsetY": 20, "endOffsetY": -10 },
+      "actors": [
+        { "rigId": "emma", "variant": "child", "pose": "crying", "x": 860, "y": 700, "scale": 1.15 }
+      ],
+      "vfx": ["rainMist"],
+      "subtitle": { "text": "冰冷的铁窗与黑暗，日复一日吞噬着她的童真", "highlight": "吞噬着她的童真" }
+    },
+    {
+      "id": "s13-act2-doctor",
+      "chapterLabel": "第二幕 · 疯人院电疗",
+      "startFrame": 1091,
+      "endFrame": 1208,
+      "environment": "asylumElectro",
+      "transition": "slashCut",
+      "theme": { "bgTop": "#06111c", "bgBottom": "#0e2236", "accentGlow": "#38bdf8", "rimLight": "#bae6fd" },
+      "camera": { "startScale": 1.05, "endScale": 1.16 },
+      "actors": [
+        { "rigId": "idvSupport", "variant": "doctor", "x": 740, "y": 650, "scale": 1.14 },
+        { "rigId": "emma", "variant": "asylum", "pose": "crying", "x": 1160, "y": 680, "scale": 1.12, "flipX": true }
+      ],
+      "vfx": ["electroSparks"],
+      "subtitle": { "text": "精神崩溃的她被推入疯人院，迎来了残酷电疗", "highlight": "残酷电疗" }
+    },
+    {
+      "id": "s14-act2-shock",
+      "chapterLabel": "第二幕 · 疯人院电疗",
+      "startFrame": 1209,
+      "endFrame": 1326,
+      "environment": "asylumElectro",
+      "transition": "whiteFlash",
+      "theme": { "bgTop": "#071524", "bgBottom": "#103252", "accentGlow": "#7dd3fc", "rimLight": "#e0f2fe" },
+      "camera": { "startScale": 1.14, "endScale": 1.3, "handheldShake": 8 },
+      "actors": [
+        { "rigId": "emma", "variant": "asylum", "pose": "electroshock", "x": 960, "y": 660, "scale": 1.24 }
+      ],
+      "vfx": ["electroSparks", "shockwave"],
+      "subtitle": { "text": "刺眼的高压电流，彻底击碎了丽莎的心智", "highlight": "击碎了心智" }
+    },
+    {
+      "id": "s15-act2-scarecrow",
+      "chapterLabel": "第二幕 · 幻觉与新生",
+      "startFrame": 1327,
+      "endFrame": 1444,
+      "environment": "rocketChairGarden",
+      "transition": "irisOpen",
+      "theme": { "bgTop": "#0f1a16", "bgBottom": "#1e332b", "accentGlow": "#34d399", "rimLight": "#a7f3d0" },
+      "camera": { "startScale": 1.0, "endScale": 1.12 },
+      "actors": [
+        { "rigId": "emma", "variant": "gardener", "pose": "idle", "x": 820, "y": 670, "scale": 1.12 },
+        { "rigId": "idvSupport", "variant": "scarecrow", "x": 1160, "y": 650, "scale": 1.15 }
+      ],
+      "vfx": ["goldenLeaves"],
+      "subtitle": { "text": "她分不清现实与幻觉，把稻草人当成了唯一的依靠", "highlight": "稻草人" }
+    },
+    {
+      "id": "s16-act2-emma",
+      "chapterLabel": "第二幕 · 幻觉与新生",
+      "startFrame": 1445,
+      "endFrame": 1564,
+      "environment": "rocketChairGarden",
+      "transition": "wipeRight",
+      "theme": { "bgTop": "#111c17", "bgBottom": "#243b2f", "accentGlow": "#fbbf24", "rimLight": "#fef08a" },
+      "camera": { "startScale": 1.04, "endScale": 1.16 },
+      "actors": [
+        { "rigId": "emma", "variant": "gardener", "pose": "dismantle", "x": 960, "y": 670, "scale": 1.18 }
+      ],
+      "vfx": ["goldenLeaves"],
+      "subtitle": { "text": "戴上草帽，拎起工具箱，丽莎改名为“艾玛·伍兹”", "highlight": "艾玛·伍兹" }
+    },
+    {
+      "id": "s17-act3-letter",
+      "chapterLabel": "第三幕 · 蓟花邀请函",
+      "startFrame": 1565,
+      "endFrame": 1682,
+      "environment": "oletusManor",
+      "transition": "wipeLeft",
+      "theme": { "bgTop": "#140d1f", "bgBottom": "#26183b", "accentGlow": "#c084fc", "rimLight": "#e9d5ff" },
+      "camera": { "startScale": 1.0, "endScale": 1.15 },
+      "actors": [
+        { "rigId": "emma", "variant": "gardener", "pose": "idle", "x": 960, "y": 680, "scale": 1.12 }
+      ],
+      "vfx": ["thistlePetals", "rainMist"],
+      "subtitle": { "text": "多年后，一封夹着复仇蓟花的邀请函送到她手中", "highlight": "复仇蓟花" }
+    },
+    {
+      "id": "s18-act3-manor",
+      "chapterLabel": "第三幕 · 踏入庄园",
+      "startFrame": 1683,
+      "endFrame": 1799,
+      "environment": "oletusManor",
+      "transition": "zoomSnap",
+      "theme": { "bgTop": "#0a0d17", "bgBottom": "#1b2238", "accentGlow": "#a855f7", "rimLight": "#d8b4fe" },
+      "camera": { "startScale": 1.04, "endScale": 1.2 },
+      "actors": [
+        { "rigId": "emma", "variant": "gardener", "pose": "run", "x": 960, "y": 680, "scale": 1.1 }
+      ],
+      "vfx": ["rainMist", "thistlePetals"],
+      "subtitle": { "text": "为了寻找失散的父亲，她踏入了欧利蒂丝庄园", "highlight": "欧利蒂丝庄园" }
+    },
+    {
+      "id": "s19-act3-ruins",
+      "chapterLabel": "第三幕 · 重回军工厂",
+      "startFrame": 1800,
+      "endFrame": 1917,
+      "environment": "armsFactoryRuins",
+      "transition": "flash",
+      "theme": { "bgTop": "#0d1017", "bgBottom": "#1f2433", "accentGlow": "#64748b", "rimLight": "#cbd5e1" },
+      "camera": { "startScale": 1.02, "endScale": 1.16 },
+      "actors": [
+        { "rigId": "emma", "variant": "gardener", "pose": "dismantle", "x": 1060, "y": 680, "scale": 1.14 }
+      ],
+      "vfx": ["rainMist"],
+      "subtitle": { "text": "迷雾笼罩的废墟里，她拆掉一把又一把狂欢之椅", "highlight": "狂欢之椅" }
+    },
+    {
+      "id": "s20-act3-hunter",
+      "chapterLabel": "第三幕 · 宿命降临",
+      "startFrame": 1918,
+      "endFrame": 2034,
+      "environment": "armsFactoryRuins",
+      "transition": "slashCut",
+      "theme": { "bgTop": "#170909", "bgBottom": "#331212", "accentGlow": "#ef4444", "rimLight": "#fca5a5" },
+      "camera": { "startScale": 1.08, "endScale": 1.24, "handheldShake": 4 },
+      "actors": [
+        { "rigId": "leo", "variant": "hunter", "pose": "swingShark", "x": 960, "y": 640, "scale": 1.2 }
+      ],
+      "vfx": ["puppetEmbers", "rainMist"],
+      "subtitle": { "text": "直到那个高大魁梧、手持鲨鱼棒的身影步步逼近", "highlight": "手持鲨鱼棒" }
+    },
+    {
+      "id": "s21-act3-puppet",
+      "chapterLabel": "第三幕 · 傀儡追逐",
+      "startFrame": 2035,
+      "endFrame": 2160,
+      "environment": "armsFactoryRuins",
+      "transition": "zoomSnap",
+      "theme": { "bgTop": "#1c0a0a", "bgBottom": "#3b1414", "accentGlow": "#f97316", "rimLight": "#fdba74" },
+      "camera": { "startScale": 1.06, "endScale": 1.22, "handheldShake": 5 },
+      "actors": [
+        { "rigId": "leo", "variant": "hunter", "pose": "swingShark", "x": 660, "y": 640, "scale": 1.14 },
+        { "rigId": "idvSupport", "variant": "puppet", "x": 980, "y": 680, "scale": 1.08 },
+        { "rigId": "emma", "variant": "gardener", "pose": "run", "x": 1300, "y": 680, "scale": 1.1 }
+      ],
+      "vfx": ["puppetEmbers", "embers"],
+      "subtitle": { "text": "怨恨玩偶封锁退路，监管者与求生者的追逐开始", "highlight": "怨恨玩偶" }
+    },
+    {
+      "id": "s22-act3-chase",
+      "chapterLabel": "第三幕 · 傀儡追逐",
+      "startFrame": 2161,
+      "endFrame": 2285,
+      "environment": "armsFactoryRuins",
+      "transition": "wipeLeft",
+      "theme": { "bgTop": "#120c14", "bgBottom": "#29182e", "accentGlow": "#ef4444", "rimLight": "#fda4af" },
+      "camera": { "startScale": 1.1, "endScale": 1.26, "handheldShake": 6 },
+      "actors": [
+        { "rigId": "leo", "variant": "hunter", "pose": "swingShark", "x": 580, "endX": 820, "y": 640, "scale": 1.18 },
+        { "rigId": "emma", "variant": "gardener", "pose": "run", "x": 1060, "endX": 1340, "y": 680, "scale": 1.14 }
+      ],
+      "vfx": ["rainMist", "puppetEmbers"],
+      "subtitle": { "text": "她拼命奔逃，却不知道身后追逐自己的怪物是谁", "highlight": "不知道他是谁" }
+    },
+    {
+      "id": "s23-act3-mask",
+      "chapterLabel": "第三幕 · 咫尺天涯",
+      "startFrame": 2286,
+      "endFrame": 2411,
+      "environment": "armsFactoryFire",
+      "transition": "whiteFlash",
+      "theme": { "bgTop": "#1a0a06", "bgBottom": "#3d160c", "accentGlow": "#ff551a", "rimLight": "#fed7aa" },
+      "camera": { "startScale": 1.14, "endScale": 1.28 },
+      "actors": [
+        { "rigId": "leo", "variant": "hunter", "pose": "reachOut", "x": 960, "y": 640, "scale": 1.26 }
+      ],
+      "vfx": ["embers", "puppetEmbers"],
+      "subtitle": { "text": "皮质面具之下，是被烈火烧毁容颜与记忆的父亲", "highlight": "被烧毁记忆的父亲" }
+    },
+    {
+      "id": "s24-act3-button",
+      "chapterLabel": "第三幕 · 咫尺天涯",
+      "startFrame": 2412,
+      "endFrame": 2536,
+      "environment": "rocketChairGarden",
+      "transition": "flash",
+      "theme": { "bgTop": "#0d161a", "bgBottom": "#1c2f38", "accentGlow": "#38bdf8", "rimLight": "#bae6fd" },
+      "camera": { "startScale": 1.12, "endScale": 1.25 },
+      "actors": [
+        { "rigId": "emma", "variant": "gardener", "pose": "faceFather", "x": 960, "y": 660, "scale": 1.24 }
+      ],
+      "vfx": ["rainMist", "thistlePetals"],
+      "subtitle": { "text": "纽扣双眼之中，是早已忘却父亲模样的女儿丽莎", "highlight": "忘却父亲模样" }
+    },
+    {
+      "id": "s25-act4-faceoff",
+      "chapterLabel": "第四幕 · 相见不相识",
+      "startFrame": 2537,
+      "endFrame": 2657,
+      "environment": "armsFactoryRuins",
+      "transition": "slashCut",
+      "theme": { "bgTop": "#120c14", "bgBottom": "#261829", "accentGlow": "#f43f5e", "rimLight": "#fecdd3" },
+      "camera": { "startScale": 1.02, "endScale": 1.16 },
+      "actors": [
+        { "rigId": "leo", "variant": "hunter", "pose": "reachOut", "x": 700, "endX": 855, "y": 640, "scale": 1.16 },
+        { "rigId": "emma", "variant": "gardener", "pose": "touchFather", "x": 1220, "endX": 1065, "y": 670, "scale": 1.12, "flipX": true }
+      ],
+      "vfx": ["rainMist", "puppetEmbers"],
+      "subtitle": { "text": "明明站在彼此面前，却成了庄园里最陌生的对手", "highlight": "最陌生的对手" }
+    },
+    {
+      "id": "s26-act4-hesitate",
+      "chapterLabel": "第四幕 · 残存的本能",
+      "startFrame": 2658,
+      "endFrame": 2777,
+      "environment": "armsFactoryRuins",
+      "transition": "flash",
+      "theme": { "bgTop": "#17110d", "bgBottom": "#332217", "accentGlow": "#f59e0b", "rimLight": "#fde68a" },
+      "camera": { "startScale": 1.06, "endScale": 1.18 },
+      "actors": [
+        { "rigId": "leo", "variant": "hunter", "pose": "protect", "x": 780, "endX": 865, "y": 640, "scale": 1.18 },
+        { "rigId": "emma", "variant": "gardener", "pose": "touchFather", "x": 1140, "endX": 1035, "y": 670, "scale": 1.12, "flipX": true }
+      ],
+      "vfx": ["embers", "goldenLeaves"],
+      "subtitle": { "text": "高举的武器迟疑落下——那是连大火都烧不尽的父爱", "highlight": "烧不尽的父爱" }
+    },
+    {
+      "id": "s27-act4-memory",
+      "chapterLabel": "第四幕 · 记忆碎片",
+      "startFrame": 2778,
+      "endFrame": 2897,
+      "environment": "armsFactoryWarm",
+      "transition": "whiteFlash",
+      "theme": { "bgTop": "#24190d", "bgBottom": "#4a331a", "accentGlow": "#fbbf24", "rimLight": "#fef08a" },
+      "camera": { "startScale": 1.04, "endScale": 1.16 },
+      "actors": [
+        { "rigId": "leo", "variant": "father", "pose": "idle", "x": 860, "y": 650, "scale": 1.12 },
+        { "rigId": "emma", "variant": "child", "pose": "happy", "x": 1080, "y": 700, "scale": 1.06 }
+      ],
+      "vfx": ["tyndallRays", "goldenLeaves"],
+      "subtitle": { "text": "恍惚间，仿佛又回到了没有背叛与烈火的那个午后", "highlight": "没有背叛的午后" }
+    },
+    {
+      "id": "s28-act4-shatter",
+      "chapterLabel": "第四幕 · 宿命难违",
+      "startFrame": 2898,
+      "endFrame": 3018,
+      "environment": "armsFactoryFire",
+      "transition": "slashCut",
+      "theme": { "bgTop": "#170707", "bgBottom": "#381111", "accentGlow": "#ef4444", "rimLight": "#fca5a5" },
+      "camera": { "startScale": 1.08, "endScale": 1.22, "handheldShake": 4 },
+      "actors": [
+        { "rigId": "leo", "variant": "burning", "pose": "reachOut", "x": 760, "y": 640, "scale": 1.16 },
+        { "rigId": "emma", "variant": "gardener", "pose": "crying", "x": 1160, "y": 670, "scale": 1.12, "flipX": true }
+      ],
+      "vfx": ["embers", "rainMist"],
+      "subtitle": { "text": "可庄园的钟声敲响，梦境终究碎成漫天灰烬", "highlight": "碎成漫天灰烬" }
+    },
+    {
+      "id": "s29-epilogue-1",
+      "chapterLabel": "终章 · 永不散场的局",
+      "startFrame": 3019,
+      "endFrame": 3243,
+      "environment": "oletusManor",
+      "transition": "irisOpen",
+      "theme": { "bgTop": "#0b0f1a", "bgBottom": "#1a2236", "accentGlow": "#60a5fa", "rimLight": "#bfdbfe" },
+      "camera": { "startScale": 1.0, "endScale": 1.14 },
+      "actors": [
+        { "rigId": "leo", "variant": "hunter", "pose": "protect", "x": 760, "y": 640, "scale": 1.12 },
+        { "rigId": "emma", "variant": "gardener", "pose": "idle", "x": 1160, "y": 670, "scale": 1.1, "flipX": true }
+      ],
+      "vfx": ["rainMist", "thistlePetals"],
+      "subtitle": { "text": "一个是忘记了女儿模样的监管者，一个是寻找父亲的求生者", "highlight": "监管者与求生者" }
+    },
+    {
+      "id": "s30-epilogue-2",
+      "chapterLabel": "终章 · 永不散场的局",
+      "startFrame": 3244,
+      "endFrame": 3473,
+      "environment": "rocketChairGarden",
+      "transition": "flash",
+      "theme": { "bgTop": "#0e1714", "bgBottom": "#1d302a", "accentGlow": "#34d399", "rimLight": "#a7f3d0" },
+      "camera": { "startScale": 1.02, "endScale": 1.15 },
+      "actors": [
+        { "rigId": "emma", "variant": "gardener", "pose": "idle", "x": 860, "y": 670, "scale": 1.14 },
+        { "rigId": "idvSupport", "variant": "scarecrow", "x": 1120, "y": 650, "scale": 1.14 }
+      ],
+      "vfx": ["goldenLeaves", "soulFireflies"],
+      "subtitle": { "text": "她守着稻草人等父亲回家，他守着废墟等女儿长大", "highlight": "等父亲回家" }
+    },
+    {
+      "id": "s31-epilogue-3",
+      "chapterLabel": "终章 · 意难平",
+      "startFrame": 3474,
+      "endFrame": 3713,
+      "environment": "armsFactoryWarm",
+      "transition": "whiteFlash",
+      "theme": { "bgTop": "#1f150b", "bgBottom": "#3d2914", "accentGlow": "#fbbf24", "rimLight": "#fef08a" },
+      "camera": { "startScale": 1.0, "endScale": 1.12 },
+      "actors": [
+        { "rigId": "leo", "variant": "father", "pose": "patHead", "x": 840, "endX": 885, "y": 650, "scale": 1.14 },
+        { "rigId": "emma", "variant": "child", "pose": "holdDad", "x": 1100, "endX": 1015, "y": 700, "scale": 1.06 }
+      ],
+      "vfx": ["tyndallRays", "goldenLeaves", "soulFireflies"],
+      "subtitle": { "text": "如果当年没有那场背叛，他们本该是最幸福的一家人", "highlight": "最幸福的一家人" }
+    },
+    {
+      "id": "s32-outro",
+      "chapterLabel": "终章 · 评论区互动",
+      "startFrame": 3714,
+      "endFrame": 3959,
+      "environment": "armsFactoryRuins",
+      "transition": "flash",
+      "theme": { "bgTop": "#090c14", "bgBottom": "#171f33", "accentGlow": "#f59e0b", "rimLight": "#fde68a" },
+      "camera": { "startScale": 1.0, "endScale": 1.08 },
+      "actors": [
+        { "rigId": "leo", "variant": "hunter", "pose": "reachOut", "x": 780, "y": 640, "scale": 1.1 },
+        { "rigId": "emma", "variant": "gardener", "pose": "faceFather", "x": 1140, "y": 670, "scale": 1.08, "flipX": true }
+      ],
+      "vfx": ["soulFireflies", "thistlePetals"],
+      "subtitle": { "text": "第五人格里，最让你意难平的角色是谁？评论区告诉我", "highlight": "最让你意难平" }
+    }
+  ]
+}
