@@ -1,0 +1,515 @@
+{
+  "projectId": "wow-kelthuzad-life-bgm",
+  "seriesTitle": "魔兽世界 · 克尔苏加德的一生",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "audio": {
+    "bgmPath": "audio/bgm-1109-1.mp3",
+    "volume": 0.92,
+    "loop": false
+  },
+  "scenes": [
+    {
+      "id": "s01-flash-naxxramas",
+      "chapterLabel": "— 序幕 · 极速闪切 ①",
+      "startFrame": 0,
+      "endFrame": 36,
+      "environment": "naxxramasSky",
+      "transition": "whiteFlash",
+      "theme": { "bgTop": "#050a10", "bgBottom": "#0f241c", "accentGlow": "#39ff14", "rimLight": "#86efac" },
+      "camera": { "startScale": 1.0, "endScale": 1.15 },
+      "actors": [],
+      "vfx": ["plagueSpores", "necroticRunes"],
+      "subtitle": { "text": "一座悬于天际的浮空亡灵堡垒", "highlight": "浮空亡灵堡垒" }
+    },
+    {
+      "id": "s02-flash-sunwell-rebirth",
+      "chapterLabel": "— 序幕 · 极速闪切 ②",
+      "startFrame": 37,
+      "endFrame": 71,
+      "environment": "sunwellCorrupted",
+      "transition": "whiteFlash",
+      "theme": { "bgTop": "#081426", "bgBottom": "#16364d", "accentGlow": "#4fd8ff", "rimLight": "#bae6fd" },
+      "camera": { "startScale": 1.08, "endScale": 1.24, "handheldShake": 7 },
+      "actors": [
+        { "rigId": "kelthuzad", "variant": "lich", "pose": "reborn", "x": 960, "y": 635, "endY": 575, "scale": 1.24 }
+      ],
+      "vfx": ["frostNova", "necroticRunes"],
+      "subtitle": { "text": "一场玷污圣泉的亡灵重生", "highlight": "亡灵重生" }
+    },
+    {
+      "id": "s03-flash-phylactery",
+      "chapterLabel": "— 序幕 · 极速闪切 ③",
+      "startFrame": 72,
+      "endFrame": 107,
+      "environment": "phylacteryVault",
+      "transition": "whiteFlash",
+      "theme": { "bgTop": "#060914", "bgBottom": "#161d36", "accentGlow": "#4fd8ff", "rimLight": "#e0f7ff" },
+      "camera": { "startScale": 1.16, "endScale": 1.34, "startOffsetY": 25, "endOffsetY": 45 },
+      "actors": [],
+      "vfx": ["phylacteryGlow"],
+      "subtitle": { "text": "一只令他永不瞑目的命匣", "highlight": "永不瞑目" }
+    },
+    {
+      "id": "s04-flash-archlich",
+      "chapterLabel": "— 序幕 · 极速闪切 ④",
+      "startFrame": 108,
+      "endFrame": 141,
+      "environment": "naxxramasThrone",
+      "transition": "slashCut",
+      "theme": { "bgTop": "#070b18", "bgBottom": "#1b1438", "accentGlow": "#4fd8ff", "rimLight": "#bae6fd" },
+      "camera": { "startScale": 1.06, "endScale": 1.24, "startOffsetY": -20, "endOffsetY": 20 },
+      "actors": [
+        { "rigId": "kelthuzad", "variant": "lich", "pose": "staffRaise", "x": 960, "y": 640, "scale": 1.24 }
+      ],
+      "vfx": ["frostNova", "snow"],
+      "subtitle": { "text": "克尔苏加德：天灾最忠诚的大巫妖", "highlight": "大巫妖" }
+    },
+    {
+      "id": "s05-act1-dalaran-archmage",
+      "chapterLabel": "第一幕 · 达拉然的叛徒",
+      "startFrame": 142,
+      "endFrame": 260,
+      "environment": "dalaranCouncil",
+      "transition": "irisOpen",
+      "theme": { "bgTop": "#170c2e", "bgBottom": "#2e1854", "accentGlow": "#a855f7", "rimLight": "#f3e8ff" },
+      "camera": { "startScale": 1.0, "endScale": 1.12, "startOffsetX": -45, "endOffsetX": 45 },
+      "actors": [
+        { "rigId": "kelthuzad", "variant": "archmage", "pose": "idle", "x": 960, "y": 650, "scale": 1.16 }
+      ],
+      "vfx": ["arcaneOrbit", "dustMotes"],
+      "subtitle": { "text": "曾几何时，他是达拉然最耀眼的六人议会大法师", "highlight": "六人议会大法师" }
+    },
+    {
+      "id": "s06-act1-forbidden-necromancy",
+      "chapterLabel": "第一幕 · 达拉然的叛徒",
+      "startFrame": 261,
+      "endFrame": 380,
+      "environment": "dalaranDungeonLab",
+      "transition": "wipeLeft",
+      "theme": { "bgTop": "#0d0b14", "bgBottom": "#1b241d", "accentGlow": "#39ff14", "rimLight": "#bbf7d0" },
+      "camera": { "startScale": 1.08, "endScale": 1.24, "startOffsetX": 30, "endOffsetX": -15 },
+      "actors": [
+        { "rigId": "kelthuzad", "variant": "archmage", "pose": "readTome", "x": 860, "y": 655, "scale": 1.18 }
+      ],
+      "vfx": ["necroticRunes", "dustMotes"],
+      "subtitle": { "text": "他不甘止步于奥术，暗中窥探禁忌的通灵术", "highlight": "通灵术" }
+    },
+    {
+      "id": "s07-act1-antonidas-clash",
+      "chapterLabel": "第一幕 · 达拉然的叛徒",
+      "startFrame": 381,
+      "endFrame": 499,
+      "environment": "dalaranCouncil",
+      "transition": "wipeRight",
+      "theme": { "bgTop": "#111630", "bgBottom": "#271b45", "accentGlow": "#60a5fa", "rimLight": "#dbeafe" },
+      "camera": { "startScale": 1.14, "endScale": 1.28, "handheldShake": 3 },
+      "actors": [
+        { "rigId": "kelthuzadCast", "variant": "antonidas", "pose": "scold", "x": 700, "endX": 745, "y": 650, "scale": 1.16 },
+        { "rigId": "kelthuzad", "variant": "archmage", "pose": "argue", "x": 1220, "endX": 1175, "y": 650, "scale": 1.16, "flipX": true }
+      ],
+      "vfx": ["arcaneOrbit"],
+      "subtitle": { "text": "安东尼达斯下令严禁，斥责他背弃了法师的底线", "highlight": "法师的底线" }
+    },
+    {
+      "id": "s08-act1-self-exile",
+      "chapterLabel": "第一幕 · 自我放逐",
+      "startFrame": 500,
+      "endFrame": 618,
+      "environment": "dalaranDungeonLab",
+      "transition": "flash",
+      "theme": { "bgTop": "#0b0c14", "bgBottom": "#1b1429", "accentGlow": "#39ff14", "rimLight": "#86efac" },
+      "camera": { "startScale": 1.22, "endScale": 1.06, "startOffsetY": 40, "endOffsetY": 0 },
+      "actors": [
+        { "rigId": "kelthuzad", "variant": "archmage", "pose": "walk", "x": 820, "endX": 1140, "y": 655, "scale": 1.16 }
+      ],
+      "vfx": ["plagueSpores", "smokeWisps"],
+      "subtitle": { "text": "与其受困于陈规，他选择自我放逐", "highlight": "自我放逐" }
+    },
+    {
+      "id": "s09-act1-northrend-trek",
+      "chapterLabel": "第一幕 · 冰原朝圣",
+      "startFrame": 619,
+      "endFrame": 736,
+      "environment": "northrendGlacier",
+      "transition": "wipeLeft",
+      "theme": { "bgTop": "#061124", "bgBottom": "#122b4a", "accentGlow": "#4fd8ff", "rimLight": "#bae6fd" },
+      "camera": { "startScale": 1.0, "endScale": 1.12, "startOffsetX": -60, "endOffsetX": 50 },
+      "actors": [
+        { "rigId": "kelthuzad", "variant": "archmage", "pose": "walk", "x": 540, "endX": 880, "y": 670, "scale": 0.96 }
+      ],
+      "vfx": ["snow"],
+      "subtitle": { "text": "循着脑海中的低语，他孤身踏入诺森德冰原", "highlight": "诺森德冰原" }
+    },
+    {
+      "id": "s10-act1-kneel-lichking",
+      "chapterLabel": "第一幕 · 绝对忠诚",
+      "startFrame": 737,
+      "endFrame": 855,
+      "environment": "northrendGlacier",
+      "transition": "flash",
+      "theme": { "bgTop": "#050d1c", "bgBottom": "#102845", "accentGlow": "#4fd8ff", "rimLight": "#e0f7ff" },
+      "camera": { "startScale": 1.14, "endScale": 1.32, "startOffsetY": 30, "endOffsetY": 65 },
+      "actors": [
+        { "rigId": "kelthuzad", "variant": "necromancer", "pose": "kneel", "x": 860, "y": 650, "scale": 1.18 }
+      ],
+      "vfx": ["snow", "necroticRunes"],
+      "subtitle": { "text": "在冰封王座前，他向巫妖王耐奥祖献出了绝对忠诚", "highlight": "绝对忠诚" }
+    },
+    {
+      "id": "s11-act2-cult-damned",
+      "chapterLabel": "第二幕 · 诅咒教派与瘟疫",
+      "startFrame": 856,
+      "endFrame": 972,
+      "environment": "andorhalPlague",
+      "transition": "slashCut",
+      "theme": { "bgTop": "#0c1210", "bgBottom": "#1c2b21", "accentGlow": "#39ff14", "rimLight": "#bbf7d0" },
+      "camera": { "startScale": 1.0, "endScale": 1.14 },
+      "actors": [
+        { "rigId": "kelthuzadCast", "variant": "cultist", "x": 520, "y": 670, "scale": 0.96 },
+        { "rigId": "kelthuzadCast", "variant": "cultist", "x": 1400, "y": 670, "scale": 0.96, "flipX": true },
+        { "rigId": "kelthuzad", "variant": "necromancer", "pose": "preach", "x": 960, "y": 645, "scale": 1.2 }
+      ],
+      "vfx": ["plagueSpores", "necroticRunes"],
+      "subtitle": { "text": "重返洛丹伦，他创立了隐秘的诅咒教派", "highlight": "诅咒教派" }
+    },
+    {
+      "id": "s12-act2-plague-cauldron",
+      "chapterLabel": "第二幕 · 诅咒教派与瘟疫",
+      "startFrame": 973,
+      "endFrame": 1090,
+      "environment": "andorhalPlague",
+      "transition": "wipeRight",
+      "theme": { "bgTop": "#08140d", "bgBottom": "#183320", "accentGlow": "#39ff14", "rimLight": "#a3e635" },
+      "camera": { "startScale": 1.12, "endScale": 1.26, "startOffsetX": -120, "endOffsetX": -180, "handheldShake": 2 },
+      "actors": [
+        { "rigId": "kelthuzad", "variant": "necromancer", "pose": "castFrost", "x": 1060, "y": 650, "scale": 1.16 }
+      ],
+      "vfx": ["plagueSpores", "plagueMist"],
+      "subtitle": { "text": "用永生与平等的谎言，将亡灵天灾的瘟疫洒向人间", "highlight": "亡灵天灾的瘟疫" }
+    },
+    {
+      "id": "s13-act2-paladin-arthas",
+      "chapterLabel": "第二幕 · 王子追杀",
+      "startFrame": 1091,
+      "endFrame": 1208,
+      "environment": "andorhalPlague",
+      "transition": "zoomSnap",
+      "theme": { "bgTop": "#17140d", "bgBottom": "#2e2414", "accentGlow": "#ffd15c", "rimLight": "#fef08a" },
+      "camera": { "startScale": 1.06, "endScale": 1.2, "handheldShake": 5 },
+      "actors": [
+        { "rigId": "kelthuzadCast", "variant": "paladinArthas", "pose": "charge", "x": 540, "endX": 740, "y": 650, "scale": 1.16 },
+        { "rigId": "kelthuzad", "variant": "necromancer", "pose": "stagger", "x": 1280, "endX": 1220, "y": 650, "scale": 1.16, "flipX": true }
+      ],
+      "vfx": ["clashSparks", "plagueSpores"],
+      "subtitle": { "text": "愤怒的王子阿尔萨斯追杀而至，将他逼入绝境", "highlight": "绝境" }
+    },
+    {
+      "id": "s14-act2-mortal-death",
+      "chapterLabel": "第二幕 · 肉身陨落",
+      "startFrame": 1209,
+      "endFrame": 1326,
+      "environment": "andorhalPlague",
+      "transition": "whiteFlash",
+      "theme": { "bgTop": "#1f1208", "bgBottom": "#3d220e", "accentGlow": "#ffd15c", "rimLight": "#fff2b2" },
+      "camera": { "startScale": 1.14, "endScale": 1.3, "handheldShake": 6, "shakeAtFrame": 1228, "shakeIntensity": 16 },
+      "actors": [
+        { "rigId": "kelthuzadCast", "variant": "paladinArthas", "pose": "smash", "x": 740, "y": 650, "scale": 1.2 },
+        { "rigId": "kelthuzad", "variant": "necromancer", "pose": "fallen", "x": 1180, "y": 650, "scale": 1.16 }
+      ],
+      "vfx": ["shockwave", "embers"],
+      "subtitle": { "text": "圣光锤碎了他的肉身，却没能阻止预言的开启", "highlight": "预言的开启", "impactFrame": 1228 }
+    },
+    {
+      "id": "s15-act2-dk-urn",
+      "chapterLabel": "第二幕 · 太阳之井",
+      "startFrame": 1327,
+      "endFrame": 1444,
+      "environment": "sunwellCorrupted",
+      "transition": "wipeLeft",
+      "theme": { "bgTop": "#1f141c", "bgBottom": "#382430", "accentGlow": "#ffd15c", "rimLight": "#fde68a" },
+      "camera": { "startScale": 1.0, "endScale": 1.14, "startOffsetX": 50, "endOffsetX": -30 },
+      "actors": [
+        { "rigId": "kelthuzadCast", "variant": "dkArthas", "pose": "holdUrn", "x": 660, "endX": 880, "y": 648, "scale": 1.18 }
+      ],
+      "vfx": ["soulFireflies", "dustMotes"],
+      "subtitle": { "text": "直到王子堕落成死亡骑士，亲手捧起他的残骸", "highlight": "残骸" }
+    },
+    {
+      "id": "s16-act2-lich-reborn",
+      "chapterLabel": "第二幕 · 巫妖重生",
+      "startFrame": 1445,
+      "endFrame": 1564,
+      "environment": "sunwellCorrupted",
+      "transition": "whiteFlash",
+      "theme": { "bgTop": "#061426", "bgBottom": "#10324d", "accentGlow": "#4fd8ff", "rimLight": "#e0f7ff" },
+      "camera": { "startScale": 1.06, "endScale": 1.26, "handheldShake": 6, "shakeAtFrame": 1465, "shakeIntensity": 16 },
+      "actors": [
+        { "rigId": "kelthuzadCast", "variant": "dkArthas", "pose": "idle", "x": 580, "y": 655, "scale": 1.08 },
+        { "rigId": "kelthuzad", "variant": "lich", "pose": "reborn", "x": 1020, "y": 665, "endY": 575, "scale": 1.26 }
+      ],
+      "vfx": ["frostNova", "necroticRunes", "shockwave"],
+      "subtitle": { "text": "太阳之井彻底腐化，大巫妖克尔苏加德重临世间", "highlight": "重临世间", "impactFrame": 1465 }
+    },
+    {
+      "id": "s17-act3-summon-ritual",
+      "chapterLabel": "第三幕 · 毁灭与浮空城",
+      "startFrame": 1565,
+      "endFrame": 1682,
+      "environment": "dalaranSummoning",
+      "transition": "slashCut",
+      "theme": { "bgTop": "#08140e", "bgBottom": "#172e1e", "accentGlow": "#39ff14", "rimLight": "#bbf7d0" },
+      "camera": { "startScale": 1.04, "endScale": 1.18, "handheldShake": 3 },
+      "actors": [
+        { "rigId": "kelthuzad", "variant": "lich", "pose": "castSummon", "x": 760, "y": 630, "scale": 1.18 },
+        { "rigId": "kelthuzadCast", "variant": "dkArthas", "pose": "guard", "x": 1220, "y": 650, "scale": 1.14, "flipX": true }
+      ],
+      "vfx": ["felSummonBeam", "necroticRunes"],
+      "subtitle": { "text": "他窃取麦迪文之书，在达拉然城外开启召唤仪式", "highlight": "召唤仪式" }
+    },
+    {
+      "id": "s18-act3-archimonde",
+      "chapterLabel": "第三幕 · 达拉然毁灭",
+      "startFrame": 1683,
+      "endFrame": 1799,
+      "environment": "dalaranSummoning",
+      "transition": "whiteFlash",
+      "theme": { "bgTop": "#0c1f10", "bgBottom": "#1e3d1e", "accentGlow": "#39ff14", "rimLight": "#dcfce7" },
+      "camera": { "startScale": 1.0, "endScale": 1.22, "handheldShake": 8, "shakeAtFrame": 1700, "shakeIntensity": 18 },
+      "actors": [
+        { "rigId": "kelthuzadCast", "variant": "archimonde", "x": 960, "y": 540, "scale": 1.24 }
+      ],
+      "vfx": ["felSummonBeam", "felFlames", "shockwave"],
+      "subtitle": { "text": "污染者阿克蒙德降临，亲手捏碎了他的故乡达拉然", "highlight": "达拉然", "impactFrame": 1700 }
+    },
+    {
+      "id": "s19-act3-naxxramas-lord",
+      "chapterLabel": "第三幕 · 纳克萨玛斯之主",
+      "startFrame": 1800,
+      "endFrame": 1917,
+      "environment": "naxxramasSky",
+      "transition": "irisOpen",
+      "theme": { "bgTop": "#050b14", "bgBottom": "#102424", "accentGlow": "#4fd8ff", "rimLight": "#a8ecff" },
+      "camera": { "startScale": 1.0, "endScale": 1.14, "startOffsetY": -30, "endOffsetY": 20 },
+      "actors": [
+        { "rigId": "kelthuzad", "variant": "lich", "pose": "staffRaise", "x": 960, "y": 660, "scale": 1.06 }
+      ],
+      "vfx": ["plagueSpores", "necroticRunes"],
+      "subtitle": { "text": "阿尔萨斯远赴冰冠，将东部王国交予这位唯一的挚友", "highlight": "唯一的挚友" }
+    },
+    {
+      "id": "s20-act3-bigglesworth",
+      "chapterLabel": "第三幕 · 冰冷中的温柔",
+      "startFrame": 1918,
+      "endFrame": 2034,
+      "environment": "naxxramasThrone",
+      "transition": "flash",
+      "theme": { "bgTop": "#0b1121", "bgBottom": "#1c2640", "accentGlow": "#ffd15c", "rimLight": "#fef08a" },
+      "camera": { "startScale": 1.18, "endScale": 1.32, "startOffsetY": 55, "endOffsetY": 85 },
+      "actors": [
+        { "rigId": "kelthuzad", "variant": "lich", "pose": "petCat", "x": 850, "y": 645, "scale": 1.18 },
+        { "rigId": "kelthuzadCast", "variant": "bigglesworth", "x": 1070, "y": 735, "scale": 1.25 }
+      ],
+      "vfx": ["dustMotes", "soulFireflies"],
+      "subtitle": { "text": "冰冷的浮空城里，只有爱猫比格沃斯先生伴他左右", "highlight": "比格沃斯先生" }
+    },
+    {
+      "id": "s21-act3-raid-battle",
+      "chapterLabel": "第三幕 · 大殿激战",
+      "startFrame": 2035,
+      "endFrame": 2160,
+      "environment": "naxxramasThrone",
+      "transition": "zoomSnap",
+      "theme": { "bgTop": "#070e1f", "bgBottom": "#13294a", "accentGlow": "#4fd8ff", "rimLight": "#bae6fd" },
+      "camera": { "startScale": 1.04, "endScale": 1.2, "handheldShake": 6 },
+      "actors": [
+        { "rigId": "kelthuzadCast", "variant": "adventurer", "x": 540, "endX": 730, "y": 655, "scale": 1.14 },
+        { "rigId": "kelthuzad", "variant": "lich", "pose": "castFrost", "x": 1240, "y": 625, "scale": 1.22, "flipX": true }
+      ],
+      "vfx": ["frostNova", "clashSparks"],
+      "subtitle": { "text": "冒险者一次次踏破大殿，誓要终结天灾的阴影", "highlight": "阴影" }
+    },
+    {
+      "id": "s22-act3-phylactery-immortal",
+      "chapterLabel": "第三幕 · 不灭命匣",
+      "startFrame": 2161,
+      "endFrame": 2285,
+      "environment": "phylacteryVault",
+      "transition": "flash",
+      "theme": { "bgTop": "#050a18", "bgBottom": "#13203d", "accentGlow": "#4fd8ff", "rimLight": "#e0f7ff" },
+      "camera": { "startScale": 1.08, "endScale": 1.28, "startOffsetY": 20, "endOffsetY": 40 },
+      "actors": [],
+      "vfx": ["phylacteryGlow", "necroticRunes"],
+      "subtitle": { "text": "只要命匣不灭，大巫妖便绝不会真正死去", "highlight": "命匣" }
+    },
+    {
+      "id": "s23-act4-dragonblight",
+      "chapterLabel": "第四幕 · 归来与暗影终章",
+      "startFrame": 2286,
+      "endFrame": 2411,
+      "environment": "dragonblightSnow",
+      "transition": "wipeLeft",
+      "theme": { "bgTop": "#061021", "bgBottom": "#142a47", "accentGlow": "#4fd8ff", "rimLight": "#bae6fd" },
+      "camera": { "startScale": 1.0, "endScale": 1.14, "startOffsetX": -50, "endOffsetX": 50 },
+      "actors": [
+        { "rigId": "kelthuzad", "variant": "lich", "pose": "staffRaise", "x": 960, "y": 660, "scale": 1.08 }
+      ],
+      "vfx": ["snow", "necroticRunes"],
+      "subtitle": { "text": "巫妖王苏醒之日，纳克萨玛斯再临龙骨荒野", "highlight": "龙骨荒野" }
+    },
+    {
+      "id": "s24-act4-naxx-fall",
+      "chapterLabel": "第四幕 · 不朽梦碎",
+      "startFrame": 2412,
+      "endFrame": 2536,
+      "environment": "naxxramasThrone",
+      "transition": "whiteFlash",
+      "theme": { "bgTop": "#0a1024", "bgBottom": "#24193d", "accentGlow": "#ffd15c", "rimLight": "#fef08a" },
+      "camera": { "startScale": 1.1, "endScale": 1.28, "handheldShake": 7, "shakeAtFrame": 2434, "shakeIntensity": 16 },
+      "actors": [
+        { "rigId": "kelthuzadCast", "variant": "adventurer", "x": 680, "endX": 780, "y": 655, "scale": 1.16 },
+        { "rigId": "kelthuzad", "variant": "lich", "pose": "stagger", "x": 1160, "endX": 1300, "y": 635, "scale": 1.2, "flipX": true }
+      ],
+      "vfx": ["shockwave", "clashSparks"],
+      "subtitle": { "text": "可这一次，艾泽拉斯的英雄彻底粉碎了他的不朽之梦", "highlight": "不朽之梦", "impactFrame": 2434 }
+    },
+    {
+      "id": "s25-act4-maldraxxus",
+      "chapterLabel": "第四幕 · 暗影界阴谋",
+      "startFrame": 2537,
+      "endFrame": 2657,
+      "environment": "maldraxxusCitadel",
+      "transition": "wipeRight",
+      "theme": { "bgTop": "#071410", "bgBottom": "#132e23", "accentGlow": "#10b981", "rimLight": "#a7f3d0" },
+      "camera": { "startScale": 1.04, "endScale": 1.2, "startOffsetY": -25, "endOffsetY": 20 },
+      "actors": [
+        { "rigId": "kelthuzad", "variant": "mawLich", "pose": "idle", "x": 960, "y": 635, "scale": 1.2 }
+      ],
+      "vfx": ["plagueSpores", "necroticRunes"],
+      "subtitle": { "text": "肉身陨落并非终点，他的灵魂潜入了暗影界玛卓克萨斯", "highlight": "暗影界玛卓克萨斯" }
+    },
+    {
+      "id": "s26-act4-jailer-allegiance",
+      "chapterLabel": "第四幕 · 统御圣所",
+      "startFrame": 2658,
+      "endFrame": 2777,
+      "environment": "sanctumDomination",
+      "transition": "slashCut",
+      "theme": { "bgTop": "#070b14", "bgBottom": "#121d30", "accentGlow": "#38bdf8", "rimLight": "#bae6fd" },
+      "camera": { "startScale": 1.0, "endScale": 1.15, "startOffsetY": -35, "endOffsetY": 15 },
+      "actors": [
+        { "rigId": "jailer", "x": 1280, "y": 530, "scale": 1.15, "flipX": true },
+        { "rigId": "kelthuzad", "variant": "mawLich", "pose": "bow", "x": 680, "y": 665, "scale": 1.12 }
+      ],
+      "vfx": ["dominationChains"],
+      "subtitle": { "text": "原来漫长岁月的布局，只为效忠幕后的典狱长", "highlight": "典狱长" }
+    },
+    {
+      "id": "s27-act4-final-battle",
+      "chapterLabel": "第四幕 · 最终之战",
+      "startFrame": 2778,
+      "endFrame": 2897,
+      "environment": "sanctumDomination",
+      "transition": "zoomSnap",
+      "theme": { "bgTop": "#060b17", "bgBottom": "#132440", "accentGlow": "#38bdf8", "rimLight": "#e0f2fe" },
+      "camera": { "startScale": 1.08, "endScale": 1.25, "handheldShake": 7 },
+      "actors": [
+        { "rigId": "kelthuzadCast", "variant": "adventurer", "x": 580, "endX": 740, "y": 655, "scale": 1.16 },
+        { "rigId": "kelthuzad", "variant": "mawLich", "pose": "castFrost", "x": 1220, "y": 625, "scale": 1.24, "flipX": true }
+      ],
+      "vfx": ["dominationChains", "frostNova", "clashSparks"],
+      "subtitle": { "text": "在统御圣所的尽头，这位古老巫妖迎来了最终之战", "highlight": "最终之战" }
+    },
+    {
+      "id": "s28-act4-phylactery-shatter",
+      "chapterLabel": "第四幕 · 真正的终结",
+      "startFrame": 2898,
+      "endFrame": 3018,
+      "environment": "phylacteryVault",
+      "transition": "whiteFlash",
+      "theme": { "bgTop": "#070c1a", "bgBottom": "#182b4d", "accentGlow": "#bae6fd", "rimLight": "#ffffff" },
+      "camera": { "startScale": 1.12, "endScale": 1.36, "handheldShake": 6, "shakeAtFrame": 2918, "shakeIntensity": 18 },
+      "actors": [],
+      "vfx": ["shockwave", "phylacteryGlow"],
+      "subtitle": { "text": "这一次，命匣彻底粉碎，大巫妖终于迎来了真正的终结", "highlight": "真正的终结", "impactFrame": 2918 }
+    },
+    {
+      "id": "s29-epilogue-memory-dalaran",
+      "chapterLabel": "尾声 · 宿命回响",
+      "startFrame": 3019,
+      "endFrame": 3243,
+      "environment": "dalaranCouncil",
+      "transition": "flash",
+      "theme": { "bgTop": "#1e1233", "bgBottom": "#3b2259", "accentGlow": "#ffd15c", "rimLight": "#fff2b2" },
+      "camera": { "startScale": 1.06, "endScale": 1.2, "startOffsetY": 20, "endOffsetY": 45 },
+      "actors": [
+        { "rigId": "kelthuzad", "variant": "archmage", "pose": "readTome", "x": 960, "y": 650, "scale": 1.2 }
+      ],
+      "vfx": ["arcaneOrbit", "soulFireflies"],
+      "subtitle": { "text": "从达拉然的绝世天才", "highlight": "绝世天才" },
+      "subtitles": [
+        { "startFrame": 3019, "endFrame": 3130, "text": "从达拉然的绝世天才", "highlight": "绝世天才" },
+        { "startFrame": 3131, "endFrame": 3243, "text": "到令艾泽拉斯战栗的天灾大巫妖", "highlight": "天灾大巫妖" }
+      ]
+    },
+    {
+      "id": "s30-epilogue-arthas-oath",
+      "chapterLabel": "尾声 · 宿命回响",
+      "startFrame": 3244,
+      "endFrame": 3473,
+      "environment": "naxxramasThrone",
+      "transition": "flash",
+      "theme": { "bgTop": "#070e1f", "bgBottom": "#152542", "accentGlow": "#4fd8ff", "rimLight": "#bae6fd" },
+      "camera": { "startScale": 1.0, "endScale": 1.14 },
+      "actors": [
+        { "rigId": "kelthuzadCast", "variant": "dkArthas", "pose": "idle", "x": 760, "y": 652, "scale": 1.16 },
+        { "rigId": "kelthuzad", "variant": "lich", "pose": "idle", "x": 1160, "y": 635, "scale": 1.18, "flipX": true }
+      ],
+      "vfx": ["snow", "soulFireflies"],
+      "subtitle": { "text": "他毁灭了故乡，背叛了生者", "highlight": "背叛了生者" },
+      "subtitles": [
+        { "startFrame": 3244, "endFrame": 3358, "text": "他毁灭了故乡，背叛了生者", "highlight": "背叛了生者" },
+        { "startFrame": 3359, "endFrame": 3473, "text": "却始终守着对阿尔萨斯的那份誓言", "highlight": "那份誓言" }
+      ]
+    },
+    {
+      "id": "s31-epilogue-broken-cat",
+      "chapterLabel": "尾声 · 最后的温柔",
+      "startFrame": 3474,
+      "endFrame": 3713,
+      "environment": "phylacteryVault",
+      "transition": "flash",
+      "theme": { "bgTop": "#080c17", "bgBottom": "#172036", "accentGlow": "#ffd15c", "rimLight": "#fef08a" },
+      "camera": { "startScale": 1.04, "endScale": 1.18, "startOffsetY": 35, "endOffsetY": 65 },
+      "actors": [
+        { "rigId": "kelthuzadCast", "variant": "bigglesworth", "x": 960, "y": 735, "scale": 1.38 }
+      ],
+      "vfx": ["snow", "soulFireflies"],
+      "subtitle": { "text": "纵使野心吞噬了灵魂", "highlight": "吞噬了灵魂" },
+      "subtitles": [
+        { "startFrame": 3474, "endFrame": 3593, "text": "纵使野心吞噬了灵魂", "highlight": "吞噬了灵魂" },
+        { "startFrame": 3594, "endFrame": 3713, "text": "冰冷的骸骨下，仍留着一丝最后的温柔", "highlight": "最后的温柔" }
+      ]
+    },
+    {
+      "id": "s32-epilogue-ending-hook",
+      "chapterLabel": "尾声 · 宿命回响",
+      "startFrame": 3714,
+      "endFrame": 3959,
+      "environment": "naxxramasSky",
+      "transition": "irisOpen",
+      "theme": { "bgTop": "#050914", "bgBottom": "#101f2e", "accentGlow": "#4fd8ff", "rimLight": "#bae6fd" },
+      "camera": { "startScale": 1.08, "endScale": 1.0 },
+      "actors": [
+        { "rigId": "kelthuzad", "variant": "lich", "pose": "idle", "x": 960, "y": 655, "endY": 625, "scale": 1.02 }
+      ],
+      "vfx": ["snow", "necroticRunes"],
+      "subtitle": { "text": "大法师、叛徒、还是最忠诚的挚友？", "highlight": "最忠诚的挚友" },
+      "subtitles": [
+        { "startFrame": 3714, "endFrame": 3836, "text": "大法师、叛徒、还是最忠诚的挚友？", "highlight": "最忠诚的挚友" },
+        { "startFrame": 3837, "endFrame": 3959, "text": "评论区聊聊你眼中的克尔苏加德", "highlight": "克尔苏加德" }
+      ]
+    }
+  ]
+}

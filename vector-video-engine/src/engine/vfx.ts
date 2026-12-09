@@ -1,6 +1,7 @@
 import type { SceneSpec } from '../types/storyboard';
 import { clamp, easeOutCubic, lerp, mulberry32 } from './math';
 import { drawHermitEnvironment, drawHermitVfx } from './hermitWorld';
+import { drawKelThuzadEnvironment, drawKelThuzadVfx } from './kelthuzadWorld';
 
 export function drawEnvironment(
   ctx: CanvasRenderingContext2D,
@@ -31,6 +32,9 @@ export function drawEnvironment(
   ctx.fillRect(0, 0, width, height);
 
   if (drawHermitEnvironment(ctx, scene, width, height, localFrame)) {
+    return;
+  }
+  if (drawKelThuzadEnvironment(ctx, scene, width, height, localFrame)) {
     return;
   }
 
@@ -763,6 +767,9 @@ export function drawVfxLayer(
 
   for (const fx of scene.vfx) {
     if (drawHermitVfx(ctx, scene, width, height, frame, localFrame, fx)) {
+      continue;
+    }
+    if (drawKelThuzadVfx(ctx, scene, width, height, frame, localFrame, fx)) {
       continue;
     }
     if (fx === 'magicCircle') {

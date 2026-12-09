@@ -13,6 +13,8 @@ import { drawIdvSupport } from './idvSupport';
 import { drawAlva } from './alva';
 import { drawLuca } from './luca';
 import { drawHermitCast } from './hermitCast';
+import { drawKelThuzad } from './kelthuzad';
+import { drawKelThuzadCast } from './kelthuzadCast';
 
 export interface RigContext {
   ctx: CanvasRenderingContext2D;
@@ -40,6 +42,8 @@ const REGISTRY: Record<string, RigRenderer> = {
   alva: drawAlva,
   luca: drawLuca,
   hermitCast: drawHermitCast,
+  kelthuzad: drawKelThuzad,
+  kelthuzadCast: drawKelThuzadCast,
 };
 
 export function registerRig(id: string, renderer: RigRenderer): void {

@@ -27,3 +27,10 @@
   - Void / Cult Purple: `#a855f7`, `#d8b4fe`
   - Ember / Blast Orange-Red: `#ff6a1a`, `#ef4444`
 - **Deterministic Physics:** Pre-seed all particles, lightning bolts (`boltPath`), crowds, and shatter fragments via `mulberry32(seed)`.
+- **Series Poster Cover Standard (Mandatory After Every Video — Reference: `src/compositions/PosterCover.tsx`):**
+  - Always export both **4:3** (`1440x1080`, `Cover4x3`) and **3:4** (`1080x1440`, `Cover3x4`) PNG covers via `npx remotion still` to `out/covers/<slug>-poster-4x3.png` and `out/covers/<slug>-poster-3x4.png`.
+  - **Top-Center 3-Tier Typography Stack** over a dark top fade (`rgba(5,6,11,0.92)` → transparent):
+    1. Small crimson pill badge (`#c81e1e`, white bold sans, e.g. `第五人格`)
+    2. Large bold serif main title (white-to-warm-gold vertical gradient, heavy dark shadow, e.g. `隐士·囚徒`)
+    3. Subtle quote subtitle underneath in muted gold serif with corner brackets (e.g. `「公式能推演宇宙，却推演不出人情。」`)
+  - **Visual Composition:** Deep dark atmospheric sky (`#07080e` → `#1a1529`), a large glowing circular moon/sunburst halo centered behind the hero's head & shoulders, dark landmark/spire silhouette along the lower horizon, floating spark motes, and the **actual video protagonist rig(s)** rendered at large half-body portrait scale (`~1.78` for 4:3, `~2.15` for 3:4) with signature connecting VFX so the cover matches the video 100%.

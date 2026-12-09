@@ -33,7 +33,19 @@ export type EnvironmentType =
   | 'prisonCellStone'
   | 'cultistChapel'
   | 'stormManor'
-  | 'blueprintVoid';
+  | 'blueprintVoid'
+  | 'dalaranCouncil'
+  | 'dalaranDungeonLab'
+  | 'northrendGlacier'
+  | 'andorhalPlague'
+  | 'sunwellCorrupted'
+  | 'dalaranSummoning'
+  | 'naxxramasSky'
+  | 'naxxramasThrone'
+  | 'phylacteryVault'
+  | 'dragonblightSnow'
+  | 'maldraxxusCitadel'
+  | 'sanctumDomination';
 
 export type TransitionType =
   | 'flash'
@@ -80,7 +92,14 @@ export type VfxType =
   | 'lightningStrike'
   | 'explosionBurst'
   | 'dustMotes'
-  | 'smokeWisps';
+  | 'smokeWisps'
+  | 'frostNova'
+  | 'necroticRunes'
+  | 'plagueSpores'
+  | 'phylacteryGlow'
+  | 'felSummonBeam'
+  | 'dominationChains'
+  | 'arcaneOrbit';
 
 export interface SceneTheme {
   bgTop: string;
