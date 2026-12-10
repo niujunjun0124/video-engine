@@ -1,4 +1,5 @@
 import type { SceneSpec } from '../types/storyboard';
+import { drawMicroGrain } from './cel';
 import { clamp, easeOutCubic, lerp, mulberry32 } from './math';
 import { drawHermitEnvironment, drawHermitVfx } from './hermitWorld';
 import { drawKelThuzadEnvironment, drawKelThuzadVfx } from './kelthuzadWorld';
@@ -1435,19 +1436,29 @@ export function drawVfxLayer(
 export function drawFilmFinish(
   ctx: CanvasRenderingContext2D,
   width: number,
-  height: number
+  height: number,
+  vignetteStrength = 0.68,
+  grainAlpha = 0,
+  grainSeed = 7717
 ): void {
-  // Subtle cinematic vignette
-  const vig = ctx.createRadialGradient(
-    width * 0.5,
-    height * 0.5,
-    width * 0.28,
-    width * 0.5,
-    height * 0.5,
-    width * 0.68
-  );
-  vig.addColorStop(0, 'rgba(0,0,0,0)');
-  vig.addColorStop(1, 'rgba(0,0,0,0.68)');
-  ctx.fillStyle = vig;
-  ctx.fillRect(0, 0, width, height);
+  // Subtle cinematic radial vignette
+  if (vignetteStrength > 0) {
+    const vig = ctx.createRadialGradient(
+      width * 0.5,
+      height * 0.5,
+      width * 0.28,
+      width * 0.5,
+      height * 0.5,
+      width * 0.68
+    );
+    vig.addColorStop(0, 'rgba(0,0,0,0)');
+    vig.addColorStop(1, `rgba(0,0,0,${clamp(vignetteStrength, 0, 0.92)})`);
+    ctx.fillStyle = vig;
+    ctx.fillRect(0, 0, width, height);
+  }
+
+  // Optional warm film / parchment micro-grain
+  if (grainAlpha > 0) {
+    drawMicroGrain(ctx, width, height, grainAlpha, grainSeed);
+  }
 }

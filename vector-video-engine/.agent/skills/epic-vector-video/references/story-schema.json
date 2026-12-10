@@ -17,6 +17,15 @@
     "seriesTitle": {
       "type": "string"
     },
+    "styleMode": {
+      "type": "string",
+      "enum": [
+        "cel",
+        "ethanEditorial",
+        "paintedLore"
+      ],
+      "default": "paintedLore"
+    },
     "fps": {
       "type": "integer",
       "default": 30
@@ -109,6 +118,43 @@
               "endScale": {
                 "type": "number"
               },
+              "parallax": {
+                "type": "boolean"
+              },
+              "bgBlur": {
+                "type": "number"
+              },
+              "endBgBlur": {
+                "type": "number"
+              },
+              "fgBlur": {
+                "type": "number"
+              },
+              "endFgBlur": {
+                "type": "number"
+              },
+              "rackFocus": {
+                "type": "object",
+                "properties": {
+                  "startPlane": {
+                    "type": "string",
+                    "enum": ["far", "mid", "hero", "fg"]
+                  },
+                  "endPlane": {
+                    "type": "string",
+                    "enum": ["far", "mid", "hero", "fg"]
+                  },
+                  "startFrameOffset": {
+                    "type": "integer"
+                  },
+                  "durationFrames": {
+                    "type": "integer"
+                  },
+                  "maxBlur": {
+                    "type": "number"
+                  }
+                }
+              },
               "shakeAtFrame": {
                 "type": "integer"
               },
@@ -117,6 +163,19 @@
               }
             }
           },
+          "eraBadge": {
+            "type": "object",
+            "properties": {
+              "text": { "type": "string" },
+              "position": { "type": "string", "enum": ["topRight", "topLeft"] }
+            }
+          },
+          "stickerTags": { "type": "array" },
+          "pointerCallouts": { "type": "array" },
+          "speechBubbles": { "type": "array" },
+          "archiveCard": { "type": "object" },
+          "vignetteStrength": { "type": "number" },
+          "grainAlpha": { "type": "number" },
           "actors": {
             "type": "array"
           },

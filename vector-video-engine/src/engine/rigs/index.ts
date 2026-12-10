@@ -18,6 +18,10 @@ import { drawKelThuzadCast } from './kelthuzadCast';
 import { drawAda } from './ada';
 import { drawEmil } from './emil';
 import { drawAdaEmilSupport } from './adaEmilSupport';
+import { drawPortraitHero } from './portraitHead';
+
+export { drawPortraitHead } from './portraitHead';
+export type { PortraitHeadOptions } from './portraitHead';
 
 export interface RigContext {
   ctx: CanvasRenderingContext2D;
@@ -50,6 +54,7 @@ const REGISTRY: Record<string, RigRenderer> = {
   ada: drawAda,
   emil: drawEmil,
   adaEmilSupport: drawAdaEmilSupport,
+  portraitHero: drawPortraitHero,
 };
 
 export function registerRig(id: string, renderer: RigRenderer): void {

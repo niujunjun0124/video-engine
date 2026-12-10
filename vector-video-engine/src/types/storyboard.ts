@@ -147,6 +147,21 @@ export interface SceneTheme {
   rimLight: string;
 }
 
+export type DepthLayer = 'far' | 'mid' | 'hero' | 'fg';
+
+export interface RackFocusSpec {
+  /** Which depth plane starts in sharp focus */
+  startPlane: DepthLayer;
+  /** Which depth plane finishes in sharp focus (defaults to startPlane = static shallow DOF) */
+  endPlane?: DepthLayer;
+  /** Local frame offset when rack-focus pull begins (default 0) */
+  startFrameOffset?: number;
+  /** Duration of the rack-focus pull in frames (default 24) */
+  durationFrames?: number;
+  /** Peak Gaussian blur radius in px for out-of-focus planes (default 11) */
+  maxBlur?: number;
+}
+
 export interface CameraSpec {
   startScale?: number;
   endScale?: number;
@@ -161,6 +176,18 @@ export interface CameraSpec {
   handheldShake?: number;
   shakeAtFrame?: number;
   shakeIntensity?: number;
+  /** Enable 4-layer Z-axis camera parallax (auto-enabled in paintedLore mode or when actors use depthLayer) */
+  parallax?: boolean;
+  /** Per-plane parallax multipliers (defaults: far=0.25, mid=0.62, hero=1.0, fg=1.42) */
+  layerMultipliers?: Partial<Record<DepthLayer, number>>;
+  /** Animated or static rack-focus depth of field across Z planes */
+  rackFocus?: RackFocusSpec;
+  /** Shorthand Gaussian blur (px) applied to background environment */
+  bgBlur?: number;
+  endBgBlur?: number;
+  /** Shorthand Gaussian blur (px) applied to foreground occluders */
+  fgBlur?: number;
+  endFgBlur?: number;
 }
 
 export interface ActorSpec {
@@ -175,7 +202,74 @@ export interface ActorSpec {
   pose?: string;
   fadeAlpha?: number;
   ghostTrail?: boolean;
+  /** Z-axis parallax depth layer (defaults to 'hero') */
+  depthLayer?: DepthLayer;
+  /** Optional per-actor Gaussian blur (px) override */
+  blur?: number;
+  /** Animated end blur (px) for per-actor rack focus */
+  endBlur?: number;
   params?: Record<string, number | string | boolean>;
+}
+
+export interface EraBadgeSpec {
+  text: string;
+  position?: 'topRight' | 'topLeft';
+}
+
+export interface StickerTagSpec {
+  title: string;
+  subtitle?: string;
+  x: number;
+  y: number;
+  /** Slight tilt angle in degrees (default -3.5) */
+  angleDeg?: number;
+  startFrame?: number;
+  endFrame?: number;
+  tone?: 'paper' | 'parchment' | 'darkGold';
+}
+
+export interface PointerCalloutSpec {
+  text: string;
+  subtext?: string;
+  /** Label center position */
+  x: number;
+  y: number;
+  /** Arrow tip target position */
+  tipX: number;
+  tipY: number;
+  /** Optional quadratic Bezier control point offset for curved hand-drawn arrow */
+  curveBend?: number;
+  color?: string;
+  startFrame?: number;
+  endFrame?: number;
+  drawFrames?: number;
+}
+
+export interface SpeechBubbleSpec {
+  text: string;
+  /** Bubble center position */
+  x: number;
+  y: number;
+  /** Optional speaker mouth/head anchor that the tail points toward */
+  tailX?: number;
+  tailY?: number;
+  maxWidth?: number;
+  variant?: 'comic' | 'parchment' | 'cinematicDark';
+  kind?: 'speech' | 'thought';
+  startFrame?: number;
+  endFrame?: number;
+}
+
+export interface ArchiveCardSpec {
+  kind: 'chapterCard' | 'parchmentList' | 'yearTicker';
+  title?: string;
+  subtitle?: string;
+  items?: { label: string; sublabel?: string; crossedOut?: boolean; crossAtFrame?: number }[];
+  startYear?: number;
+  endYear?: number;
+  x?: number;
+  y?: number;
+  accentColor?: string;
 }
 
 export interface SubtitleSpec {
@@ -205,14 +299,23 @@ export interface SceneSpec {
   vfx: VfxType[];
   subtitle: SubtitleSpec;
   subtitles?: SubtitleCue[];
-  subtitleLayout?: 'bottomCenter' | 'editorialLeft' | 'diegeticCenter';
+  subtitleLayout?: 'bottomCenter' | 'editorialLeft' | 'diegeticCenter' | 'diegeticLore' | 'none';
   fadeOutFrames?: number;
+  /** Diegetic Painted-Lore overlays */
+  eraBadge?: EraBadgeSpec;
+  stickerTags?: StickerTagSpec[];
+  pointerCallouts?: PointerCalloutSpec[];
+  speechBubbles?: SpeechBubbleSpec[];
+  archiveCard?: ArchiveCardSpec;
+  /** Global film finish tuning */
+  vignetteStrength?: number;
+  grainAlpha?: number;
 }
 
 export interface Storyboard {
   projectId: string;
   seriesTitle: string;
-  styleMode?: 'cel' | 'ethanEditorial';
+  styleMode?: 'cel' | 'ethanEditorial' | 'paintedLore';
   fps: number;
   width: number;
   height: number;
