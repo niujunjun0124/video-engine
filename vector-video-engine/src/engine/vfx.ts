@@ -7,6 +7,8 @@ import {
   drawPatientPsychologistEnvironment,
   drawPatientPsychologistVfx,
 } from './patientPsychologistWorld';
+import { drawGhostEnvironment } from './ghostWorld';
+import { drawCircusEnvironment, drawCircusVfx } from './circusWorld';
 
 export function drawEnvironment(
   ctx: CanvasRenderingContext2D,
@@ -43,6 +45,12 @@ export function drawEnvironment(
     return;
   }
   if (drawPatientPsychologistEnvironment(ctx, scene, width, height, localFrame)) {
+    return;
+  }
+  if (drawGhostEnvironment(ctx, scene, width, height, localFrame)) {
+    return;
+  }
+  if (drawCircusEnvironment(ctx, scene, width, height, localFrame)) {
     return;
   }
 
@@ -783,6 +791,9 @@ export function drawVfxLayer(
       continue;
     }
     if (drawKelThuzadVfx(ctx, scene, width, height, frame, localFrame, fx)) {
+      continue;
+    }
+    if (drawCircusVfx(ctx, scene, width, height, frame, localFrame, fx)) {
       continue;
     }
     if (fx === 'magicCircle') {

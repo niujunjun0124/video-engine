@@ -1,0 +1,523 @@
+{
+  "projectId": "idv-hullabaloo-circus-bgm",
+  "seriesTitle": "第五人格 · 喧嚣马戏团",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "audio": {
+    "bgmPath": "audio/bgm-1109-1.mp3",
+    "volume": 0.92,
+    "loop": false
+  },
+  "scenes": [
+    {
+      "id": "s01-flash-park",
+      "chapterLabel": "— 序幕 · 极速闪切 ①",
+      "startFrame": 0,
+      "endFrame": 36,
+      "environment": "moonRiverPark",
+      "transition": "whiteFlash",
+      "theme": { "bgTop": "#0d1226", "bgBottom": "#1e2747", "accentGlow": "#facc15", "rimLight": "#fef08a" },
+      "camera": { "startScale": 1.0, "endScale": 1.15 },
+      "actors": [],
+      "vfx": ["circusConfetti"],
+      "subtitle": { "text": "曾是最热闹的月亮河公园", "highlight": "月亮河公园" }
+    },
+    {
+      "id": "s02-flash-fire",
+      "chapterLabel": "— 序幕 · 极速闪切 ②",
+      "startFrame": 37,
+      "endFrame": 71,
+      "environment": "circusFire",
+      "transition": "whiteFlash",
+      "theme": { "bgTop": "#1f0704", "bgBottom": "#521408", "accentGlow": "#ff6a1a", "rimLight": "#fed7aa" },
+      "camera": { "startScale": 1.08, "endScale": 1.24, "handheldShake": 7 },
+      "actors": [
+        { "rigId": "joker", "variant": "smiley", "pose": "charge", "x": 960, "y": 650, "scale": 1.18 }
+      ],
+      "vfx": ["circusFlames", "explosionBurst"],
+      "subtitle": { "text": "一夜之间沦为人间炼狱", "highlight": "人间炼狱" }
+    },
+    {
+      "id": "s03-flash-mike",
+      "chapterLabel": "— 序幕 · 极速闪切 ③",
+      "startFrame": 72,
+      "endFrame": 107,
+      "environment": "circusAshes",
+      "transition": "whiteFlash",
+      "theme": { "bgTop": "#0b0d14", "bgBottom": "#1b2030", "accentGlow": "#60a5fa", "rimLight": "#bfdbfe" },
+      "camera": { "startScale": 1.22, "endScale": 1.38, "startOffsetY": 40, "endOffsetY": 75 },
+      "actors": [
+        { "rigId": "mike", "variant": "acrobat", "pose": "despair", "x": 960, "y": 655, "scale": 1.2 }
+      ],
+      "vfx": ["ashDrift"],
+      "subtitle": { "text": "唯一幸存的杂技演员", "highlight": "杂技演员" }
+    },
+    {
+      "id": "s04-flash-finale",
+      "chapterLabel": "— 序幕 · 极速闪切 ④",
+      "startFrame": 108,
+      "endFrame": 141,
+      "environment": "hullabalooStage",
+      "transition": "slashCut",
+      "theme": { "bgTop": "#140814", "bgBottom": "#2b0d24", "accentGlow": "#f43f5e", "rimLight": "#fda4af" },
+      "camera": { "startScale": 1.06, "endScale": 1.2 },
+      "actors": [
+        { "rigId": "mike", "variant": "hullabaloo", "pose": "stageOpen", "x": 700, "y": 650, "scale": 1.16 },
+        { "rigId": "joker", "variant": "smiley", "pose": "chainsaw", "x": 1220, "y": 655, "scale": 1.16, "flipX": true }
+      ],
+      "vfx": ["stageSpotlights", "circusFlames"],
+      "subtitle": { "text": "喧嚣马戏团：血色终场演出", "highlight": "终场演出" }
+    },
+    {
+      "id": "s05-act1-circus",
+      "chapterLabel": "第一幕 · 喧嚣盛景",
+      "startFrame": 142,
+      "endFrame": 260,
+      "environment": "circusTentWarm",
+      "transition": "irisOpen",
+      "theme": { "bgTop": "#240d0f", "bgBottom": "#4a1a1d", "accentGlow": "#facc15", "rimLight": "#fef08a" },
+      "camera": { "startScale": 1.0, "endScale": 1.12, "startOffsetX": -35, "endOffsetX": 35 },
+      "actors": [
+        { "rigId": "mike", "variant": "acrobat", "pose": "juggle", "x": 960, "y": 655, "scale": 1.16 }
+      ],
+      "vfx": ["circusConfetti", "stageSpotlights"],
+      "subtitle": { "text": "那时的喧嚣马戏团，是整座城市最耀眼的欢乐圣地", "highlight": "欢乐圣地" }
+    },
+    {
+      "id": "s06-act1-home",
+      "chapterLabel": "第一幕 · 喧嚣盛景",
+      "startFrame": 261,
+      "endFrame": 380,
+      "environment": "circusTentWarm",
+      "transition": "wipeLeft",
+      "theme": { "bgTop": "#26120c", "bgBottom": "#4d2316", "accentGlow": "#fbbf24", "rimLight": "#fef08a" },
+      "camera": { "startScale": 1.12, "endScale": 1.26 },
+      "actors": [
+        { "rigId": "mike", "variant": "acrobat", "pose": "bow", "x": 960, "y": 655, "scale": 1.22 }
+      ],
+      "vfx": ["circusConfetti"],
+      "subtitle": { "text": "天真的麦克以为，这里就是他永远的家", "highlight": "永远的家" }
+    },
+    {
+      "id": "s07-act1-dancer",
+      "chapterLabel": "第一幕 · 聚光灯下",
+      "startFrame": 381,
+      "endFrame": 499,
+      "environment": "circusStageDance",
+      "transition": "wipeRight",
+      "theme": { "bgTop": "#1f060d", "bgBottom": "#450d1e", "accentGlow": "#fb7185", "rimLight": "#fecdd3" },
+      "camera": { "startScale": 1.02, "endScale": 1.16 },
+      "actors": [
+        { "rigId": "circusCast", "variant": "dancer", "pose": "dance", "x": 960, "y": 655, "scale": 1.18 }
+      ],
+      "vfx": ["musicBoxNotes", "stageSpotlights"],
+      "subtitle": { "text": "聚光灯下，舞女玛格丽莎旋转在八音盒的旋律中", "highlight": "八音盒的旋律" }
+    },
+    {
+      "id": "s08-act2-weeping",
+      "chapterLabel": "第二幕 · 帷幕背后",
+      "startFrame": 500,
+      "endFrame": 618,
+      "environment": "circusBackstage",
+      "transition": "slashCut",
+      "theme": { "bgTop": "#0b0e17", "bgBottom": "#181f30", "accentGlow": "#60a5fa", "rimLight": "#bfdbfe" },
+      "camera": { "startScale": 1.06, "endScale": 1.2, "startOffsetY": 20, "endOffsetY": 45 },
+      "actors": [
+        { "rigId": "joker", "variant": "weeping", "pose": "cower", "x": 960, "y": 660, "scale": 1.14 }
+      ],
+      "vfx": ["dustMotes"],
+      "subtitle": { "text": "可帷幕之后，哭泣小丑裘克只是一棵摇钱树", "highlight": "摇钱树" }
+    },
+    {
+      "id": "s09-act2-bully",
+      "chapterLabel": "第二幕 · 霸凌与屈辱",
+      "startFrame": 619,
+      "endFrame": 736,
+      "environment": "circusBackstage",
+      "transition": "flash",
+      "theme": { "bgTop": "#14090e", "bgBottom": "#2e121c", "accentGlow": "#ef4444", "rimLight": "#fca5a5" },
+      "camera": { "startScale": 1.08, "endScale": 1.22, "handheldShake": 4 },
+      "actors": [
+        { "rigId": "circusCast", "variant": "sergi", "pose": "whip", "x": 680, "endX": 760, "y": 655, "scale": 1.14 },
+        { "rigId": "joker", "variant": "weeping", "pose": "cower", "x": 1160, "endX": 1240, "y": 665, "scale": 1.12, "flipX": true }
+      ],
+      "vfx": ["dustMotes"],
+      "subtitle": { "text": "微笑小丑瑟吉的长期霸凌，把尊严踩进泥里", "highlight": "长期霸凌" }
+    },
+    {
+      "id": "s10-act2-unrequited",
+      "chapterLabel": "第二幕 · 卑微暗恋",
+      "startFrame": 737,
+      "endFrame": 855,
+      "environment": "circusStageDance",
+      "transition": "wipeLeft",
+      "theme": { "bgTop": "#170b14", "bgBottom": "#301428", "accentGlow": "#f472b6", "rimLight": "#fbcfe8" },
+      "camera": { "startScale": 1.0, "endScale": 1.14 },
+      "actors": [
+        { "rigId": "joker", "variant": "weeping", "pose": "holdFlower", "x": 640, "y": 660, "scale": 1.12 },
+        { "rigId": "circusCast", "variant": "dancer", "pose": "idle", "x": 1080, "endX": 1260, "y": 655, "scale": 1.12 },
+        { "rigId": "circusCast", "variant": "sergi", "pose": "idle", "x": 1360, "y": 655, "scale": 1.12, "flipX": true }
+      ],
+      "vfx": ["musicBoxNotes"],
+      "subtitle": { "text": "他卑微地暗恋着舞女，换来的却是无情嘲笑", "highlight": "无情嘲笑" }
+    },
+    {
+      "id": "s11-act2-spider",
+      "chapterLabel": "第二幕 · 阴影众生",
+      "startFrame": 856,
+      "endFrame": 972,
+      "environment": "circusBackstage",
+      "transition": "flash",
+      "theme": { "bgTop": "#0d0b14", "bgBottom": "#1e1a2e", "accentGlow": "#a855f7", "rimLight": "#d8b4fe" },
+      "camera": { "startScale": 1.06, "endScale": 1.18 },
+      "actors": [
+        { "rigId": "circusCast", "variant": "spider", "pose": "idle", "x": 960, "y": 660, "scale": 1.18 }
+      ],
+      "vfx": ["dustMotes"],
+      "subtitle": { "text": "畸形秀的蜘蛛瓦尔莱塔，同样在黑暗里受尽冷眼", "highlight": "受尽冷眼" }
+    },
+    {
+      "id": "s12-act2-escape",
+      "chapterLabel": "第二幕 · 山雨欲来",
+      "startFrame": 973,
+      "endFrame": 1090,
+      "environment": "moonRiverBridge",
+      "transition": "wipeRight",
+      "theme": { "bgTop": "#080d18", "bgBottom": "#162238", "accentGlow": "#94a3b8", "rimLight": "#cbd5e1" },
+      "camera": { "startScale": 1.0, "endScale": 1.14 },
+      "actors": [
+        { "rigId": "mike", "variant": "acrobat", "pose": "walk", "x": 620, "endX": 1180, "y": 665, "scale": 1.06 }
+      ],
+      "vfx": ["rainMist"],
+      "subtitle": { "text": "有人看透腐烂提前逃离，而留下的人无路可退", "highlight": "无路可退" }
+    },
+    {
+      "id": "s13-act3-snap",
+      "chapterLabel": "第三幕 · 怨恨爆发",
+      "startFrame": 1091,
+      "endFrame": 1208,
+      "environment": "circusBackstage",
+      "transition": "zoomSnap",
+      "theme": { "bgTop": "#1c0508", "bgBottom": "#450a12", "accentGlow": "#ef4444", "rimLight": "#fca5a5" },
+      "camera": { "startScale": 1.18, "endScale": 1.38, "startOffsetY": 40, "endOffsetY": 85 },
+      "actors": [
+        { "rigId": "joker", "variant": "weeping", "pose": "maskUp", "x": 960, "y": 655, "scale": 1.22 }
+      ],
+      "vfx": ["circusFlames"],
+      "subtitle": { "text": "直到那一夜，压抑已久的怨恨彻底爆发", "highlight": "怨恨彻底爆发" }
+    },
+    {
+      "id": "s14-act3-maskon",
+      "chapterLabel": "第三幕 · 笑脸面具",
+      "startFrame": 1209,
+      "endFrame": 1326,
+      "environment": "circusTentWarm",
+      "transition": "whiteFlash",
+      "theme": { "bgTop": "#1a0406", "bgBottom": "#40090e", "accentGlow": "#ff2a2a", "rimLight": "#fecaca" },
+      "camera": { "startScale": 1.08, "endScale": 1.26, "handheldShake": 6, "shakeAtFrame": 1222, "shakeIntensity": 14 },
+      "actors": [
+        { "rigId": "joker", "variant": "smiley", "pose": "chainsaw", "x": 960, "y": 650, "scale": 1.22 }
+      ],
+      "vfx": ["circusFlames", "shockwave"],
+      "subtitle": { "text": "哭泣小丑戴上了笑脸面具，拉响了推进器", "highlight": "笑脸面具", "impactFrame": 1222 }
+    },
+    {
+      "id": "s15-act3-inferno",
+      "chapterLabel": "第三幕 · 月亮河惨案",
+      "startFrame": 1327,
+      "endFrame": 1444,
+      "environment": "circusFire",
+      "transition": "slashCut",
+      "theme": { "bgTop": "#1f0703", "bgBottom": "#591508", "accentGlow": "#ff6a1a", "rimLight": "#fde047" },
+      "camera": { "startScale": 1.0, "endScale": 1.18, "handheldShake": 7 },
+      "actors": [
+        { "rigId": "joker", "variant": "smiley", "pose": "charge", "x": 580, "endX": 1060, "y": 650, "scale": 1.16 }
+      ],
+      "vfx": ["circusFlames", "explosionBurst"],
+      "subtitle": { "text": "月亮河公园的最后一夜，欢笑变成了凄厉惨叫", "highlight": "凄厉惨叫" }
+    },
+    {
+      "id": "s16-act3-hunt",
+      "chapterLabel": "第三幕 · 血色清算",
+      "startFrame": 1445,
+      "endFrame": 1564,
+      "environment": "circusFire",
+      "transition": "wipeLeft",
+      "theme": { "bgTop": "#1c0505", "bgBottom": "#4a0e0a", "accentGlow": "#f97316", "rimLight": "#fed7aa" },
+      "camera": { "startScale": 1.06, "endScale": 1.22, "handheldShake": 6 },
+      "actors": [
+        { "rigId": "joker", "variant": "smiley", "pose": "charge", "x": 520, "endX": 840, "y": 650, "scale": 1.16 },
+        { "rigId": "circusCast", "variant": "sergi", "pose": "idle", "x": 1120, "endX": 1380, "y": 655, "scale": 1.12 },
+        { "rigId": "circusCast", "variant": "dancer", "pose": "run", "x": 1280, "endX": 1520, "y": 660, "scale": 1.1 }
+      ],
+      "vfx": ["circusFlames", "smokeWisps"],
+      "subtitle": { "text": "曾经的欺凌者，在火海里迎来了血色清算", "highlight": "血色清算" }
+    },
+    {
+      "id": "s17-act3-despairmask",
+      "chapterLabel": "第三幕 · 扭曲笑颜",
+      "startFrame": 1565,
+      "endFrame": 1682,
+      "environment": "circusFire",
+      "transition": "whiteFlash",
+      "theme": { "bgTop": "#140406", "bgBottom": "#380a0f", "accentGlow": "#ef4444", "rimLight": "#fca5a5" },
+      "camera": { "startScale": 1.24, "endScale": 1.44, "startOffsetY": 60, "endOffsetY": 95 },
+      "actors": [
+        { "rigId": "joker", "variant": "smiley", "pose": "chainsaw", "x": 960, "y": 650, "scale": 1.24 }
+      ],
+      "vfx": ["circusFlames"],
+      "subtitle": { "text": "那张永远微笑的面具下，藏着最扭曲的绝望", "highlight": "扭曲的绝望" }
+    },
+    {
+      "id": "s18-act4-return",
+      "chapterLabel": "第四幕 · 归来见废墟",
+      "startFrame": 1683,
+      "endFrame": 1799,
+      "environment": "moonRiverBridge",
+      "transition": "flash",
+      "theme": { "bgTop": "#0a0e1a", "bgBottom": "#1b243b", "accentGlow": "#f59e0b", "rimLight": "#fde68a" },
+      "camera": { "startScale": 1.0, "endScale": 1.14 },
+      "actors": [
+        { "rigId": "mike", "variant": "acrobat", "pose": "walk", "x": 480, "endX": 960, "y": 665, "scale": 1.12 }
+      ],
+      "vfx": ["ashDrift", "rainMist"],
+      "subtitle": { "text": "而麦克因当晚外出，阴差阳错躲过一劫", "highlight": "躲过一劫" }
+    },
+    {
+      "id": "s19-act4-ruins",
+      "chapterLabel": "第四幕 · 归来见废墟",
+      "startFrame": 1800,
+      "endFrame": 1917,
+      "environment": "circusAshes",
+      "transition": "irisOpen",
+      "theme": { "bgTop": "#0b0d14", "bgBottom": "#1c2030", "accentGlow": "#94a3b8", "rimLight": "#e2e8f0" },
+      "camera": { "startScale": 1.02, "endScale": 1.18 },
+      "actors": [
+        { "rigId": "mike", "variant": "acrobat", "pose": "kneel", "x": 760, "y": 660, "scale": 1.18 }
+      ],
+      "vfx": ["ashDrift", "smokeWisps"],
+      "subtitle": { "text": "当他满怀期待归来，眼前只剩一片焦黑废墟", "highlight": "焦黑废墟" }
+    },
+    {
+      "id": "s20-act4-obsession",
+      "chapterLabel": "第四幕 · 寻找真相",
+      "startFrame": 1918,
+      "endFrame": 2034,
+      "environment": "circusAshes",
+      "transition": "flash",
+      "theme": { "bgTop": "#0d0f18", "bgBottom": "#1e2236", "accentGlow": "#38bdf8", "rimLight": "#bae6fd" },
+      "camera": { "startScale": 1.18, "endScale": 1.34, "startOffsetY": 45, "endOffsetY": 75 },
+      "actors": [
+        { "rigId": "mike", "variant": "acrobat", "pose": "despair", "x": 960, "y": 655, "scale": 1.22 }
+      ],
+      "vfx": ["ashDrift"],
+      "subtitle": { "text": "他的世界在一夜间崩塌，只剩执念去寻找真相", "highlight": "寻找真相" }
+    },
+    {
+      "id": "s21-act5-invite",
+      "chapterLabel": "第五幕 · 终场演出",
+      "startFrame": 2035,
+      "endFrame": 2160,
+      "environment": "moonRiverPark",
+      "transition": "wipeLeft",
+      "theme": { "bgTop": "#090b17", "bgBottom": "#1c1836", "accentGlow": "#a855f7", "rimLight": "#d8b4fe" },
+      "camera": { "startScale": 1.0, "endScale": 1.15 },
+      "actors": [
+        { "rigId": "mike", "variant": "acrobat", "pose": "walk", "x": 540, "endX": 920, "y": 665, "scale": 1.1 }
+      ],
+      "vfx": ["rainMist", "ashDrift"],
+      "subtitle": { "text": "多年后，欧利蒂丝庄园把幸存者重新聚齐", "highlight": "重新聚齐" }
+    },
+    {
+      "id": "s22-act5-reunion",
+      "chapterLabel": "第五幕 · 终场演出",
+      "startFrame": 2161,
+      "endFrame": 2285,
+      "environment": "hullabalooStage",
+      "transition": "zoomSnap",
+      "theme": { "bgTop": "#110817", "bgBottom": "#241033", "accentGlow": "#f43f5e", "rimLight": "#fda4af" },
+      "camera": { "startScale": 1.0, "endScale": 1.14 },
+      "actors": [
+        { "rigId": "mike", "variant": "acrobat", "pose": "idle", "x": 460, "y": 655, "scale": 1.06 },
+        { "rigId": "circusCast", "variant": "dancer", "pose": "idle", "x": 800, "y": 660, "scale": 1.06 },
+        { "rigId": "joker", "variant": "weeping", "pose": "idle", "x": 1140, "y": 655, "scale": 1.06, "flipX": true },
+        { "rigId": "circusCast", "variant": "spider", "pose": "idle", "x": 1480, "y": 665, "scale": 1.02 }
+      ],
+      "vfx": ["stageSpotlights", "ashDrift"],
+      "subtitle": { "text": "第八场游戏——喧嚣马戏团的终场演出开场", "highlight": "终场演出" }
+    },
+    {
+      "id": "s23-act5-distrust",
+      "chapterLabel": "第五幕 · 互相猜忌",
+      "startFrame": 2286,
+      "endFrame": 2411,
+      "environment": "hullabalooStage",
+      "transition": "slashCut",
+      "theme": { "bgTop": "#140914", "bgBottom": "#2b1128", "accentGlow": "#fb7185", "rimLight": "#fecdd3" },
+      "camera": { "startScale": 1.1, "endScale": 1.24, "handheldShake": 3 },
+      "actors": [
+        { "rigId": "mike", "variant": "acrobat", "pose": "throwBomb", "x": 680, "endX": 760, "y": 655, "scale": 1.16 },
+        { "rigId": "circusCast", "variant": "dancer", "pose": "idle", "x": 1240, "endX": 1160, "y": 660, "scale": 1.14, "flipX": true }
+      ],
+      "vfx": ["stageSpotlights"],
+      "subtitle": { "text": "昔日的伙伴互相猜忌，谁也不再相信彼此", "highlight": "相信彼此" }
+    },
+    {
+      "id": "s24-act5-spiderfall",
+      "chapterLabel": "第五幕 · 风雪凋零",
+      "startFrame": 2412,
+      "endFrame": 2536,
+      "environment": "circusAshes",
+      "transition": "flash",
+      "theme": { "bgTop": "#080e18", "bgBottom": "#162338", "accentGlow": "#7dd3fc", "rimLight": "#e0f2fe" },
+      "camera": { "startScale": 1.06, "endScale": 1.2 },
+      "actors": [
+        { "rigId": "circusCast", "variant": "spider", "pose": "fallen", "x": 960, "y": 660, "scale": 1.18 }
+      ],
+      "vfx": ["snow", "ashDrift"],
+      "subtitle": { "text": "疯狂的裘克拆下蜘蛛的义肢，让她葬身风雪", "highlight": "葬身风雪" }
+    },
+    {
+      "id": "s25-act5-dancerend",
+      "chapterLabel": "第五幕 · 同归于尽",
+      "startFrame": 2537,
+      "endFrame": 2657,
+      "environment": "circusStageDance",
+      "transition": "slashCut",
+      "theme": { "bgTop": "#1f060c", "bgBottom": "#470e1c", "accentGlow": "#f43f5e", "rimLight": "#fda4af" },
+      "camera": { "startScale": 1.08, "endScale": 1.24, "handheldShake": 5 },
+      "actors": [
+        { "rigId": "circusCast", "variant": "dancer", "pose": "dance", "x": 660, "endX": 840, "y": 655, "scale": 1.16 },
+        { "rigId": "joker", "variant": "smiley", "pose": "charge", "x": 1260, "endX": 1060, "y": 655, "scale": 1.16, "flipX": true }
+      ],
+      "vfx": ["musicBoxNotes", "circusFlames"],
+      "subtitle": { "text": "舞女不再逃避，决意与仇人同归于尽", "highlight": "同归于尽" }
+    },
+    {
+      "id": "s26-act5-polka",
+      "chapterLabel": "第五幕 · 最后的波尔卡",
+      "startFrame": 2658,
+      "endFrame": 2777,
+      "environment": "circusFire",
+      "transition": "whiteFlash",
+      "theme": { "bgTop": "#1c0606", "bgBottom": "#4a110c", "accentGlow": "#facc15", "rimLight": "#fef08a" },
+      "camera": { "startScale": 1.06, "endScale": 1.24, "handheldShake": 6, "shakeAtFrame": 2672, "shakeIntensity": 14 },
+      "actors": [
+        { "rigId": "joker", "variant": "smiley", "pose": "fallen", "x": 960, "y": 670, "scale": 1.16 }
+      ],
+      "vfx": ["explosionBurst", "musicBoxNotes", "circusFlames"],
+      "subtitle": { "text": "伴随最后一曲波尔卡，恩怨化作漫天灰烬", "highlight": "漫天灰烬", "impactFrame": 2672 }
+    },
+    {
+      "id": "s27-act5-hullabaloo",
+      "chapterLabel": "第五幕 · 喧嚣诞生",
+      "startFrame": 2778,
+      "endFrame": 2897,
+      "environment": "hullabalooStage",
+      "transition": "zoomSnap",
+      "theme": { "bgTop": "#120618", "bgBottom": "#2c0d38", "accentGlow": "#ff2e63", "rimLight": "#fda4af" },
+      "camera": { "startScale": 1.08, "endScale": 1.3, "startOffsetY": -25, "endOffsetY": 45 },
+      "actors": [
+        { "rigId": "mike", "variant": "hullabaloo", "pose": "stageOpen", "x": 960, "y": 655, "scale": 1.24 }
+      ],
+      "vfx": ["stageSpotlights", "circusFlames"],
+      "subtitle": { "text": "亲眼看着挚爱的马戏团无一生还，麦克彻底崩坏", "highlight": "无一生还" }
+    },
+    {
+      "id": "s28-act5-mirror",
+      "chapterLabel": "第五幕 · 废墟守墓人",
+      "startFrame": 2898,
+      "endFrame": 3018,
+      "environment": "hullabalooStage",
+      "transition": "slashCut",
+      "theme": { "bgTop": "#0d091a", "bgBottom": "#1f143b", "accentGlow": "#38bdf8", "rimLight": "#e9d5ff" },
+      "camera": { "startScale": 1.12, "endScale": 1.26 },
+      "actors": [
+        { "rigId": "mike", "variant": "acrobat", "pose": "juggle", "x": 640, "endX": 740, "y": 655, "scale": 1.16 },
+        { "rigId": "mike", "variant": "hullabaloo", "pose": "stageOpen", "x": 1280, "endX": 1180, "y": 655, "scale": 1.16, "flipX": true }
+      ],
+      "vfx": ["stageSpotlights", "ashDrift"],
+      "subtitle": { "text": "他戴上永不落幕的笑颜，成了废墟的守墓人", "highlight": "废墟的守墓人" }
+    },
+    {
+      "id": "s29-epilogue-memory",
+      "chapterLabel": "终章 · 如果那夜",
+      "startFrame": 3019,
+      "endFrame": 3243,
+      "environment": "circusTentWarm",
+      "transition": "whiteFlash",
+      "theme": { "bgTop": "#24110c", "bgBottom": "#4a2216", "accentGlow": "#ffd15c", "rimLight": "#fff2b2" },
+      "camera": { "startScale": 1.0, "endScale": 1.12 },
+      "actors": [
+        { "rigId": "mike", "variant": "acrobat", "pose": "juggle", "x": 640, "y": 655, "scale": 1.12 },
+        { "rigId": "circusCast", "variant": "dancer", "pose": "dance", "x": 960, "y": 655, "scale": 1.12 },
+        { "rigId": "joker", "variant": "weeping", "pose": "idle", "x": 1280, "y": 660, "scale": 1.1, "flipX": true }
+      ],
+      "vfx": ["circusConfetti", "soulFireflies"],
+      "subtitle": { "text": "如果后台没有那些霸凌与嘲笑", "highlight": "霸凌与嘲笑" },
+      "subtitles": [
+        { "startFrame": 3019, "endFrame": 3130, "text": "如果后台没有那些霸凌与嘲笑", "highlight": "霸凌与嘲笑" },
+        { "startFrame": 3131, "endFrame": 3243, "text": "如果那夜的彩灯从未熄灭", "highlight": "从未熄灭" }
+      ]
+    },
+    {
+      "id": "s30-epilogue-carousel",
+      "chapterLabel": "终章 · 悲剧喜剧",
+      "startFrame": 3244,
+      "endFrame": 3473,
+      "environment": "circusAshes",
+      "transition": "flash",
+      "theme": { "bgTop": "#0d0f18", "bgBottom": "#1d2236", "accentGlow": "#fb923c", "rimLight": "#fed7aa" },
+      "camera": { "startScale": 1.04, "endScale": 1.16 },
+      "actors": [
+        { "rigId": "mike", "variant": "acrobat", "pose": "kneel", "x": 740, "y": 665, "scale": 1.14 }
+      ],
+      "vfx": ["ashDrift", "smokeWisps"],
+      "subtitle": { "text": "喧嚣马戏团演了无数场喜剧", "highlight": "无数场喜剧" },
+      "subtitles": [
+        { "startFrame": 3244, "endFrame": 3358, "text": "喧嚣马戏团演了无数场喜剧", "highlight": "无数场喜剧" },
+        { "startFrame": 3359, "endFrame": 3473, "text": "最悲惨的一幕，却演给了自己", "highlight": "自己" }
+      ]
+    },
+    {
+      "id": "s31-epilogue-river",
+      "chapterLabel": "终章 · 月亮河水",
+      "startFrame": 3474,
+      "endFrame": 3713,
+      "environment": "moonRiverBridge",
+      "transition": "irisOpen",
+      "theme": { "bgTop": "#070b14", "bgBottom": "#141d30", "accentGlow": "#60a5fa", "rimLight": "#bfdbfe" },
+      "camera": { "startScale": 1.0, "endScale": 1.1 },
+      "actors": [
+        { "rigId": "mike", "variant": "hullabaloo", "pose": "walk", "x": 760, "endX": 1240, "y": 660, "scale": 1.08 }
+      ],
+      "vfx": ["rainMist", "soulFireflies"],
+      "subtitle": { "text": "月亮河的水流过废墟", "highlight": "废墟" },
+      "subtitles": [
+        { "startFrame": 3474, "endFrame": 3593, "text": "月亮河的水流过废墟", "highlight": "废墟" },
+        { "startFrame": 3594, "endFrame": 3713, "text": "再也带不回曾经的欢笑", "highlight": "曾经的欢笑" }
+      ]
+    },
+    {
+      "id": "s32-outro",
+      "chapterLabel": "终章 · 评论区互动",
+      "startFrame": 3714,
+      "endFrame": 3959,
+      "environment": "hullabalooStage",
+      "transition": "flash",
+      "theme": { "bgTop": "#0d0814", "bgBottom": "#21102b", "accentGlow": "#ffd15c", "rimLight": "#fff2b2" },
+      "camera": { "startScale": 1.0, "endScale": 1.08 },
+      "actors": [
+        { "rigId": "mike", "variant": "hullabaloo", "pose": "stageOpen", "x": 680, "y": 655, "scale": 1.14 },
+        { "rigId": "joker", "variant": "smiley", "pose": "chainsaw", "x": 1240, "y": 655, "scale": 1.14, "flipX": true }
+      ],
+      "vfx": ["stageSpotlights", "soulFireflies"],
+      "subtitle": { "text": "喧嚣马戏团里，谁才是真正的罪人？", "highlight": "真正的罪人" },
+      "subtitles": [
+        { "startFrame": 3714, "endFrame": 3836, "text": "喧嚣马戏团里，谁才是真正的罪人？", "highlight": "真正的罪人" },
+        { "startFrame": 3837, "endFrame": 3959, "text": "评论区告诉我你的看法", "highlight": "评论区告诉我" }
+      ]
+    }
+  ]
+}

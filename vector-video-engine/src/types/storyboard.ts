@@ -75,7 +75,26 @@ export type EnvironmentType =
   | 'manorWallLeap'
   | 'splitTimelineMerge'
   | 'diegeticGoldQuote'
-  | 'manorDawnCorridor';
+  | 'manorDawnCorridor'
+  | 'manchesterRainStreet'
+  | 'manchesterBedroom'
+  | 'sasCoastDawn'
+  | 'mexicoDesertHeli'
+  | 'cartelTortureCell'
+  | 'buriedCoffin'
+  | 'burningEstate'
+  | 'tf141SnowRidge'
+  | 'georgiaSafehouse'
+  | 'extractionBetrayal'
+  | 'ashesMaskFinale'
+  | 'moonRiverPark'
+  | 'circusTentWarm'
+  | 'circusBackstage'
+  | 'circusStageDance'
+  | 'circusFire'
+  | 'circusAshes'
+  | 'moonRiverBridge'
+  | 'hullabalooStage';
 
 export type TransitionType =
   | 'flash'
@@ -138,7 +157,12 @@ export type VfxType =
   | 'rainSlant'
   | 'warmDustMotes'
   | 'memoryCracks'
-  | 'whiteoutShockwave';
+  | 'whiteoutShockwave'
+  | 'circusConfetti'
+  | 'musicBoxNotes'
+  | 'circusFlames'
+  | 'stageSpotlights'
+  | 'ashDrift';
 
 export interface SceneTheme {
   bgTop: string;

@@ -3,7 +3,7 @@ import { Composition } from 'remotion';
 import { EpicVectorVideo } from './compositions/EpicVectorVideo';
 import { PosterCover, type PosterCoverProps } from './compositions/PosterCover';
 import type { Storyboard } from './types/storyboard';
-import defaultStory from '../stories/idv-hermit-prisoner-bgm.json';
+import defaultStory from '../stories/idv-hullabaloo-circus-bgm.json';
 
 const DEFAULT_COVER_PROPS: PosterCoverProps = {
   badge: '第五人格',

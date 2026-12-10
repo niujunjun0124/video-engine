@@ -1,0 +1,671 @@
+{
+  "projectId": "cod-ghost-life-bgm",
+  "seriesTitle": "使命召唤 · 幽灵的一生",
+  "styleMode": "paintedLore",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "audio": {
+    "bgmPath": "audio/bgm-ghost.mp3",
+    "volume": 0.9,
+    "loop": false
+  },
+  "scenes": [
+    {
+      "id": "s01-cold-open",
+      "chapterLabel": "序幕 · 烈火中的面罩",
+      "startFrame": 0,
+      "endFrame": 59,
+      "environment": "extractionBetrayal",
+      "transition": "irisOpen",
+      "theme": { "bgTop": "#140a08", "bgBottom": "#3d170c", "accentGlow": "#ff7a24", "rimLight": "#ffd194" },
+      "camera": { "startScale": 1.0, "endScale": 1.1, "parallax": true, "bgBlur": 12 },
+      "actors": [
+        { "rigId": "ghost", "variant": "ghost141", "pose": "closeup", "x": 960, "y": 650, "scale": 1.5, "params": { "yaw": 0.18, "fireReflection": 0.9 } }
+      ],
+      "vfx": ["embers", "warmDustMotes"],
+      "eraBadge": { "text": "现代战争2 · 2016", "position": "topRight" },
+      "subtitle": { "text": "全宇宙最著名的战士，却从没人见过他的脸。" }
+    },
+    {
+      "id": "s02-manchester-rain",
+      "chapterLabel": "第一幕 · 曼彻斯特",
+      "startFrame": 60,
+      "endFrame": 164,
+      "environment": "manchesterRainStreet",
+      "transition": "wipeLeft",
+      "theme": { "bgTop": "#0e1624", "bgBottom": "#1e2c40", "accentGlow": "#f2c166", "rimLight": "#a4bdd6" },
+      "camera": { "startScale": 1.0, "endScale": 1.05, "startOffsetX": -24, "endOffsetX": 24, "parallax": true, "bgBlur": 2 },
+      "actors": [
+        { "rigId": "ghost", "variant": "child", "pose": "idle", "x": 1220, "y": 770, "scale": 1.25 }
+      ],
+      "vfx": ["rainMist"],
+      "eraBadge": { "text": "英国 · 曼彻斯特", "position": "topRight" },
+      "stickerTags": [
+        { "title": "10岁 · 西蒙", "subtitle": "破碎的童年", "x": 270, "y": 170, "angleDeg": -4, "tone": "parchment" }
+      ],
+      "subtitle": { "text": "西蒙·莱利的童年，只有阴雨与暴虐的父亲。" }
+    },
+    {
+      "id": "s03-tommy-mask",
+      "chapterLabel": "第一幕 · 骷髅梦魇",
+      "startFrame": 165,
+      "endFrame": 269,
+      "environment": "manchesterBedroom",
+      "transition": "zoomSnap",
+      "theme": { "bgTop": "#111622", "bgBottom": "#212636", "accentGlow": "#e6b868", "rimLight": "#a8bfd6" },
+      "camera": { "startScale": 1.0, "endScale": 1.08, "parallax": true, "bgBlur": 3 },
+      "actors": [
+        { "rigId": "ghost", "variant": "child", "pose": "idle", "x": 680, "y": 750, "scale": 1.4 },
+        { "rigId": "ghostCast", "variant": "tommyMask", "pose": "idle", "x": 1240, "y": 740, "endX": 1140, "scale": 1.45 }
+      ],
+      "vfx": ["warmDustMotes"],
+      "stickerTags": [
+        { "title": "弟弟 · 汤米", "subtitle": "白色骷髅面具", "x": 1560, "y": 210, "angleDeg": 3.5, "tone": "paper" }
+      ],
+      "speechBubbles": [
+        { "text": "呜——吓到你了吧！", "x": 1240, "y": 430, "tailX": 1200, "tailY": 590, "variant": "parchment" }
+      ],
+      "subtitle": { "text": "弟弟每晚戴着骷髅面具吓唬他——那是他最初的梦魇。" }
+    },
+    {
+      "id": "s04-sas-dawn",
+      "chapterLabel": "第一幕 · 入伍SAS",
+      "startFrame": 270,
+      "endFrame": 374,
+      "environment": "sasCoastDawn",
+      "transition": "wipeRight",
+      "theme": { "bgTop": "#1c2636", "bgBottom": "#3a4858", "accentGlow": "#e8c074", "rimLight": "#e6eef7" },
+      "camera": { "startScale": 1.0, "endScale": 1.06, "parallax": true, "rackFocus": { "startPlane": "mid", "endPlane": "hero", "durationFrames": 26, "maxBlur": 11 } },
+      "actors": [
+        { "rigId": "ghost", "variant": "sasYoung", "pose": "closeup", "x": 960, "y": 650, "scale": 1.4, "params": { "yaw": 0.26 } }
+      ],
+      "vfx": ["diagonalGodRays"],
+      "eraBadge": { "text": "英国特种空勤团 · SAS", "position": "topRight" },
+      "subtitle": { "text": "为了逃离那个家，他参军入伍，走进了特种部队的晨光。" }
+    },
+    {
+      "id": "s05-coast-horizon",
+      "chapterLabel": "第一幕 · 新生微光",
+      "startFrame": 375,
+      "endFrame": 479,
+      "environment": "sasCoastDawn",
+      "transition": "zoomSnap",
+      "theme": { "bgTop": "#202b3b", "bgBottom": "#465669", "accentGlow": "#f2ca7e", "rimLight": "#fff2d6" },
+      "camera": { "startScale": 1.02, "endScale": 1.07, "startOffsetX": -20, "endOffsetX": 20, "parallax": true },
+      "actors": [
+        { "rigId": "ghost", "variant": "sasYoung", "pose": "combatReady", "x": 760, "y": 700, "scale": 1.45, "params": { "yaw": 0.3 } }
+      ],
+      "vfx": ["bokehMotes", "diagonalGodRays"],
+      "stickerTags": [
+        { "title": "西蒙·莱利", "subtitle": "SAS 顶尖精英", "x": 310, "y": 200, "angleDeg": -3, "tone": "parchment" }
+      ],
+      "subtitle": { "text": "他以为自己终于挣脱了黑暗，迎来了光芒万丈的新生。" }
+    },
+    {
+      "id": "s06-brotherhood-fire",
+      "chapterLabel": "第二幕 · 战友情谊",
+      "startFrame": 480,
+      "endFrame": 584,
+      "environment": "georgiaSafehouse",
+      "transition": "zoomSnap",
+      "theme": { "bgTop": "#141d28", "bgBottom": "#2c2420", "accentGlow": "#f2a44b", "rimLight": "#ffe0a8" },
+      "camera": { "startScale": 1.0, "endScale": 1.05, "parallax": true, "bgBlur": 7 },
+      "actors": [
+        { "rigId": "ghost", "variant": "sasYoung", "pose": "closeup", "x": 660, "y": 660, "scale": 1.28, "params": { "yaw": 0.25 } },
+        { "rigId": "ghostCast", "variant": "roach", "pose": "closeup", "x": 1260, "y": 660, "scale": 1.25, "params": { "yaw": -0.22 } }
+      ],
+      "vfx": ["embers", "warmDustMotes"],
+      "speechBubbles": [
+        { "text": "后背交给我，兄弟。", "x": 720, "y": 290, "tailX": 670, "tailY": 460, "variant": "parchment" }
+      ],
+      "subtitle": { "text": "在部队里，他第一次拥有了可以托付性命的兄弟。" }
+    },
+    {
+      "id": "s07-quiet-memory",
+      "chapterLabel": "第二幕 · 心中软肋",
+      "startFrame": 585,
+      "endFrame": 689,
+      "environment": "manchesterBedroom",
+      "transition": "wipeLeft",
+      "theme": { "bgTop": "#141a24", "bgBottom": "#262220", "accentGlow": "#e0b66e", "rimLight": "#c8d6e6" },
+      "camera": { "startScale": 1.0, "endScale": 1.06, "parallax": true, "bgBlur": 9 },
+      "actors": [
+        { "rigId": "ghost", "variant": "sasYoung", "pose": "closeup", "x": 1160, "y": 660, "scale": 1.32, "params": { "yaw": -0.2 } }
+      ],
+      "vfx": ["warmDustMotes"],
+      "pointerCallouts": [
+        { "text": "唯一的牵挂", "subtext": "远在曼彻斯特的家人", "x": 540, "y": 420, "tipX": 980, "tipY": 540, "curveBend": -42 }
+      ],
+      "subtitle": { "text": "即便身处异乡，他仍惦念着家里唯一的软肋。" }
+    },
+    {
+      "id": "s08-mexico-dossier",
+      "chapterLabel": "第二幕 · 绝密调令",
+      "startFrame": 690,
+      "endFrame": 794,
+      "environment": "cartelTortureCell",
+      "transition": "slashCut",
+      "theme": { "bgTop": "#1c130e", "bgBottom": "#382115", "accentGlow": "#e8a848", "rimLight": "#f2d6a2" },
+      "camera": { "startScale": 1.0, "endScale": 1.04, "parallax": true, "bgBlur": 12 },
+      "actors": [],
+      "vfx": ["warmDustMotes"],
+      "archiveCard": {
+        "kind": "parchmentList",
+        "title": "绝密行动档案 · 墨西哥缉毒",
+        "items": [
+          { "label": "目标：曼努埃尔·罗巴", "sublabel": "萨拉戈萨贩毒集团首脑" },
+          { "label": "行动队长：弗农少校", "sublabel": "状态：已叛变", "crossedOut": true, "crossAtFrame": 735 }
+        ]
+      },
+      "subtitle": { "text": "一纸绝密调令，将他派往墨西哥清剿毒枭罗巴。" }
+    },
+    {
+      "id": "s09-mexico-drop",
+      "chapterLabel": "第二幕 · 踏入陷阱",
+      "startFrame": 795,
+      "endFrame": 899,
+      "environment": "mexicoDesertHeli",
+      "transition": "zoomSnap",
+      "theme": { "bgTop": "#2e140a", "bgBottom": "#6e2c12", "accentGlow": "#f28c28", "rimLight": "#ffd494" },
+      "camera": { "startScale": 1.0, "endScale": 1.08, "handheldShake": 3, "parallax": true },
+      "actors": [
+        { "rigId": "ghost", "variant": "sasYoung", "pose": "aimRifle", "x": 540, "y": 720, "scale": 1.4 }
+      ],
+      "vfx": ["smokeWisps", "embers"],
+      "eraBadge": { "text": "墨西哥 · 科阿韦拉州", "position": "topRight" },
+      "subtitle": { "text": "他们以为这只是一次常规清剿，却不知陷阱早已张开。" }
+    },
+    {
+      "id": "s10-vernon-betrayal",
+      "chapterLabel": "第三幕 · 队长出卖",
+      "startFrame": 900,
+      "endFrame": 1004,
+      "environment": "cartelTortureCell",
+      "transition": "whiteFlash",
+      "theme": { "bgTop": "#260f08", "bgBottom": "#591d0e", "accentGlow": "#ff621a", "rimLight": "#f7be86" },
+      "camera": { "startScale": 1.02, "endScale": 1.1, "shakeAtFrame": 908, "shakeIntensity": 10, "parallax": true, "bgBlur": 8 },
+      "actors": [
+        { "rigId": "ghost", "variant": "captive", "pose": "closeup", "x": 720, "y": 650, "scale": 1.35, "params": { "yaw": 0.22 } },
+        { "rigId": "ghostCast", "variant": "roba", "pose": "closeup", "x": 1340, "y": 650, "scale": 1.3, "params": { "yaw": -0.25 } }
+      ],
+      "vfx": ["clashSparks", "chains"],
+      "pointerCallouts": [
+        { "text": "内部叛徒出卖", "subtext": "全队落入毒枭手中", "x": 960, "y": 240, "tipX": 1220, "tipY": 440, "curveBend": 36 }
+      ],
+      "subtitle": { "text": "小队队长早已被毒枭收买，一枪终结了所有信任。" }
+    },
+    {
+      "id": "s11-cartel-torture",
+      "chapterLabel": "第三幕 · 地牢酷刑",
+      "startFrame": 1005,
+      "endFrame": 1109,
+      "environment": "cartelTortureCell",
+      "transition": "slashCut",
+      "theme": { "bgTop": "#1c0c08", "bgBottom": "#47190e", "accentGlow": "#f07c29", "rimLight": "#f5c28b" },
+      "camera": { "startScale": 1.0, "endScale": 1.06, "parallax": true, "bgBlur": 5 },
+      "actors": [
+        { "rigId": "ghost", "variant": "captive", "pose": "closeup", "x": 640, "y": 660, "scale": 1.38, "params": { "yaw": 0.2 } },
+        { "rigId": "ghostCast", "variant": "roba", "pose": "closeup", "x": 1320, "y": 650, "scale": 1.35, "params": { "yaw": -0.24 } }
+      ],
+      "vfx": ["chains", "warmDustMotes"],
+      "speechBubbles": [
+        { "text": "我要彻底摧毁你的意志。", "x": 1320, "y": 290, "tailX": 1320, "tailY": 450, "variant": "cinematicDark" }
+      ],
+      "subtitle": { "text": "长达数月的酷刑与致幻折磨，却始终没能击垮他。" }
+    },
+    {
+      "id": "s12-hallucination",
+      "chapterLabel": "第三幕 · 梦魇重现",
+      "startFrame": 1110,
+      "endFrame": 1214,
+      "environment": "manchesterBedroom",
+      "transition": "zoomSnap",
+      "theme": { "bgTop": "#1a0a10", "bgBottom": "#3b1414", "accentGlow": "#ff4d2e", "rimLight": "#ffbfa8" },
+      "camera": { "startScale": 1.04, "endScale": 1.14, "handheldShake": 4, "parallax": true, "bgBlur": 10 },
+      "actors": [
+        { "rigId": "ghost", "variant": "captive", "pose": "closeup", "x": 960, "y": 650, "scale": 1.48, "ghostTrail": true, "params": { "yaw": 0.05 } }
+      ],
+      "vfx": ["memoryCracks", "embers"],
+      "subtitle": { "text": "致幻剂里，童年梦魇与眼前酷刑交织成无尽深渊。" }
+    },
+    {
+      "id": "s13-buried-alive",
+      "chapterLabel": "第三幕 · 活埋棺木",
+      "startFrame": 1215,
+      "endFrame": 1319,
+      "environment": "buriedCoffin",
+      "transition": "irisOpen",
+      "theme": { "bgTop": "#0d0806", "bgBottom": "#24140d", "accentGlow": "#f29d42", "rimLight": "#f2c68c" },
+      "camera": { "startScale": 1.0, "endScale": 1.09, "parallax": true },
+      "actors": [
+        { "rigId": "ghost", "variant": "captive", "pose": "closeup", "x": 960, "y": 670, "scale": 1.42, "params": { "yaw": 0 } }
+      ],
+      "vfx": ["dustMotes"],
+      "vignetteStrength": 0.84,
+      "pointerCallouts": [
+        { "text": "活埋地底", "subtext": "用叛徒的下颌骨刨开泥土", "x": 460, "y": 360, "tipX": 820, "tipY": 520, "curveBend": 45 }
+      ],
+      "subtitle": { "text": "毒枭将他活埋地底——他用叛徒的下颌骨，硬生生刨开坟墓！" }
+    },
+    {
+      "id": "s14-resurrected",
+      "chapterLabel": "第四幕 · 破土重生",
+      "startFrame": 1320,
+      "endFrame": 1424,
+      "environment": "manchesterRainStreet",
+      "transition": "whiteFlash",
+      "theme": { "bgTop": "#0b0e16", "bgBottom": "#261210", "accentGlow": "#ff5a1f", "rimLight": "#ffd494" },
+      "camera": { "startScale": 1.0, "endScale": 1.1, "shakeAtFrame": 1326, "shakeIntensity": 12, "parallax": true, "bgBlur": 5 },
+      "actors": [
+        { "rigId": "ghost", "variant": "captive", "pose": "combatReady", "x": 960, "y": 690, "scale": 1.5 }
+      ],
+      "vfx": ["lightningStrike", "rainMist"],
+      "stickerTags": [
+        { "title": "死里逃生", "subtitle": "家破人亡", "x": 310, "y": 190, "angleDeg": -4, "tone": "darkGold" }
+      ],
+      "subtitle": { "text": "他从死人堆里爬回人间，却发现家人早已惨遭灭口。" }
+    },
+    {
+      "id": "s15-burning-estate",
+      "chapterLabel": "第四幕 · 焚毁庄园",
+      "startFrame": 1425,
+      "endFrame": 1529,
+      "environment": "burningEstate",
+      "transition": "slashCut",
+      "theme": { "bgTop": "#1a0906", "bgBottom": "#5c1d0c", "accentGlow": "#ff6b1a", "rimLight": "#ffd68a" },
+      "camera": { "startScale": 1.0, "endScale": 1.08, "parallax": true },
+      "actors": [
+        { "rigId": "ghost", "variant": "ghost141", "pose": "combatReady", "x": 960, "y": 700, "scale": 1.45, "params": { "fireReflection": 0.95 } }
+      ],
+      "vfx": ["explosionBurst", "embers"],
+      "speechBubbles": [
+        { "text": "西蒙·莱利，已经死在那座坟墓里了。", "x": 1340, "y": 320, "tailX": 1030, "tailY": 500, "variant": "cinematicDark" }
+      ],
+      "subtitle": { "text": "那一夜，毒枭帝国化为灰烬，西蒙·莱利彻底死去。" }
+    },
+    {
+      "id": "s16-birth-of-ghost",
+      "chapterLabel": "第四幕 · 幽灵诞生",
+      "startFrame": 1530,
+      "endFrame": 1634,
+      "environment": "tf141SnowRidge",
+      "transition": "zoomSnap",
+      "theme": { "bgTop": "#0c1420", "bgBottom": "#1e2e42", "accentGlow": "#5ab4e6", "rimLight": "#dceeff" },
+      "camera": { "startScale": 1.0, "endScale": 1.09, "parallax": true, "bgBlur": 14 },
+      "actors": [
+        { "rigId": "ghost", "variant": "ghost141", "pose": "closeup", "x": 960, "y": 650, "scale": 1.5, "params": { "yaw": 0.2, "fireReflection": 0.25 } }
+      ],
+      "vfx": ["shockwave", "snow"],
+      "pointerCallouts": [
+        { "text": "幽灵 · GHOST", "subtext": "把童年恐惧化作武器", "x": 430, "y": 350, "tipX": 820, "tipY": 540, "curveBend": 46 }
+      ],
+      "subtitle": { "text": "他把童年最恐惧的骷髅画在脸上，从此世间只有——幽灵。" }
+    },
+    {
+      "id": "s17-join-tf141",
+      "chapterLabel": "第四幕 · 141特遣队",
+      "startFrame": 1635,
+      "endFrame": 1739,
+      "environment": "tf141SnowRidge",
+      "transition": "wipeLeft",
+      "theme": { "bgTop": "#0c1828", "bgBottom": "#1e324a", "accentGlow": "#4fa8d8", "rimLight": "#d8ecfa" },
+      "camera": { "startScale": 1.0, "endScale": 1.06, "parallax": true, "bgBlur": 4 },
+      "actors": [
+        { "rigId": "ghost", "variant": "ghost141", "pose": "aimRifle", "x": 900, "y": 690, "scale": 1.65 }
+      ],
+      "vfx": ["snow", "diagonalGodRays"],
+      "eraBadge": { "text": "141 特遣队", "position": "topRight" },
+      "subtitle": { "text": "他受普莱斯队长征召，加入全球最顶尖的 141 特遣队。" }
+    },
+    {
+      "id": "s18-snow-frontline",
+      "chapterLabel": "第五幕 · 雪山并肩",
+      "startFrame": 1740,
+      "endFrame": 1859,
+      "environment": "tf141SnowRidge",
+      "transition": "wipeRight",
+      "theme": { "bgTop": "#0e1b2d", "bgBottom": "#223852", "accentGlow": "#68bce8", "rimLight": "#e0f2ff" },
+      "camera": { "startScale": 1.0, "endScale": 1.06, "startOffsetX": -25, "endOffsetX": 25, "parallax": true, "bgBlur": 5 },
+      "actors": [
+        { "rigId": "ghost", "variant": "ghost141", "pose": "closeup", "x": 680, "y": 660, "scale": 1.32, "params": { "yaw": 0.22 } },
+        { "rigId": "ghostCast", "variant": "roach", "pose": "closeup", "x": 1260, "y": 660, "scale": 1.28, "params": { "yaw": -0.2 } }
+      ],
+      "vfx": ["snow"],
+      "speechBubbles": [
+        { "text": "保持警惕，跟紧我。", "x": 700, "y": 280, "tailX": 680, "tailY": 440, "variant": "parchment" }
+      ],
+      "subtitle": { "text": "他从不摘下面罩，也从不谈论过去，只用枪法守护战友。" }
+    },
+    {
+      "id": "s19-roach-bond",
+      "chapterLabel": "第五幕 · 守护搭档",
+      "startFrame": 1860,
+      "endFrame": 1964,
+      "environment": "georgiaSafehouse",
+      "transition": "zoomSnap",
+      "theme": { "bgTop": "#101a26", "bgBottom": "#24303e", "accentGlow": "#e8b468", "rimLight": "#dce8f5" },
+      "camera": { "startScale": 1.0, "endScale": 1.05, "parallax": true, "rackFocus": { "startPlane": "mid", "endPlane": "hero", "durationFrames": 24, "maxBlur": 10 } },
+      "actors": [
+        { "rigId": "ghost", "variant": "ghost141", "pose": "closeup", "x": 640, "y": 655, "scale": 1.35, "params": { "yaw": 0.26 } },
+        { "rigId": "ghostCast", "variant": "roach", "pose": "closeup", "x": 1280, "y": 655, "scale": 1.3, "params": { "yaw": -0.24 } }
+      ],
+      "vfx": ["warmDustMotes"],
+      "stickerTags": [
+        { "title": "战友 · 小强", "subtitle": "最信任的搭档", "x": 1560, "y": 210, "angleDeg": 3, "tone": "parchment" }
+      ],
+      "speechBubbles": [
+        { "text": "放心，有我在。", "x": 700, "y": 280, "tailX": 660, "tailY": 440, "variant": "parchment" }
+      ],
+      "subtitle": { "text": "每次险境，他总是挡在小强身前，把生机留给搭档。" }
+    },
+    {
+      "id": "s20-gulag-raid",
+      "chapterLabel": "第五幕 · 所向披靡",
+      "startFrame": 1965,
+      "endFrame": 2069,
+      "environment": "sasCoastDawn",
+      "transition": "slashCut",
+      "theme": { "bgTop": "#0c1420", "bgBottom": "#1b2838", "accentGlow": "#ff9238", "rimLight": "#d4e6f7" },
+      "camera": { "startScale": 1.0, "endScale": 1.08, "handheldShake": 3, "parallax": true, "bgBlur": 4 },
+      "actors": [
+        { "rigId": "ghost", "variant": "ghost141", "pose": "aimRifle", "x": 780, "y": 690, "endX": 880, "scale": 1.55 }
+      ],
+      "vfx": ["rainSlant", "clashSparks"],
+      "eraBadge": { "text": "古拉格营救 · 2016", "position": "topRight" },
+      "subtitle": { "text": "从里约贫民窟到古拉格监狱，141 特遣队所向披靡。" }
+    },
+    {
+      "id": "s21-lonely-rain",
+      "chapterLabel": "第五幕 · 暴风前夜",
+      "startFrame": 2070,
+      "endFrame": 2189,
+      "environment": "manchesterRainStreet",
+      "transition": "zoomSnap",
+      "theme": { "bgTop": "#0a121e", "bgBottom": "#162436", "accentGlow": "#4fa8d8", "rimLight": "#9ec4e0" },
+      "camera": { "startScale": 1.0, "endScale": 1.05, "parallax": true, "bgBlur": 11 },
+      "actors": [
+        { "rigId": "ghost", "variant": "ghost141", "pose": "closeup", "x": 960, "y": 650, "scale": 1.44, "params": { "yaw": -0.22, "fireReflection": 0.1 } }
+      ],
+      "vfx": ["rainMist"],
+      "subtitle": { "text": "他以为自己终于找到了归宿，却不知黑暗从未远离。" }
+    },
+    {
+      "id": "s22-safehouse-approach",
+      "chapterLabel": "第六幕 · 最后任务",
+      "startFrame": 2190,
+      "endFrame": 2294,
+      "environment": "georgiaSafehouse",
+      "transition": "wipeLeft",
+      "theme": { "bgTop": "#0d1620", "bgBottom": "#1f2c38", "accentGlow": "#f2a84b", "rimLight": "#c8dae8" },
+      "camera": { "startScale": 1.0, "endScale": 1.07, "parallax": true },
+      "actors": [
+        { "rigId": "ghost", "variant": "ghost141", "pose": "aimRifle", "x": 580, "y": 720, "endX": 660, "scale": 1.38 }
+      ],
+      "vfx": ["smokeWisps"],
+      "stickerTags": [
+        { "title": "格鲁吉亚边境", "subtitle": "马卡洛夫安全屋", "x": 310, "y": 175, "angleDeg": -3, "tone": "darkGold" }
+      ],
+      "subtitle": { "text": "格鲁吉亚边境安全屋——这是他们最后一次任务。" }
+    },
+    {
+      "id": "s23-dsm-download",
+      "chapterLabel": "第六幕 · 死守情报",
+      "startFrame": 2295,
+      "endFrame": 2399,
+      "environment": "georgiaSafehouse",
+      "transition": "zoomSnap",
+      "theme": { "bgTop": "#161214", "bgBottom": "#381c14", "accentGlow": "#ff8826", "rimLight": "#ffd494" },
+      "camera": { "startScale": 1.02, "endScale": 1.09, "shakeAtFrame": 2330, "shakeIntensity": 7, "parallax": true, "bgBlur": 9 },
+      "actors": [
+        { "rigId": "ghost", "variant": "ghost141", "pose": "closeup", "x": 960, "y": 655, "scale": 1.42, "params": { "yaw": 0.18, "fireReflection": 0.65 } }
+      ],
+      "vfx": ["hudTarget", "embers"],
+      "pointerCallouts": [
+        { "text": "DSM 绝密情报", "subtext": "下载进度 100%", "x": 450, "y": 350, "tipX": 820, "tipY": 560, "curveBend": 44 }
+      ],
+      "subtitle": { "text": "敌军如潮水般围攻，他们死守木屋，只为下载最后一份情报。" }
+    },
+    {
+      "id": "s24-safehouse-firefight",
+      "chapterLabel": "第六幕 · 枪林弹雨",
+      "startFrame": 2400,
+      "endFrame": 2519,
+      "environment": "georgiaSafehouse",
+      "transition": "slashCut",
+      "theme": { "bgTop": "#18100e", "bgBottom": "#471e12", "accentGlow": "#ff7824", "rimLight": "#ffd08a" },
+      "camera": { "startScale": 1.0, "endScale": 1.07, "handheldShake": 5, "parallax": true, "bgBlur": 4 },
+      "actors": [
+        { "rigId": "ghost", "variant": "ghost141", "pose": "aimRifle", "x": 660, "y": 700, "scale": 1.5 },
+        { "rigId": "ghostCast", "variant": "roach", "pose": "closeup", "x": 1360, "y": 760, "scale": 0.92 }
+      ],
+      "vfx": ["clashSparks", "explosionBurst", "embers"],
+      "speechBubbles": [
+        { "text": "掩护我！快冲出去！", "x": 740, "y": 310, "tailX": 660, "tailY": 470, "variant": "cinematicDark" }
+      ],
+      "subtitle": { "text": "枪林弹雨中，他一步未退，只为带小强活着出去。" }
+    },
+    {
+      "id": "s25-mortar-blast",
+      "chapterLabel": "第六幕 · 炮火冲击",
+      "startFrame": 2520,
+      "endFrame": 2639,
+      "environment": "burningEstate",
+      "transition": "whiteFlash",
+      "theme": { "bgTop": "#26100a", "bgBottom": "#682610", "accentGlow": "#ff9e38", "rimLight": "#ffe6b8" },
+      "camera": { "startScale": 1.0, "endScale": 1.12, "shakeAtFrame": 2524, "shakeIntensity": 14, "parallax": true, "bgBlur": 6 },
+      "actors": [
+        { "rigId": "ghost", "variant": "ghost141", "pose": "closeup", "x": 960, "y": 660, "scale": 1.46, "params": { "fireReflection": 0.9 } }
+      ],
+      "vfx": ["whiteoutShockwave", "smokeWisps", "embers"],
+      "subtitle": { "text": "炮弹炸响的瞬间，小强重伤倒地，幽灵冲回火海将他扛起。" }
+    },
+    {
+      "id": "s26-carry-roach",
+      "chapterLabel": "第七幕 · 奔向撤离点",
+      "startFrame": 2640,
+      "endFrame": 2744,
+      "environment": "georgiaSafehouse",
+      "transition": "wipeRight",
+      "theme": { "bgTop": "#161418", "bgBottom": "#3b2316", "accentGlow": "#f29c38", "rimLight": "#ffe0a8" },
+      "camera": { "startScale": 1.0, "endScale": 1.06, "startOffsetX": -30, "endOffsetX": 30, "handheldShake": 3, "parallax": true, "bgBlur": 5 },
+      "actors": [
+        { "rigId": "ghost", "variant": "ghost141", "pose": "aimRifle", "x": 620, "y": 700, "endX": 760, "scale": 1.48 }
+      ],
+      "vfx": ["embers", "smokeWisps"],
+      "speechBubbles": [
+        { "text": "撑住，小强！马上就到了！", "x": 760, "y": 300, "tailX": 690, "tailY": 470, "variant": "parchment" }
+      ],
+      "subtitle": { "text": "“撑住，小强！”——撤离点就在山坡尽头。" }
+    },
+    {
+      "id": "s27-shepherd-lz",
+      "chapterLabel": "第七幕 · 虚假希望",
+      "startFrame": 2745,
+      "endFrame": 2849,
+      "environment": "extractionBetrayal",
+      "transition": "irisOpen",
+      "theme": { "bgTop": "#26160e", "bgBottom": "#6e3818", "accentGlow": "#f5b856", "rimLight": "#ffe4ad" },
+      "camera": { "startScale": 1.0, "endScale": 1.06, "parallax": true },
+      "actors": [
+        { "rigId": "ghostCast", "variant": "shepherd", "pose": "idle", "x": 960, "y": 710, "scale": 1.45 }
+      ],
+      "vfx": ["diagonalGodRays", "warmDustMotes"],
+      "stickerTags": [
+        { "title": "谢菲尔德将军", "subtitle": "最高指挥官", "x": 320, "y": 180, "angleDeg": -3, "tone": "darkGold" }
+      ],
+      "subtitle": { "text": "夕阳下，最高指挥官谢菲尔德亲自带着直升机来接应。" }
+    },
+    {
+      "id": "s28-dsm-handover",
+      "chapterLabel": "第七幕 · 致命交接",
+      "startFrame": 2850,
+      "endFrame": 2954,
+      "environment": "extractionBetrayal",
+      "transition": "zoomSnap",
+      "theme": { "bgTop": "#1e120c", "bgBottom": "#4f2512", "accentGlow": "#f09e3e", "rimLight": "#ffd896" },
+      "camera": { "startScale": 1.0, "endScale": 1.07, "parallax": true, "rackFocus": { "startPlane": "mid", "endPlane": "hero", "durationFrames": 22, "maxBlur": 11 } },
+      "actors": [
+        { "rigId": "ghost", "variant": "ghost141", "pose": "closeup", "x": 620, "y": 655, "scale": 1.32, "params": { "yaw": 0.24 } },
+        { "rigId": "ghostCast", "variant": "shepherd", "pose": "closeup", "x": 1300, "y": 650, "scale": 1.34, "params": { "yaw": -0.24, "mouthOpen": 0.3 } }
+      ],
+      "vfx": ["warmDustMotes"],
+      "speechBubbles": [
+        { "text": "情报拿到了吗？", "x": 1300, "y": 270, "tailX": 1300, "tailY": 440, "variant": "cinematicDark" }
+      ],
+      "subtitle": { "text": "“情报拿到了吗？”——幽灵松了口气，回答：“拿到了，长官。”" }
+    },
+    {
+      "id": "s29-magnum-draw",
+      "chapterLabel": "第七幕 · 寒光一闪",
+      "startFrame": 2955,
+      "endFrame": 3059,
+      "environment": "extractionBetrayal",
+      "transition": "zoomSnap",
+      "theme": { "bgTop": "#1a0a08", "bgBottom": "#4d170c", "accentGlow": "#ff6a1f", "rimLight": "#ffd08a" },
+      "camera": { "startScale": 1.02, "endScale": 1.14, "parallax": true, "bgBlur": 12 },
+      "actors": [
+        { "rigId": "ghostCast", "variant": "shepherd", "pose": "closeup", "x": 960, "y": 650, "scale": 1.5, "params": { "yaw": -0.14, "mouthOpen": 0.4 } }
+      ],
+      "vfx": ["clashSparks"],
+      "speechBubbles": [
+        { "text": "很好。又少了一个隐患。", "x": 960, "y": 250, "tailX": 960, "tailY": 420, "variant": "cinematicDark" }
+      ],
+      "subtitle": { "text": "谢菲尔德冷笑着拔出左轮：“很好，又少了一个隐患。”" }
+    },
+    {
+      "id": "s30-betrayal-shot",
+      "chapterLabel": "第八幕 · 世纪背叛",
+      "startFrame": 3060,
+      "endFrame": 3164,
+      "environment": "extractionBetrayal",
+      "transition": "whiteFlash",
+      "theme": { "bgTop": "#240806", "bgBottom": "#6e160a", "accentGlow": "#ff4214", "rimLight": "#ffcca3" },
+      "camera": { "startScale": 1.0, "endScale": 1.12, "shakeAtFrame": 3062, "shakeIntensity": 16, "parallax": true, "bgBlur": 8 },
+      "actors": [
+        { "rigId": "ghostCast", "variant": "shepherd", "pose": "idle", "x": 660, "y": 700, "scale": 1.55 },
+        { "rigId": "ghost", "variant": "ghost141", "pose": "closeup", "x": 1340, "y": 680, "scale": 1.28, "params": { "yaw": -0.22, "fireReflection": 1.0 } }
+      ],
+      "vfx": ["shockwave", "clashSparks", "embers"],
+      "subtitle": { "text": "第一枪击倒小强，幽灵甚至来不及拔枪——" }
+    },
+    {
+      "id": "s31-ghost-falls",
+      "chapterLabel": "第八幕 · 英雄陨落",
+      "startFrame": 3165,
+      "endFrame": 3284,
+      "environment": "extractionBetrayal",
+      "transition": "slashCut",
+      "theme": { "bgTop": "#1c0806", "bgBottom": "#59140a", "accentGlow": "#ff5a14", "rimLight": "#ffd499" },
+      "camera": { "startScale": 1.0, "endScale": 1.1, "parallax": true, "bgBlur": 12 },
+      "actors": [
+        { "rigId": "ghost", "variant": "fallenGhost", "pose": "closeup", "x": 960, "y": 655, "scale": 1.52, "params": { "yaw": 0.16, "crackedLens": true, "fireReflection": 1.0 } }
+      ],
+      "vfx": ["memoryCracks", "embers"],
+      "speechBubbles": [
+        { "text": "幽灵！千万别相信谢菲尔德！", "x": 1380, "y": 270, "variant": "cinematicDark" }
+      ],
+      "subtitle": { "text": "普莱斯的警告晚了一秒，幽灵倒在了最信任的“自己人”枪下。" }
+    },
+    {
+      "id": "s32-gasoline-cigar",
+      "chapterLabel": "第八幕 · 毁尸灭迹",
+      "startFrame": 3285,
+      "endFrame": 3389,
+      "environment": "extractionBetrayal",
+      "transition": "zoomSnap",
+      "theme": { "bgTop": "#180806", "bgBottom": "#521608", "accentGlow": "#ff6e1a", "rimLight": "#ffd18c" },
+      "camera": { "startScale": 1.0, "endScale": 1.08, "parallax": true, "bgBlur": 6 },
+      "actors": [
+        { "rigId": "ghost", "variant": "fallenGhost", "pose": "fallen", "x": 960, "y": 770, "scale": 1.4 }
+      ],
+      "vfx": ["embers", "smokeWisps"],
+      "pointerCallouts": [
+        { "text": "绝不留活口", "subtext": "汽油与坠落的雪茄", "x": 520, "y": 350, "tipX": 880, "tipY": 640, "curveBend": 46 }
+      ],
+      "subtitle": { "text": "为了掩盖真相，将军浇上汽油，随手弹下了那支雪茄。" }
+    },
+    {
+      "id": "s33-flames-engulf",
+      "chapterLabel": "第八幕 · 烈焰吞噬",
+      "startFrame": 3390,
+      "endFrame": 3509,
+      "environment": "burningEstate",
+      "transition": "whiteFlash",
+      "theme": { "bgTop": "#240a06", "bgBottom": "#7a240c", "accentGlow": "#ff781a", "rimLight": "#ffe0a3" },
+      "camera": { "startScale": 1.0, "endScale": 1.1, "shakeAtFrame": 3394, "shakeIntensity": 12, "parallax": true },
+      "actors": [],
+      "vfx": ["explosionBurst", "embers", "smokeWisps"],
+      "subtitle": { "text": "他躲过了童年、躲过了毒枭、爬出了坟墓，却没躲过背后的子弹。" }
+    },
+    {
+      "id": "s34-ashes-mask",
+      "chapterLabel": "尾声 · 灰烬留白",
+      "startFrame": 3510,
+      "endFrame": 3614,
+      "environment": "ashesMaskFinale",
+      "transition": "irisOpen",
+      "theme": { "bgTop": "#0b0c10", "bgBottom": "#1a1c22", "accentGlow": "#ff7a24", "rimLight": "#c8d0dc" },
+      "camera": { "startScale": 1.0, "endScale": 1.05, "parallax": true },
+      "actors": [],
+      "vfx": ["embers", "warmDustMotes"],
+      "subtitle": { "text": "为什么他永远不摘下骷髅面罩？" }
+    },
+    {
+      "id": "s35-childhood-callback",
+      "chapterLabel": "尾声 · 镜像回响",
+      "startFrame": 3615,
+      "endFrame": 3719,
+      "environment": "manchesterBedroom",
+      "transition": "zoomSnap",
+      "theme": { "bgTop": "#161412", "bgBottom": "#2e241b", "accentGlow": "#f2c474", "rimLight": "#ffe8bd" },
+      "camera": { "startScale": 1.0, "endScale": 1.05, "parallax": true, "bgBlur": 9 },
+      "actors": [
+        { "rigId": "ghost", "variant": "child", "pose": "idle", "x": 760, "y": 740, "scale": 1.38 },
+        { "rigId": "ghostCast", "variant": "tommyMask", "pose": "idle", "x": 1160, "y": 740, "scale": 1.38 }
+      ],
+      "vfx": ["bokehMotes"],
+      "stickerTags": [
+        { "title": "西蒙·莱利", "subtitle": "1985 — 2016", "x": 960, "y": 210, "angleDeg": 0, "tone": "parchment" }
+      ],
+      "subtitle": { "text": "因为面罩之下，那个叫西蒙的男孩，早已无家可归。" }
+    },
+    {
+      "id": "s36-tf141-tribute",
+      "chapterLabel": "尾声 · 致敬141",
+      "startFrame": 3720,
+      "endFrame": 3839,
+      "environment": "tf141SnowRidge",
+      "transition": "wipeRight",
+      "theme": { "bgTop": "#0b1424", "bgBottom": "#1c2d45", "accentGlow": "#68bce8", "rimLight": "#e6f2ff" },
+      "camera": { "startScale": 1.0, "endScale": 1.06, "parallax": true },
+      "actors": [
+        { "rigId": "ghost", "variant": "ghost141", "pose": "combatReady", "x": 760, "y": 700, "scale": 1.48 },
+        { "rigId": "ghostCast", "variant": "roach", "pose": "idle", "x": 1180, "y": 710, "scale": 1.35 }
+      ],
+      "vfx": ["snow", "diagonalGodRays"],
+      "eraBadge": { "text": "敬 141 特遣队", "position": "topRight" },
+      "subtitle": { "text": "只要还有人记得 141，幽灵就从未真正死去。" }
+    },
+    {
+      "id": "s37-finale-card",
+      "chapterLabel": "终章",
+      "startFrame": 3840,
+      "endFrame": 3960,
+      "environment": "ashesMaskFinale",
+      "transition": "zoomSnap",
+      "theme": { "bgTop": "#06070a", "bgBottom": "#0c0d12", "accentGlow": "#d4af37", "rimLight": "#f5ecd8" },
+      "camera": { "startScale": 1.0, "endScale": 1.0 },
+      "actors": [],
+      "vfx": ["warmDustMotes"],
+      "archiveCard": {
+        "kind": "chapterCard",
+        "subtitle": "下一期想看哪位使命召唤传奇？",
+        "title": "幽灵永不消逝"
+      },
+      "fadeOutFrames": 20,
+      "subtitleLayout": "none",
+      "subtitle": { "text": "" }
+    }
+  ]
+}

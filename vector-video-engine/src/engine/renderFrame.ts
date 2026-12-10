@@ -74,6 +74,56 @@ function computePlaneBlurs(
   return blurs;
 }
 
+let dofCanvas: HTMLCanvasElement | null = null;
+let dofCtx: CanvasRenderingContext2D | null = null;
+
+function getDofBuffer(w: number, h: number): { canvas: HTMLCanvasElement; ctx: CanvasRenderingContext2D } | null {
+  if (typeof document === 'undefined') return null;
+  if (!dofCanvas) {
+    dofCanvas = document.createElement('canvas');
+    dofCtx = dofCanvas.getContext('2d');
+  }
+  if (!dofCtx) return null;
+  if (dofCanvas.width !== w || dofCanvas.height !== h) {
+    dofCanvas.width = w;
+    dofCanvas.height = h;
+  }
+  return { canvas: dofCanvas, ctx: dofCtx };
+}
+
+/**
+ * Render a blurred depth plane using a single half-resolution offscreen pass.
+ * Prevents Chromium software Canvas2D from re-blurring hundreds of individual draw calls per frame (~20x faster).
+ */
+function renderBlurredPlane(
+  ctx: CanvasRenderingContext2D,
+  width: number,
+  height: number,
+  blurPx: number,
+  drawFn: (targetCtx: CanvasRenderingContext2D) => void
+): void {
+  const buf = getDofBuffer(Math.max(1, Math.round(width * 0.5)), Math.max(1, Math.round(height * 0.5)));
+  if (!buf) {
+    ctx.save();
+    ctx.filter = `blur(${blurPx.toFixed(2)}px)`;
+    drawFn(ctx);
+    ctx.restore();
+    return;
+  }
+  const { canvas, ctx: bctx } = buf;
+  bctx.save();
+  bctx.setTransform(1, 0, 0, 1, 0, 0);
+  bctx.clearRect(0, 0, canvas.width, canvas.height);
+  bctx.scale(0.5, 0.5);
+  drawFn(bctx);
+  bctx.restore();
+
+  ctx.save();
+  ctx.filter = `blur(${(blurPx * 0.65).toFixed(2)}px)`;
+  ctx.drawImage(canvas, 0, 0, width, height);
+  ctx.restore();
+}
+
 /** Apply Z-plane camera transform with parallax scaling and optional blur edge-overscan. */
 function applyPlaneTransform(
   ctx: CanvasRenderingContext2D,
@@ -95,9 +145,6 @@ function applyPlaneTransform(
   }
   ctx.scale(planeScale, planeScale);
   ctx.translate(-p.width * 0.5 + planeOffX, -p.height * 0.5 + planeOffY);
-  if (blurPx > 0.2) {
-    ctx.filter = `blur(${blurPx.toFixed(2)}px)`;
-  }
 }
 
 function drawActorsOnLayer(
@@ -257,11 +304,18 @@ export function renderFrame(
     const heroActors = scene.actors.filter((a) => !a.depthLayer || a.depthLayer === 'hero');
     const fgActors = scene.actors.filter((a) => a.depthLayer === 'fg');
 
-    // Plane 1: Environment backdrop (mid-plane parallax + bgBlur/midBlur)
-    ctx.save();
-    applyPlaneTransform(ctx, camParams, mults.mid, planeBlurs.mid);
-    drawEnvironment(ctx, scene, width, height, localFrame);
-    ctx.restore();
+    // Plane 1: Environment backdrop (mid-plane parallax + single-pass offscreen bgBlur)
+    if (planeBlurs.mid > 0.2) {
+      renderBlurredPlane(ctx, width, height, planeBlurs.mid, (bctx) => {
+        applyPlaneTransform(bctx, camParams, mults.mid, planeBlurs.mid);
+        drawEnvironment(bctx, scene, width, height, localFrame);
+      });
+    } else {
+      ctx.save();
+      applyPlaneTransform(ctx, camParams, mults.mid, 0);
+      drawEnvironment(ctx, scene, width, height, localFrame);
+      ctx.restore();
+    }
 
     // Optional Far-plane actors (distant silhouettes, armies, landmarks)
     if (farActors.length > 0) {

@@ -19,6 +19,11 @@ import { drawAda } from './ada';
 import { drawEmil } from './emil';
 import { drawAdaEmilSupport } from './adaEmilSupport';
 import { drawPortraitHero } from './portraitHead';
+import { drawGhost } from './ghost';
+import { drawGhostCast } from './ghostCast';
+import { drawMike } from './mike';
+import { drawJoker } from './joker';
+import { drawCircusCast } from './circusCast';
 
 export { drawPortraitHead } from './portraitHead';
 export type { PortraitHeadOptions } from './portraitHead';
@@ -55,6 +60,11 @@ const REGISTRY: Record<string, RigRenderer> = {
   emil: drawEmil,
   adaEmilSupport: drawAdaEmilSupport,
   portraitHero: drawPortraitHero,
+  ghost: drawGhost,
+  ghostCast: drawGhostCast,
+  mike: drawMike,
+  joker: drawJoker,
+  circusCast: drawCircusCast,
 };
 
 export function registerRig(id: string, renderer: RigRenderer): void {
