@@ -1,6 +1,7 @@
 {
-  "projectId": "idv-hullabaloo-circus-bgm",
+  "projectId": "idv-hullabaloo-circus-paintedlore",
   "seriesTitle": "第五人格 · 喧嚣马戏团",
+  "styleMode": "paintedLore",
   "fps": 30,
   "width": 1920,
   "height": 1080,
@@ -12,61 +13,70 @@
   "scenes": [
     {
       "id": "s01-flash-park",
-      "chapterLabel": "— 序幕 · 极速闪切 ①",
+      "chapterLabel": "— 冷开场 · 月亮河公园",
       "startFrame": 0,
       "endFrame": 36,
       "environment": "moonRiverPark",
       "transition": "whiteFlash",
       "theme": { "bgTop": "#0d1226", "bgBottom": "#1e2747", "accentGlow": "#facc15", "rimLight": "#fef08a" },
-      "camera": { "startScale": 1.0, "endScale": 1.15 },
+      "camera": { "startScale": 1.0, "endScale": 1.15, "parallax": true },
+      "eraBadge": { "text": "MOON RIVER PARK · 1898", "position": "topLeft" },
       "actors": [],
       "vfx": ["circusConfetti"],
+      "vignetteStrength": 0.42,
+      "grainAlpha": 0.038,
       "subtitle": { "text": "曾是最热闹的月亮河公园", "highlight": "月亮河公园" }
     },
     {
       "id": "s02-flash-fire",
-      "chapterLabel": "— 序幕 · 极速闪切 ②",
+      "chapterLabel": "— 冷开场 · 血色之夜",
       "startFrame": 37,
       "endFrame": 71,
       "environment": "circusFire",
       "transition": "whiteFlash",
       "theme": { "bgTop": "#1f0704", "bgBottom": "#521408", "accentGlow": "#ff6a1a", "rimLight": "#fed7aa" },
-      "camera": { "startScale": 1.08, "endScale": 1.24, "handheldShake": 7 },
+      "camera": { "startScale": 1.08, "endScale": 1.24, "handheldShake": 7, "parallax": true, "bgBlur": 4 },
       "actors": [
-        { "rigId": "joker", "variant": "smiley", "pose": "charge", "x": 960, "y": 650, "scale": 1.18 }
+        { "rigId": "joker", "variant": "smiley", "pose": "charge", "x": 960, "y": 650, "scale": 1.22, "depthLayer": "hero" }
       ],
       "vfx": ["circusFlames", "explosionBurst"],
+      "vignetteStrength": 0.55,
+      "grainAlpha": 0.04,
       "subtitle": { "text": "一夜之间沦为人间炼狱", "highlight": "人间炼狱" }
     },
     {
       "id": "s03-flash-mike",
-      "chapterLabel": "— 序幕 · 极速闪切 ③",
+      "chapterLabel": "— 冷开场 · 唯一幸存",
       "startFrame": 72,
       "endFrame": 107,
       "environment": "circusAshes",
       "transition": "whiteFlash",
       "theme": { "bgTop": "#0b0d14", "bgBottom": "#1b2030", "accentGlow": "#60a5fa", "rimLight": "#bfdbfe" },
-      "camera": { "startScale": 1.22, "endScale": 1.38, "startOffsetY": 40, "endOffsetY": 75 },
+      "camera": { "startScale": 1.28, "endScale": 1.44, "startOffsetY": 55, "endOffsetY": 85, "parallax": true, "bgBlur": 8 },
       "actors": [
-        { "rigId": "mike", "variant": "acrobat", "pose": "despair", "x": 960, "y": 655, "scale": 1.2 }
+        { "rigId": "mike", "variant": "acrobat", "pose": "despair", "x": 960, "y": 655, "scale": 1.24, "depthLayer": "hero" }
       ],
       "vfx": ["ashDrift"],
+      "vignetteStrength": 0.52,
+      "grainAlpha": 0.038,
       "subtitle": { "text": "唯一幸存的杂技演员", "highlight": "杂技演员" }
     },
     {
       "id": "s04-flash-finale",
-      "chapterLabel": "— 序幕 · 极速闪切 ④",
+      "chapterLabel": "— 冷开场 · 终场演出",
       "startFrame": 108,
       "endFrame": 141,
       "environment": "hullabalooStage",
       "transition": "slashCut",
       "theme": { "bgTop": "#140814", "bgBottom": "#2b0d24", "accentGlow": "#f43f5e", "rimLight": "#fda4af" },
-      "camera": { "startScale": 1.06, "endScale": 1.2 },
+      "camera": { "startScale": 1.06, "endScale": 1.2, "parallax": true, "bgBlur": 5 },
       "actors": [
-        { "rigId": "mike", "variant": "hullabaloo", "pose": "stageOpen", "x": 700, "y": 650, "scale": 1.16 },
-        { "rigId": "joker", "variant": "smiley", "pose": "chainsaw", "x": 1220, "y": 655, "scale": 1.16, "flipX": true }
+        { "rigId": "mike", "variant": "hullabaloo", "pose": "stageOpen", "x": 700, "y": 650, "scale": 1.18, "depthLayer": "hero" },
+        { "rigId": "joker", "variant": "smiley", "pose": "chainsaw", "x": 1220, "y": 655, "scale": 1.18, "flipX": true, "depthLayer": "hero" }
       ],
       "vfx": ["stageSpotlights", "circusFlames"],
+      "vignetteStrength": 0.5,
+      "grainAlpha": 0.04,
       "subtitle": { "text": "喧嚣马戏团：血色终场演出", "highlight": "终场演出" }
     },
     {
@@ -77,26 +87,40 @@
       "environment": "circusTentWarm",
       "transition": "irisOpen",
       "theme": { "bgTop": "#240d0f", "bgBottom": "#4a1a1d", "accentGlow": "#facc15", "rimLight": "#fef08a" },
-      "camera": { "startScale": 1.0, "endScale": 1.12, "startOffsetX": -35, "endOffsetX": 35 },
+      "camera": { "startScale": 1.0, "endScale": 1.12, "startOffsetX": -35, "endOffsetX": 35, "parallax": true, "bgBlur": 3 },
+      "eraBadge": { "text": "HULLABALOO CIRCUS · 巅峰时期", "position": "topLeft" },
+      "stickerTags": [
+        { "title": "MIKE MORTON", "subtitle": "杂技演员 · 团长继承人", "x": 460, "y": 310, "angleDeg": -4, "tone": "parchment" }
+      ],
+      "pointerCallouts": [
+        { "text": "三色爆弹", "subtext": "燃烧 · 冷却 · 黏土", "x": 1350, "y": 330, "tipX": 1060, "tipY": 445, "curveBend": -50, "color": "#fef08a" }
+      ],
       "actors": [
-        { "rigId": "mike", "variant": "acrobat", "pose": "juggle", "x": 960, "y": 655, "scale": 1.16 }
+        { "rigId": "mike", "variant": "acrobat", "pose": "juggle", "x": 960, "y": 655, "scale": 1.18, "depthLayer": "hero" }
       ],
       "vfx": ["circusConfetti", "stageSpotlights"],
+      "vignetteStrength": 0.4,
+      "grainAlpha": 0.036,
       "subtitle": { "text": "那时的喧嚣马戏团，是整座城市最耀眼的欢乐圣地", "highlight": "欢乐圣地" }
     },
     {
       "id": "s06-act1-home",
-      "chapterLabel": "第一幕 · 喧嚣盛景",
+      "chapterLabel": "第一幕 · 天真少年",
       "startFrame": 261,
       "endFrame": 380,
       "environment": "circusTentWarm",
       "transition": "wipeLeft",
       "theme": { "bgTop": "#26120c", "bgBottom": "#4d2316", "accentGlow": "#fbbf24", "rimLight": "#fef08a" },
-      "camera": { "startScale": 1.12, "endScale": 1.26 },
+      "camera": { "startScale": 1.24, "endScale": 1.38, "startOffsetY": 45, "endOffsetY": 75, "parallax": true, "bgBlur": 7 },
+      "speechBubbles": [
+        { "text": "只要大家都在，喧嚣就是永远的家！", "x": 1360, "y": 320, "tailX": 1020, "tailY": 460, "variant": "parchment" }
+      ],
       "actors": [
-        { "rigId": "mike", "variant": "acrobat", "pose": "bow", "x": 960, "y": 655, "scale": 1.22 }
+        { "rigId": "mike", "variant": "acrobat", "pose": "bow", "x": 920, "y": 655, "scale": 1.24, "depthLayer": "hero" }
       ],
       "vfx": ["circusConfetti"],
+      "vignetteStrength": 0.42,
+      "grainAlpha": 0.036,
       "subtitle": { "text": "天真的麦克以为，这里就是他永远的家", "highlight": "永远的家" }
     },
     {
@@ -107,11 +131,19 @@
       "environment": "circusStageDance",
       "transition": "wipeRight",
       "theme": { "bgTop": "#1f060d", "bgBottom": "#450d1e", "accentGlow": "#fb7185", "rimLight": "#fecdd3" },
-      "camera": { "startScale": 1.02, "endScale": 1.16 },
+      "camera": { "startScale": 1.04, "endScale": 1.18, "parallax": true, "bgBlur": 5 },
+      "stickerTags": [
+        { "title": "MARGARETHA", "subtitle": "舞女 · 聚光灯宠儿", "x": 500, "y": 300, "angleDeg": -3.5, "tone": "parchment" }
+      ],
+      "pointerCallouts": [
+        { "text": "八音盒", "subtext": "快/慢节奏旋律", "x": 1360, "y": 460, "tipX": 1070, "tipY": 555, "curveBend": 40, "color": "#fde047" }
+      ],
       "actors": [
-        { "rigId": "circusCast", "variant": "dancer", "pose": "dance", "x": 960, "y": 655, "scale": 1.18 }
+        { "rigId": "circusCast", "variant": "dancer", "pose": "dance", "x": 960, "y": 655, "scale": 1.2, "depthLayer": "hero" }
       ],
       "vfx": ["musicBoxNotes", "stageSpotlights"],
+      "vignetteStrength": 0.44,
+      "grainAlpha": 0.038,
       "subtitle": { "text": "聚光灯下，舞女玛格丽莎旋转在八音盒的旋律中", "highlight": "八音盒的旋律" }
     },
     {
@@ -122,11 +154,19 @@
       "environment": "circusBackstage",
       "transition": "slashCut",
       "theme": { "bgTop": "#0b0e17", "bgBottom": "#181f30", "accentGlow": "#60a5fa", "rimLight": "#bfdbfe" },
-      "camera": { "startScale": 1.06, "endScale": 1.2, "startOffsetY": 20, "endOffsetY": 45 },
+      "camera": { "startScale": 1.12, "endScale": 1.26, "startOffsetY": 25, "endOffsetY": 55, "parallax": true, "bgBlur": 6 },
+      "stickerTags": [
+        { "title": "JOKER", "subtitle": "哭泣小丑 · 饱受欺凌", "x": 1410, "y": 295, "angleDeg": 3.5, "tone": "darkGold" }
+      ],
+      "pointerCallouts": [
+        { "text": "右腿机械义肢", "subtext": "先天残缺", "x": 540, "y": 730, "tipX": 965, "tipY": 775, "curveBend": -35, "color": "#93c5fd" }
+      ],
       "actors": [
-        { "rigId": "joker", "variant": "weeping", "pose": "cower", "x": 960, "y": 660, "scale": 1.14 }
+        { "rigId": "joker", "variant": "weeping", "pose": "cower", "x": 960, "y": 660, "scale": 1.18, "depthLayer": "hero" }
       ],
       "vfx": ["dustMotes"],
+      "vignetteStrength": 0.56,
+      "grainAlpha": 0.04,
       "subtitle": { "text": "可帷幕之后，哭泣小丑裘克只是一棵摇钱树", "highlight": "摇钱树" }
     },
     {
@@ -137,12 +177,23 @@
       "environment": "circusBackstage",
       "transition": "flash",
       "theme": { "bgTop": "#14090e", "bgBottom": "#2e121c", "accentGlow": "#ef4444", "rimLight": "#fca5a5" },
-      "camera": { "startScale": 1.08, "endScale": 1.22, "handheldShake": 4 },
+      "camera": {
+        "startScale": 1.06,
+        "endScale": 1.2,
+        "handheldShake": 4,
+        "parallax": true,
+        "rackFocus": { "startPlane": "fg", "endPlane": "hero", "startFrameOffset": 10, "durationFrames": 28, "maxBlur": 8 }
+      },
+      "stickerTags": [
+        { "title": "SERGI", "subtitle": "微笑小丑 · 施暴者", "x": 470, "y": 290, "angleDeg": -4, "tone": "darkGold" }
+      ],
       "actors": [
-        { "rigId": "circusCast", "variant": "sergi", "pose": "whip", "x": 680, "endX": 760, "y": 655, "scale": 1.14 },
-        { "rigId": "joker", "variant": "weeping", "pose": "cower", "x": 1160, "endX": 1240, "y": 665, "scale": 1.12, "flipX": true }
+        { "rigId": "circusCast", "variant": "sergi", "pose": "whip", "x": 650, "endX": 730, "y": 665, "scale": 1.22, "depthLayer": "fg" },
+        { "rigId": "joker", "variant": "weeping", "pose": "cower", "x": 1160, "endX": 1240, "y": 665, "scale": 1.14, "flipX": true, "depthLayer": "hero" }
       ],
       "vfx": ["dustMotes"],
+      "vignetteStrength": 0.58,
+      "grainAlpha": 0.042,
       "subtitle": { "text": "微笑小丑瑟吉的长期霸凌，把尊严踩进泥里", "highlight": "长期霸凌" }
     },
     {
@@ -153,13 +204,20 @@
       "environment": "circusStageDance",
       "transition": "wipeLeft",
       "theme": { "bgTop": "#170b14", "bgBottom": "#301428", "accentGlow": "#f472b6", "rimLight": "#fbcfe8" },
-      "camera": { "startScale": 1.0, "endScale": 1.14 },
+      "camera": {
+        "startScale": 1.0,
+        "endScale": 1.14,
+        "parallax": true,
+        "rackFocus": { "startPlane": "hero", "endPlane": "mid", "startFrameOffset": 24, "durationFrames": 30, "maxBlur": 7 }
+      },
       "actors": [
-        { "rigId": "joker", "variant": "weeping", "pose": "holdFlower", "x": 640, "y": 660, "scale": 1.12 },
-        { "rigId": "circusCast", "variant": "dancer", "pose": "idle", "x": 1080, "endX": 1260, "y": 655, "scale": 1.12 },
-        { "rigId": "circusCast", "variant": "sergi", "pose": "idle", "x": 1360, "y": 655, "scale": 1.12, "flipX": true }
+        { "rigId": "joker", "variant": "weeping", "pose": "holdFlower", "x": 620, "y": 665, "scale": 1.18, "depthLayer": "hero" },
+        { "rigId": "circusCast", "variant": "dancer", "pose": "idle", "x": 1100, "endX": 1260, "y": 650, "scale": 1.06, "depthLayer": "mid" },
+        { "rigId": "circusCast", "variant": "sergi", "pose": "idle", "x": 1370, "y": 650, "scale": 1.06, "flipX": true, "depthLayer": "mid" }
       ],
       "vfx": ["musicBoxNotes"],
+      "vignetteStrength": 0.5,
+      "grainAlpha": 0.038,
       "subtitle": { "text": "他卑微地暗恋着舞女，换来的却是无情嘲笑", "highlight": "无情嘲笑" }
     },
     {
@@ -170,11 +228,16 @@
       "environment": "circusBackstage",
       "transition": "flash",
       "theme": { "bgTop": "#0d0b14", "bgBottom": "#1e1a2e", "accentGlow": "#a855f7", "rimLight": "#d8b4fe" },
-      "camera": { "startScale": 1.06, "endScale": 1.18 },
+      "camera": { "startScale": 1.1, "endScale": 1.24, "parallax": true, "bgBlur": 6 },
+      "stickerTags": [
+        { "title": "VIOLETTA", "subtitle": "蜘蛛 · 畸形秀演员", "x": 520, "y": 305, "angleDeg": -3, "tone": "darkGold" }
+      ],
       "actors": [
-        { "rigId": "circusCast", "variant": "spider", "pose": "idle", "x": 960, "y": 660, "scale": 1.18 }
+        { "rigId": "circusCast", "variant": "spider", "pose": "idle", "x": 960, "y": 660, "scale": 1.2, "depthLayer": "hero" }
       ],
       "vfx": ["dustMotes"],
+      "vignetteStrength": 0.56,
+      "grainAlpha": 0.04,
       "subtitle": { "text": "畸形秀的蜘蛛瓦尔莱塔，同样在黑暗里受尽冷眼", "highlight": "受尽冷眼" }
     },
     {
@@ -185,11 +248,13 @@
       "environment": "moonRiverBridge",
       "transition": "wipeRight",
       "theme": { "bgTop": "#080d18", "bgBottom": "#162238", "accentGlow": "#94a3b8", "rimLight": "#cbd5e1" },
-      "camera": { "startScale": 1.0, "endScale": 1.14 },
+      "camera": { "startScale": 1.0, "endScale": 1.14, "parallax": true, "bgBlur": 3 },
       "actors": [
-        { "rigId": "mike", "variant": "acrobat", "pose": "walk", "x": 620, "endX": 1180, "y": 665, "scale": 1.06 }
+        { "rigId": "mike", "variant": "acrobat", "pose": "walk", "x": 620, "endX": 1180, "y": 665, "scale": 1.08, "depthLayer": "hero" }
       ],
       "vfx": ["rainMist"],
+      "vignetteStrength": 0.5,
+      "grainAlpha": 0.038,
       "subtitle": { "text": "有人看透腐烂提前逃离，而留下的人无路可退", "highlight": "无路可退" }
     },
     {
@@ -200,11 +265,16 @@
       "environment": "circusBackstage",
       "transition": "zoomSnap",
       "theme": { "bgTop": "#1c0508", "bgBottom": "#450a12", "accentGlow": "#ef4444", "rimLight": "#fca5a5" },
-      "camera": { "startScale": 1.18, "endScale": 1.38, "startOffsetY": 40, "endOffsetY": 85 },
+      "camera": { "startScale": 1.28, "endScale": 1.48, "startOffsetY": 55, "endOffsetY": 95, "parallax": true, "bgBlur": 9 },
+      "speechBubbles": [
+        { "text": "既然你们想看笑脸……那就永远笑下去吧。", "x": 1380, "y": 320, "tailX": 1030, "tailY": 465, "variant": "cinematicDark" }
+      ],
       "actors": [
-        { "rigId": "joker", "variant": "weeping", "pose": "maskUp", "x": 960, "y": 655, "scale": 1.22 }
+        { "rigId": "joker", "variant": "weeping", "pose": "maskUp", "x": 960, "y": 655, "scale": 1.26, "depthLayer": "hero" }
       ],
       "vfx": ["circusFlames"],
+      "vignetteStrength": 0.62,
+      "grainAlpha": 0.044,
       "subtitle": { "text": "直到那一夜，压抑已久的怨恨彻底爆发", "highlight": "怨恨彻底爆发" }
     },
     {
@@ -215,11 +285,16 @@
       "environment": "circusTentWarm",
       "transition": "whiteFlash",
       "theme": { "bgTop": "#1a0406", "bgBottom": "#40090e", "accentGlow": "#ff2a2a", "rimLight": "#fecaca" },
-      "camera": { "startScale": 1.08, "endScale": 1.26, "handheldShake": 6, "shakeAtFrame": 1222, "shakeIntensity": 14 },
+      "camera": { "startScale": 1.1, "endScale": 1.28, "handheldShake": 6, "shakeAtFrame": 1222, "shakeIntensity": 14, "parallax": true, "bgBlur": 5 },
+      "pointerCallouts": [
+        { "text": "缝合笑脸面具", "subtext": "哭泣小丑黑化", "x": 520, "y": 310, "tipX": 910, "tipY": 440, "curveBend": -45, "color": "#fca5a5" }
+      ],
       "actors": [
-        { "rigId": "joker", "variant": "smiley", "pose": "chainsaw", "x": 960, "y": 650, "scale": 1.22 }
+        { "rigId": "joker", "variant": "smiley", "pose": "chainsaw", "x": 960, "y": 650, "scale": 1.24, "depthLayer": "hero" }
       ],
       "vfx": ["circusFlames", "shockwave"],
+      "vignetteStrength": 0.58,
+      "grainAlpha": 0.042,
       "subtitle": { "text": "哭泣小丑戴上了笑脸面具，拉响了推进器", "highlight": "笑脸面具", "impactFrame": 1222 }
     },
     {
@@ -230,11 +305,14 @@
       "environment": "circusFire",
       "transition": "slashCut",
       "theme": { "bgTop": "#1f0703", "bgBottom": "#591508", "accentGlow": "#ff6a1a", "rimLight": "#fde047" },
-      "camera": { "startScale": 1.0, "endScale": 1.18, "handheldShake": 7 },
+      "camera": { "startScale": 1.0, "endScale": 1.18, "handheldShake": 7, "parallax": true, "bgBlur": 3 },
+      "eraBadge": { "text": "MOON RIVER MASSACRE", "position": "topLeft" },
       "actors": [
-        { "rigId": "joker", "variant": "smiley", "pose": "charge", "x": 580, "endX": 1060, "y": 650, "scale": 1.16 }
+        { "rigId": "joker", "variant": "smiley", "pose": "charge", "x": 580, "endX": 1060, "y": 650, "scale": 1.18, "depthLayer": "hero" }
       ],
       "vfx": ["circusFlames", "explosionBurst"],
+      "vignetteStrength": 0.54,
+      "grainAlpha": 0.042,
       "subtitle": { "text": "月亮河公园的最后一夜，欢笑变成了凄厉惨叫", "highlight": "凄厉惨叫" }
     },
     {
@@ -245,13 +323,15 @@
       "environment": "circusFire",
       "transition": "wipeLeft",
       "theme": { "bgTop": "#1c0505", "bgBottom": "#4a0e0a", "accentGlow": "#f97316", "rimLight": "#fed7aa" },
-      "camera": { "startScale": 1.06, "endScale": 1.22, "handheldShake": 6 },
+      "camera": { "startScale": 1.06, "endScale": 1.22, "handheldShake": 6, "parallax": true, "bgBlur": 4 },
       "actors": [
-        { "rigId": "joker", "variant": "smiley", "pose": "charge", "x": 520, "endX": 840, "y": 650, "scale": 1.16 },
-        { "rigId": "circusCast", "variant": "sergi", "pose": "idle", "x": 1120, "endX": 1380, "y": 655, "scale": 1.12 },
-        { "rigId": "circusCast", "variant": "dancer", "pose": "run", "x": 1280, "endX": 1520, "y": 660, "scale": 1.1 }
+        { "rigId": "joker", "variant": "smiley", "pose": "charge", "x": 520, "endX": 840, "y": 650, "scale": 1.2, "depthLayer": "hero" },
+        { "rigId": "circusCast", "variant": "sergi", "pose": "idle", "x": 1120, "endX": 1380, "y": 655, "scale": 1.1, "depthLayer": "mid" },
+        { "rigId": "circusCast", "variant": "dancer", "pose": "run", "x": 1280, "endX": 1520, "y": 660, "scale": 1.1, "depthLayer": "mid" }
       ],
       "vfx": ["circusFlames", "smokeWisps"],
+      "vignetteStrength": 0.56,
+      "grainAlpha": 0.042,
       "subtitle": { "text": "曾经的欺凌者，在火海里迎来了血色清算", "highlight": "血色清算" }
     },
     {
@@ -262,11 +342,13 @@
       "environment": "circusFire",
       "transition": "whiteFlash",
       "theme": { "bgTop": "#140406", "bgBottom": "#380a0f", "accentGlow": "#ef4444", "rimLight": "#fca5a5" },
-      "camera": { "startScale": 1.24, "endScale": 1.44, "startOffsetY": 60, "endOffsetY": 95 },
+      "camera": { "startScale": 1.28, "endScale": 1.48, "startOffsetY": 60, "endOffsetY": 95, "parallax": true, "bgBlur": 10 },
       "actors": [
-        { "rigId": "joker", "variant": "smiley", "pose": "chainsaw", "x": 960, "y": 650, "scale": 1.24 }
+        { "rigId": "joker", "variant": "smiley", "pose": "chainsaw", "x": 960, "y": 650, "scale": 1.28, "depthLayer": "hero" }
       ],
       "vfx": ["circusFlames"],
+      "vignetteStrength": 0.62,
+      "grainAlpha": 0.044,
       "subtitle": { "text": "那张永远微笑的面具下，藏着最扭曲的绝望", "highlight": "扭曲的绝望" }
     },
     {
@@ -277,11 +359,13 @@
       "environment": "moonRiverBridge",
       "transition": "flash",
       "theme": { "bgTop": "#0a0e1a", "bgBottom": "#1b243b", "accentGlow": "#f59e0b", "rimLight": "#fde68a" },
-      "camera": { "startScale": 1.0, "endScale": 1.14 },
+      "camera": { "startScale": 1.0, "endScale": 1.14, "parallax": true, "bgBlur": 4 },
       "actors": [
-        { "rigId": "mike", "variant": "acrobat", "pose": "walk", "x": 480, "endX": 960, "y": 665, "scale": 1.12 }
+        { "rigId": "mike", "variant": "acrobat", "pose": "walk", "x": 480, "endX": 960, "y": 665, "scale": 1.14, "depthLayer": "hero" }
       ],
       "vfx": ["ashDrift", "rainMist"],
+      "vignetteStrength": 0.5,
+      "grainAlpha": 0.038,
       "subtitle": { "text": "而麦克因当晚外出，阴差阳错躲过一劫", "highlight": "躲过一劫" }
     },
     {
@@ -292,11 +376,16 @@
       "environment": "circusAshes",
       "transition": "irisOpen",
       "theme": { "bgTop": "#0b0d14", "bgBottom": "#1c2030", "accentGlow": "#94a3b8", "rimLight": "#e2e8f0" },
-      "camera": { "startScale": 1.02, "endScale": 1.18 },
+      "camera": { "startScale": 1.04, "endScale": 1.2, "parallax": true, "bgBlur": 5 },
+      "pointerCallouts": [
+        { "text": "烧塌的旋转木马", "subtext": "再也没有欢笑", "x": 1350, "y": 320, "tipX": 1270, "tipY": 540, "curveBend": 40, "color": "#cbd5e1" }
+      ],
       "actors": [
-        { "rigId": "mike", "variant": "acrobat", "pose": "kneel", "x": 760, "y": 660, "scale": 1.18 }
+        { "rigId": "mike", "variant": "acrobat", "pose": "kneel", "x": 760, "y": 660, "scale": 1.2, "depthLayer": "hero" }
       ],
       "vfx": ["ashDrift", "smokeWisps"],
+      "vignetteStrength": 0.55,
+      "grainAlpha": 0.04,
       "subtitle": { "text": "当他满怀期待归来，眼前只剩一片焦黑废墟", "highlight": "焦黑废墟" }
     },
     {
@@ -307,11 +396,16 @@
       "environment": "circusAshes",
       "transition": "flash",
       "theme": { "bgTop": "#0d0f18", "bgBottom": "#1e2236", "accentGlow": "#38bdf8", "rimLight": "#bae6fd" },
-      "camera": { "startScale": 1.18, "endScale": 1.34, "startOffsetY": 45, "endOffsetY": 75 },
+      "camera": { "startScale": 1.22, "endScale": 1.38, "startOffsetY": 45, "endOffsetY": 75, "parallax": true, "bgBlur": 8 },
+      "speechBubbles": [
+        { "text": "到底是谁……毁了我的家？", "x": 1340, "y": 340, "tailX": 1020, "tailY": 465, "variant": "cinematicDark" }
+      ],
       "actors": [
-        { "rigId": "mike", "variant": "acrobat", "pose": "despair", "x": 960, "y": 655, "scale": 1.22 }
+        { "rigId": "mike", "variant": "acrobat", "pose": "despair", "x": 940, "y": 655, "scale": 1.24, "depthLayer": "hero" }
       ],
       "vfx": ["ashDrift"],
+      "vignetteStrength": 0.58,
+      "grainAlpha": 0.04,
       "subtitle": { "text": "他的世界在一夜间崩塌，只剩执念去寻找真相", "highlight": "寻找真相" }
     },
     {
@@ -322,29 +416,55 @@
       "environment": "moonRiverPark",
       "transition": "wipeLeft",
       "theme": { "bgTop": "#090b17", "bgBottom": "#1c1836", "accentGlow": "#a855f7", "rimLight": "#d8b4fe" },
-      "camera": { "startScale": 1.0, "endScale": 1.15 },
+      "camera": { "startScale": 1.0, "endScale": 1.15, "parallax": true, "bgBlur": 4 },
+      "eraBadge": { "text": "OLETUS MANOR · GAME 8", "position": "topLeft" },
+      "archiveCard": {
+        "kind": "yearTicker",
+        "title": "多年后 · 欧利蒂丝庄园重启",
+        "startYear": 1898,
+        "endYear": 1903,
+        "x": 1460,
+        "y": 320,
+        "accentColor": "#d8b4fe"
+      },
       "actors": [
-        { "rigId": "mike", "variant": "acrobat", "pose": "walk", "x": 540, "endX": 920, "y": 665, "scale": 1.1 }
+        { "rigId": "mike", "variant": "acrobat", "pose": "walk", "x": 540, "endX": 920, "y": 665, "scale": 1.12, "depthLayer": "hero" }
       ],
       "vfx": ["rainMist", "ashDrift"],
+      "vignetteStrength": 0.52,
+      "grainAlpha": 0.04,
       "subtitle": { "text": "多年后，欧利蒂丝庄园把幸存者重新聚齐", "highlight": "重新聚齐" }
     },
     {
       "id": "s22-act5-reunion",
-      "chapterLabel": "第五幕 · 终场演出",
+      "chapterLabel": "第五幕 · 终场名单",
       "startFrame": 2161,
       "endFrame": 2285,
       "environment": "hullabalooStage",
       "transition": "zoomSnap",
       "theme": { "bgTop": "#110817", "bgBottom": "#241033", "accentGlow": "#f43f5e", "rimLight": "#fda4af" },
-      "camera": { "startScale": 1.0, "endScale": 1.14 },
+      "camera": { "startScale": 1.0, "endScale": 1.12, "parallax": true, "bgBlur": 4 },
+      "archiveCard": {
+        "kind": "parchmentList",
+        "title": "第八场游戏 · 喧嚣名单",
+        "x": 300,
+        "y": 420,
+        "items": [
+          { "label": "麦克 · 莫顿", "sublabel": "杂技演员" },
+          { "label": "玛格丽莎", "sublabel": "舞女" },
+          { "label": "裘克", "sublabel": "哭泣小丑" },
+          { "label": "瓦尔莱塔", "sublabel": "蜘蛛", "crossedOut": true, "crossAtFrame": 2230 }
+        ]
+      },
       "actors": [
-        { "rigId": "mike", "variant": "acrobat", "pose": "idle", "x": 460, "y": 655, "scale": 1.06 },
-        { "rigId": "circusCast", "variant": "dancer", "pose": "idle", "x": 800, "y": 660, "scale": 1.06 },
-        { "rigId": "joker", "variant": "weeping", "pose": "idle", "x": 1140, "y": 655, "scale": 1.06, "flipX": true },
-        { "rigId": "circusCast", "variant": "spider", "pose": "idle", "x": 1480, "y": 665, "scale": 1.02 }
+        { "rigId": "mike", "variant": "acrobat", "pose": "idle", "x": 760, "y": 655, "scale": 1.08, "depthLayer": "hero" },
+        { "rigId": "circusCast", "variant": "dancer", "pose": "idle", "x": 1060, "y": 660, "scale": 1.08, "depthLayer": "hero" },
+        { "rigId": "joker", "variant": "weeping", "pose": "idle", "x": 1340, "y": 655, "scale": 1.08, "flipX": true, "depthLayer": "mid" },
+        { "rigId": "circusCast", "variant": "spider", "pose": "idle", "x": 1620, "y": 665, "scale": 1.02, "depthLayer": "mid" }
       ],
       "vfx": ["stageSpotlights", "ashDrift"],
+      "vignetteStrength": 0.54,
+      "grainAlpha": 0.04,
       "subtitle": { "text": "第八场游戏——喧嚣马戏团的终场演出开场", "highlight": "终场演出" }
     },
     {
@@ -355,12 +475,14 @@
       "environment": "hullabalooStage",
       "transition": "slashCut",
       "theme": { "bgTop": "#140914", "bgBottom": "#2b1128", "accentGlow": "#fb7185", "rimLight": "#fecdd3" },
-      "camera": { "startScale": 1.1, "endScale": 1.24, "handheldShake": 3 },
+      "camera": { "startScale": 1.1, "endScale": 1.24, "handheldShake": 3, "parallax": true, "bgBlur": 6 },
       "actors": [
-        { "rigId": "mike", "variant": "acrobat", "pose": "throwBomb", "x": 680, "endX": 760, "y": 655, "scale": 1.16 },
-        { "rigId": "circusCast", "variant": "dancer", "pose": "idle", "x": 1240, "endX": 1160, "y": 660, "scale": 1.14, "flipX": true }
+        { "rigId": "mike", "variant": "acrobat", "pose": "throwBomb", "x": 680, "endX": 760, "y": 655, "scale": 1.18, "depthLayer": "hero" },
+        { "rigId": "circusCast", "variant": "dancer", "pose": "idle", "x": 1240, "endX": 1160, "y": 660, "scale": 1.16, "flipX": true, "depthLayer": "hero" }
       ],
       "vfx": ["stageSpotlights"],
+      "vignetteStrength": 0.55,
+      "grainAlpha": 0.04,
       "subtitle": { "text": "昔日的伙伴互相猜忌，谁也不再相信彼此", "highlight": "相信彼此" }
     },
     {
@@ -371,11 +493,13 @@
       "environment": "circusAshes",
       "transition": "flash",
       "theme": { "bgTop": "#080e18", "bgBottom": "#162338", "accentGlow": "#7dd3fc", "rimLight": "#e0f2fe" },
-      "camera": { "startScale": 1.06, "endScale": 1.2 },
+      "camera": { "startScale": 1.08, "endScale": 1.24, "parallax": true, "bgBlur": 6 },
       "actors": [
-        { "rigId": "circusCast", "variant": "spider", "pose": "fallen", "x": 960, "y": 660, "scale": 1.18 }
+        { "rigId": "circusCast", "variant": "spider", "pose": "fallen", "x": 960, "y": 660, "scale": 1.2, "depthLayer": "hero" }
       ],
       "vfx": ["snow", "ashDrift"],
+      "vignetteStrength": 0.58,
+      "grainAlpha": 0.04,
       "subtitle": { "text": "疯狂的裘克拆下蜘蛛的义肢，让她葬身风雪", "highlight": "葬身风雪" }
     },
     {
@@ -386,12 +510,14 @@
       "environment": "circusStageDance",
       "transition": "slashCut",
       "theme": { "bgTop": "#1f060c", "bgBottom": "#470e1c", "accentGlow": "#f43f5e", "rimLight": "#fda4af" },
-      "camera": { "startScale": 1.08, "endScale": 1.24, "handheldShake": 5 },
+      "camera": { "startScale": 1.08, "endScale": 1.24, "handheldShake": 5, "parallax": true, "bgBlur": 5 },
       "actors": [
-        { "rigId": "circusCast", "variant": "dancer", "pose": "dance", "x": 660, "endX": 840, "y": 655, "scale": 1.16 },
-        { "rigId": "joker", "variant": "smiley", "pose": "charge", "x": 1260, "endX": 1060, "y": 655, "scale": 1.16, "flipX": true }
+        { "rigId": "circusCast", "variant": "dancer", "pose": "dance", "x": 660, "endX": 840, "y": 655, "scale": 1.18, "depthLayer": "hero" },
+        { "rigId": "joker", "variant": "smiley", "pose": "charge", "x": 1260, "endX": 1060, "y": 655, "scale": 1.18, "flipX": true, "depthLayer": "hero" }
       ],
       "vfx": ["musicBoxNotes", "circusFlames"],
+      "vignetteStrength": 0.56,
+      "grainAlpha": 0.042,
       "subtitle": { "text": "舞女不再逃避，决意与仇人同归于尽", "highlight": "同归于尽" }
     },
     {
@@ -402,11 +528,13 @@
       "environment": "circusFire",
       "transition": "whiteFlash",
       "theme": { "bgTop": "#1c0606", "bgBottom": "#4a110c", "accentGlow": "#facc15", "rimLight": "#fef08a" },
-      "camera": { "startScale": 1.06, "endScale": 1.24, "handheldShake": 6, "shakeAtFrame": 2672, "shakeIntensity": 14 },
+      "camera": { "startScale": 1.06, "endScale": 1.24, "handheldShake": 6, "shakeAtFrame": 2672, "shakeIntensity": 14, "parallax": true, "bgBlur": 4 },
       "actors": [
-        { "rigId": "joker", "variant": "smiley", "pose": "fallen", "x": 960, "y": 670, "scale": 1.16 }
+        { "rigId": "joker", "variant": "smiley", "pose": "fallen", "x": 960, "y": 670, "scale": 1.18, "depthLayer": "hero" }
       ],
       "vfx": ["explosionBurst", "musicBoxNotes", "circusFlames"],
+      "vignetteStrength": 0.58,
+      "grainAlpha": 0.044,
       "subtitle": { "text": "伴随最后一曲波尔卡，恩怨化作漫天灰烬", "highlight": "漫天灰烬", "impactFrame": 2672 }
     },
     {
@@ -417,11 +545,16 @@
       "environment": "hullabalooStage",
       "transition": "zoomSnap",
       "theme": { "bgTop": "#120618", "bgBottom": "#2c0d38", "accentGlow": "#ff2e63", "rimLight": "#fda4af" },
-      "camera": { "startScale": 1.08, "endScale": 1.3, "startOffsetY": -25, "endOffsetY": 45 },
+      "camera": { "startScale": 1.12, "endScale": 1.34, "startOffsetY": -20, "endOffsetY": 55, "parallax": true, "bgBlur": 7 },
+      "stickerTags": [
+        { "title": "HULLABALOO", "subtitle": "监管者 · 喧嚣降临", "x": 1420, "y": 300, "angleDeg": 4, "tone": "darkGold" }
+      ],
       "actors": [
-        { "rigId": "mike", "variant": "hullabaloo", "pose": "stageOpen", "x": 960, "y": 655, "scale": 1.24 }
+        { "rigId": "mike", "variant": "hullabaloo", "pose": "stageOpen", "x": 960, "y": 655, "scale": 1.26, "depthLayer": "hero" }
       ],
       "vfx": ["stageSpotlights", "circusFlames"],
+      "vignetteStrength": 0.6,
+      "grainAlpha": 0.042,
       "subtitle": { "text": "亲眼看着挚爱的马戏团无一生还，麦克彻底崩坏", "highlight": "无一生还" }
     },
     {
@@ -432,12 +565,14 @@
       "environment": "hullabalooStage",
       "transition": "slashCut",
       "theme": { "bgTop": "#0d091a", "bgBottom": "#1f143b", "accentGlow": "#38bdf8", "rimLight": "#e9d5ff" },
-      "camera": { "startScale": 1.12, "endScale": 1.26 },
+      "camera": { "startScale": 1.12, "endScale": 1.26, "parallax": true, "bgBlur": 6 },
       "actors": [
-        { "rigId": "mike", "variant": "acrobat", "pose": "juggle", "x": 640, "endX": 740, "y": 655, "scale": 1.16 },
-        { "rigId": "mike", "variant": "hullabaloo", "pose": "stageOpen", "x": 1280, "endX": 1180, "y": 655, "scale": 1.16, "flipX": true }
+        { "rigId": "mike", "variant": "acrobat", "pose": "juggle", "x": 640, "endX": 740, "y": 655, "scale": 1.18, "depthLayer": "hero" },
+        { "rigId": "mike", "variant": "hullabaloo", "pose": "stageOpen", "x": 1280, "endX": 1180, "y": 655, "scale": 1.18, "flipX": true, "depthLayer": "hero" }
       ],
       "vfx": ["stageSpotlights", "ashDrift"],
+      "vignetteStrength": 0.56,
+      "grainAlpha": 0.04,
       "subtitle": { "text": "他戴上永不落幕的笑颜，成了废墟的守墓人", "highlight": "废墟的守墓人" }
     },
     {
@@ -448,13 +583,15 @@
       "environment": "circusTentWarm",
       "transition": "whiteFlash",
       "theme": { "bgTop": "#24110c", "bgBottom": "#4a2216", "accentGlow": "#ffd15c", "rimLight": "#fff2b2" },
-      "camera": { "startScale": 1.0, "endScale": 1.12 },
+      "camera": { "startScale": 1.0, "endScale": 1.12, "parallax": true, "bgBlur": 4 },
       "actors": [
-        { "rigId": "mike", "variant": "acrobat", "pose": "juggle", "x": 640, "y": 655, "scale": 1.12 },
-        { "rigId": "circusCast", "variant": "dancer", "pose": "dance", "x": 960, "y": 655, "scale": 1.12 },
-        { "rigId": "joker", "variant": "weeping", "pose": "idle", "x": 1280, "y": 660, "scale": 1.1, "flipX": true }
+        { "rigId": "mike", "variant": "acrobat", "pose": "juggle", "x": 640, "y": 655, "scale": 1.14, "depthLayer": "hero" },
+        { "rigId": "circusCast", "variant": "dancer", "pose": "dance", "x": 960, "y": 655, "scale": 1.14, "depthLayer": "hero" },
+        { "rigId": "joker", "variant": "weeping", "pose": "idle", "x": 1280, "y": 660, "scale": 1.12, "flipX": true, "depthLayer": "hero" }
       ],
       "vfx": ["circusConfetti", "soulFireflies"],
+      "vignetteStrength": 0.42,
+      "grainAlpha": 0.036,
       "subtitle": { "text": "如果后台没有那些霸凌与嘲笑", "highlight": "霸凌与嘲笑" },
       "subtitles": [
         { "startFrame": 3019, "endFrame": 3130, "text": "如果后台没有那些霸凌与嘲笑", "highlight": "霸凌与嘲笑" },
@@ -469,11 +606,13 @@
       "environment": "circusAshes",
       "transition": "flash",
       "theme": { "bgTop": "#0d0f18", "bgBottom": "#1d2236", "accentGlow": "#fb923c", "rimLight": "#fed7aa" },
-      "camera": { "startScale": 1.04, "endScale": 1.16 },
+      "camera": { "startScale": 1.04, "endScale": 1.16, "parallax": true, "bgBlur": 5 },
       "actors": [
-        { "rigId": "mike", "variant": "acrobat", "pose": "kneel", "x": 740, "y": 665, "scale": 1.14 }
+        { "rigId": "mike", "variant": "acrobat", "pose": "kneel", "x": 740, "y": 665, "scale": 1.16, "depthLayer": "hero" }
       ],
       "vfx": ["ashDrift", "smokeWisps"],
+      "vignetteStrength": 0.56,
+      "grainAlpha": 0.04,
       "subtitle": { "text": "喧嚣马戏团演了无数场喜剧", "highlight": "无数场喜剧" },
       "subtitles": [
         { "startFrame": 3244, "endFrame": 3358, "text": "喧嚣马戏团演了无数场喜剧", "highlight": "无数场喜剧" },
@@ -488,11 +627,13 @@
       "environment": "moonRiverBridge",
       "transition": "irisOpen",
       "theme": { "bgTop": "#070b14", "bgBottom": "#141d30", "accentGlow": "#60a5fa", "rimLight": "#bfdbfe" },
-      "camera": { "startScale": 1.0, "endScale": 1.1 },
+      "camera": { "startScale": 1.0, "endScale": 1.1, "parallax": true, "bgBlur": 4 },
       "actors": [
-        { "rigId": "mike", "variant": "hullabaloo", "pose": "walk", "x": 760, "endX": 1240, "y": 660, "scale": 1.08 }
+        { "rigId": "mike", "variant": "hullabaloo", "pose": "walk", "x": 760, "endX": 1240, "y": 660, "scale": 1.1, "depthLayer": "hero" }
       ],
       "vfx": ["rainMist", "soulFireflies"],
+      "vignetteStrength": 0.52,
+      "grainAlpha": 0.038,
       "subtitle": { "text": "月亮河的水流过废墟", "highlight": "废墟" },
       "subtitles": [
         { "startFrame": 3474, "endFrame": 3593, "text": "月亮河的水流过废墟", "highlight": "废墟" },
@@ -501,18 +642,20 @@
     },
     {
       "id": "s32-outro",
-      "chapterLabel": "终章 · 评论区互动",
+      "chapterLabel": "终章 · 首尾镜像",
       "startFrame": 3714,
       "endFrame": 3959,
-      "environment": "hullabalooStage",
+      "environment": "moonRiverPark",
       "transition": "flash",
       "theme": { "bgTop": "#0d0814", "bgBottom": "#21102b", "accentGlow": "#ffd15c", "rimLight": "#fff2b2" },
-      "camera": { "startScale": 1.0, "endScale": 1.08 },
+      "camera": { "startScale": 1.0, "endScale": 1.08, "parallax": true, "bgBlur": 4 },
       "actors": [
-        { "rigId": "mike", "variant": "hullabaloo", "pose": "stageOpen", "x": 680, "y": 655, "scale": 1.14 },
-        { "rigId": "joker", "variant": "smiley", "pose": "chainsaw", "x": 1240, "y": 655, "scale": 1.14, "flipX": true }
+        { "rigId": "mike", "variant": "hullabaloo", "pose": "stageOpen", "x": 680, "y": 655, "scale": 1.16, "depthLayer": "hero" },
+        { "rigId": "joker", "variant": "smiley", "pose": "chainsaw", "x": 1240, "y": 655, "scale": 1.16, "flipX": true, "depthLayer": "hero" }
       ],
       "vfx": ["stageSpotlights", "soulFireflies"],
+      "vignetteStrength": 0.5,
+      "grainAlpha": 0.038,
       "subtitle": { "text": "喧嚣马戏团里，谁才是真正的罪人？", "highlight": "真正的罪人" },
       "subtitles": [
         { "startFrame": 3714, "endFrame": 3836, "text": "喧嚣马戏团里，谁才是真正的罪人？", "highlight": "真正的罪人" },

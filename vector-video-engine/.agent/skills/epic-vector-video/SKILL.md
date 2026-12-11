@@ -8,6 +8,10 @@ Build deterministic, high-contrast 2D cel-shaded vector motion graphics videos i
 
 ## Workflow in This Workspace
 
+0. **Mandatory 2-Step Interactive Intake Gate (Strict Order — Never Skip):**
+   - **Gate 1 — Confirm Visual Style First:** Whenever the user provides a new video topic/title, **STOP before writing any copy, storyboard, or code** and ask the user which visual style they want to use (list the 3 available styles: `paintedLore` 电影级柔绘肖像风 / `cel` 三阶赛璐璐厚描边风 / `ethanEditorial` 无描边扁平渐变编辑风). Wait for the user's explicit confirmation.
+   - **Gate 2 — Ask for BGM Upload Next:** Only **after** the user confirms the visual style, ask the user to upload or specify the video BGM audio file (never auto-reuse an old BGM without asking). Wait until the user uploads/confirms the BGM.
+   - **Proceed Only After Both Gates Pass:** Only **after** the user has confirmed the style AND provided the BGM may you begin Step 1 (reference lookup, BGM beat analysis, copywriting, and storyboard design).
 1. **Verify Visual References First (Mandatory Web Search):** 场景和人物的建模必须精美精细。在编写任何新角色 Rig 或新场景环境前，如果不清楚人物造型、服饰盔甲、武器轮廓、标志性配饰或场景地标特征，**必须先通过联网搜索查证视觉参考**，确认细节后再动手绘制，禁止凭空臆造简陋形状。
 2. **Copy + Individual Storyboard Design Together:** 生成文案后，必须将**文案与每个分镜的独立设计写在一起**。每个分镜都必须有单独设计的构图、景别机位（特写/半身/全景/双人对峙等）与专属动态，**严禁画面单调、严禁只用少数几个主画面来回切换**。
 3. **Search Scene References & Generate via Code:** 分镜中的每一个场景都必须先从网上搜索参考素材样式（建筑轮廓、地标细节、光影色调与氛围道具），再用代码在 `src/engine/vfx.ts` 等模块中精细生成，禁止套用粗糙或千篇一律的通用背景。

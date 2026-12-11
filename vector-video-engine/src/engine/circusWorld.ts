@@ -1,5 +1,12 @@
 import type { SceneSpec } from '../types/storyboard';
-import { cel, tone } from './cel';
+import {
+  INK_ESPRESSO,
+  cel,
+  drawBrickWallVaried,
+  drawCandleLightPool,
+  softPaintedCell,
+  tone,
+} from './cel';
 import { mulberry32 } from './math';
 
 // Environments & VFX for 《月亮河公园的最后一夜：喧嚣马戏团》
@@ -228,14 +235,28 @@ export function drawCircusEnvironment(
   }
 
   if (env === 'circusBackstage') {
-    // Dark oppressive backstage beams, iron cage & vanity mirror
-    ctx.fillStyle = '#12131c';
-    ctx.fillRect(0, 0, w, FLOOR_Y);
-    // Cracked makeup mirror on left
-    cel(ctx, (c) => c.rect(140, 210, 290, 340), tone('#3f2e22', rim), { split: 340 });
+    // Painted-Lore varied brick wall + flickering candle vanity mirror + iron animal cage
+    drawBrickWallVaried(ctx, 0, 0, w, FLOOR_Y, {
+      brickW: 88,
+      brickH: 38,
+      palette: ['#181924', '#1d1f2d', '#14151f', '#222434', '#12131c'],
+      mortarColor: INK_ESPRESSO,
+      mortarWidth: 2,
+      seed: 4412,
+    });
+    // Cracked makeup mirror on left with warm candle pools
+    softPaintedCell(ctx, (c) => c.rect(140, 210, 290, 340), {
+      baseTop: '#523b2b',
+      baseBottom: '#261a12',
+      gradBounds: [285, 210, 285, 550],
+      split: 340,
+      rim,
+      outline: INK_ESPRESSO,
+      lineWidth: 3.6,
+    });
     ctx.fillStyle = '#252c3d';
     ctx.fillRect(158, 228, 254, 304);
-    ctx.strokeStyle = 'rgba(255,255,255,0.4)';
+    ctx.strokeStyle = 'rgba(238, 235, 228, 0.42)';
     ctx.lineWidth = 2;
     ctx.beginPath();
     ctx.moveTo(240, 228);
@@ -244,9 +265,19 @@ export function drawCircusEnvironment(
     ctx.moveTo(295, 365);
     ctx.lineTo(210, 490);
     ctx.stroke();
-    // Dim flickering vanity bulbs
+    // Flickering warm vanity bulb pools
     for (let i = 0; i < 5; i++) {
-      ctx.fillStyle = i === 2 ? '#52525b' : '#fde68a';
+      if (i !== 2) {
+        drawCandleLightPool(ctx, 178 + i * 54, 218, 52, {
+          coreColor: '#fff3c4',
+          midColor: '#fbbf24',
+          washColor: '#d97706',
+          intensity: 0.48,
+          frame: lf,
+          seed: 310 + i,
+        });
+      }
+      ctx.fillStyle = i === 2 ? '#52525b' : '#fef3c7';
       ctx.beginPath();
       ctx.arc(178 + i * 54, 218, 7, 0, Math.PI * 2);
       ctx.fill();

@@ -1,9 +1,16 @@
 import type { RigContext } from './index';
-import { cel, limbEnd, limbPath, tone } from '../cel';
+import {
+  INK_ESPRESSO,
+  drawCandleLightPool,
+  drawContinuousLimb,
+  limbEnd,
+  softPaintedCell,
+} from '../cel';
+import { drawPortraitHead } from './portraitHead';
 
-// 哭泣小丑 / 小丑 裘克 (Joker / Weeping Clown / Smiley Face)
-// variant: 'weeping' (sad painted tears, red nose, prosthetic right leg, patched striped clown suit)
-//        | 'smiley' (grotesque stitched smiley mask, hulking posture, chainsaw rocket)
+// 哭泣小丑 / 微笑小丑 裘克 (Joker / Weeping Clown / Smiley Face)
+// Painted-Lore Cinema Edition: portrait-grade 3/4 face via drawPortraitHead + stitched smiley mask / tear makeup,
+// continuous seamless limbs, soft-painted baggy patched suit, prosthetic leg, and chainsaw rocket.
 
 type ArmPose = [number, number, number, number];
 
@@ -21,38 +28,55 @@ function drawChainsawRocket(ctx: CanvasRenderingContext2D, x: number, y: number,
   ctx.save();
   ctx.translate(x, y);
   ctx.rotate(-0.18 + Math.sin(lf * 0.6) * 0.04);
-  // Rocket engine body
-  cel(ctx, (c) => c.roundRect(-24, -22, 128, 44, 14), tone('#8f1d24', rim), { split: 40 });
-  // Yellow hazard stripes
-  ctx.fillStyle = '#facc15';
-  ctx.fillRect(10, -20, 14, 40);
-  ctx.fillRect(36, -20, 14, 40);
-  // Saw teeth nose
-  cel(
+
+  // Exhaust glow pool
+  drawCandleLightPool(ctx, -34, 0, 56, {
+    coreColor: '#fff3c4',
+    midColor: '#ff7a1a',
+    washColor: '#dc2626',
+    intensity: 0.65,
+    frame: lf,
+    seed: 707,
+  });
+
+  softPaintedCell(ctx, (c) => c.roundRect(-24, -22, 130, 44, 14), {
+    baseTop: '#b92b27',
+    baseMid: '#8f1d24',
+    baseBottom: '#4a0d12',
+    gradBounds: [40, -24, 40, 24],
+    split: 50,
+    rim,
+    outline: INK_ESPRESSO,
+    lineWidth: 3.4,
+  });
+
+  ctx.fillStyle = '#eab308';
+  ctx.fillRect(12, -20, 14, 40);
+  ctx.fillRect(38, -20, 14, 40);
+
+  softPaintedCell(
     ctx,
     (c) => {
-      c.moveTo(104, -18);
-      c.lineTo(156, 0);
-      c.lineTo(104, 18);
+      c.moveTo(106, -18);
+      c.lineTo(158, 0);
+      c.lineTo(106, 18);
       c.closePath();
     },
-    tone('#cbd5e1', rim, -0.35),
-    { split: 130, lineWidth: 2 }
+    {
+      baseTop: '#e2e8f0',
+      baseBottom: '#64748b',
+      gradBounds: [130, -18, 130, 18],
+      split: 132,
+      rim,
+      outline: INK_ESPRESSO,
+      lineWidth: 2.6,
+    }
   );
-  // Rocket exhaust flame
-  const f = 22 + Math.sin(lf * 0.9) * 10;
-  ctx.fillStyle = '#ff6a1a';
-  ctx.beginPath();
-  ctx.moveTo(-24, -14);
-  ctx.lineTo(-24 - f, 0);
-  ctx.lineTo(-24, 14);
-  ctx.closePath();
-  ctx.fill();
   ctx.restore();
 }
 
 export function drawJoker(rc: RigContext): void {
-  const { ctx, actor, localFrame: lf, scene } = rc;
+  const { ctx, actor, frame, localFrame: lf, scene } = rc;
   const variant = actor.variant ?? 'weeping';
   const pose = actor.pose ?? 'idle';
   const rim = scene.theme.rimLight;
@@ -66,22 +90,41 @@ export function drawJoker(rc: RigContext): void {
   if (smiley) ctx.scale(1.12, 1.12);
 
   // Ground shadow
-  ctx.fillStyle = 'rgba(0,0,0,0.44)';
+  ctx.fillStyle = 'rgba(14, 10, 8, 0.46)';
   ctx.beginPath();
   ctx.ellipse(0, 168, 78, 15, 0, 0, Math.PI * 2);
   ctx.fill();
 
-  // Left leg (baggy striped clown pant)
+  // Left baggy clown leg (continuous limb)
   const [lkx, lky] = limbEnd(-14, 6, 0.08 - stride, 78);
   const [lfx, lfy] = limbEnd(lkx, lky, -stride * 0.5, 76);
-  cel(ctx, limbPath(-14, 6, 0.08 - stride, 78, 32, 24), tone(smiley ? '#3b1c24' : '#4a5568', rim), { split: -8 });
-  cel(ctx, limbPath(lkx, lky, -stride * 0.5, 76, 24, 18), tone(smiley ? '#3b1c24' : '#4a5568', rim), { split: lkx });
-  cel(ctx, (c) => c.roundRect(lfx - 12, lfy - 10, 40, 17, 7), tone('#7c2d12', rim), { split: lfx + 8 });
+  drawContinuousLimb(ctx, -14, 6, lkx, lky, lfx, lfy, 32, 24, 18, {
+    baseTop: smiley ? '#592330' : '#5b667d',
+    baseBottom: smiley ? '#260d14' : '#2a303d',
+    rim,
+    outline: INK_ESPRESSO,
+    lineWidth: 3.6,
+    creaseAtElbow: true,
+  });
+  softPaintedCell(ctx, (c) => c.roundRect(lfx - 12, lfy - 9, 40, 17, 7), {
+    baseTop: '#92400e',
+    baseBottom: '#451a03',
+    gradBounds: [lfx, lfy - 10, lfx, lfy + 10],
+    rim,
+    outline: INK_ESPRESSO,
+    lineWidth: 3,
+  });
 
-  // Right leg (iconic prosthetic mechanical leg / 义肢)
+  // Right prosthetic mechanical leg (义肢)
   const [rkx, rky] = limbEnd(16, 6, -0.06 + stride, 76);
   const [rfx, rfy] = limbEnd(rkx, rky, stride * 0.5, 78);
-  cel(ctx, limbPath(16, 6, -0.06 + stride, 76, 26, 16), tone('#525866', rim), { split: 18 });
+  drawContinuousLimb(ctx, 16, 6, rkx, rky, rkx, rky, 26, 20, 16, {
+    baseTop: '#525866',
+    baseBottom: '#262a33',
+    rim,
+    outline: INK_ESPRESSO,
+    lineWidth: 3,
+  });
   ctx.strokeStyle = '#94a3b8';
   ctx.lineWidth = 7;
   ctx.beginPath();
@@ -95,24 +138,32 @@ export function drawJoker(rc: RigContext): void {
   ctx.fillRect(rfx - 10, rfy - 6, 24, 10);
 
   const shY = -118 + breath;
-  const shBack: [number, number] = [-38, shY];
-  const shFront: [number, number] = [38, shY];
-  const suitBase = smiley ? '#5b1420' : '#525b6e';
-
-  const drawArm = (sh: [number, number], a1: number, a2: number, back: boolean) => {
-    const [ex, ey] = limbEnd(sh[0], sh[1], a1, 60);
-    const [hx, hy] = limbEnd(ex, ey, a2, 54);
-    const t = tone(back ? (smiley ? '#3b0d15' : '#3a4152') : suitBase, rim);
-    cel(ctx, limbPath(sh[0], sh[1], a1, 60, 28, 22), t, { split: sh[0] + 4 });
-    cel(ctx, limbPath(ex, ey, a2, 48, 22, 18), t, { split: ex + 4 });
-    cel(ctx, (c) => c.ellipse(hx, hy, 10, 11, -a2, 0, Math.PI * 2), tone('#e8d5c2', rim, -0.25), { split: hx + 2 });
-    return [hx, hy] as [number, number];
+  const drawArm = (sx: number, a1: number, a2: number, back: boolean): [number, number] => {
+    const [ex, ey] = limbEnd(sx, shY, a1, 60);
+    const [hx, hy] = limbEnd(ex, ey, a2, 52);
+    drawContinuousLimb(ctx, sx, shY, ex, ey, hx, hy, 28, 22, 17, {
+      baseTop: back ? (smiley ? '#47121c' : '#3d4557') : smiley ? '#731928' : '#606b82',
+      baseBottom: back ? '#1f080d' : smiley ? '#330a12' : '#2d3340',
+      rim: back ? undefined : rim,
+      outline: INK_ESPRESSO,
+      lineWidth: 3.4,
+      creaseAtElbow: true,
+    });
+    softPaintedCell(ctx, (c) => c.ellipse(hx, hy, 10, 11, -a2, 0, Math.PI * 2), {
+      baseTop: '#ecd7c2',
+      baseBottom: '#b8967c',
+      gradBounds: [hx, hy - 10, hx, hy + 10],
+      rim,
+      outline: INK_ESPRESSO,
+      lineWidth: 2.5,
+    });
+    return [hx, hy];
   };
 
-  drawArm(shBack, arms[0], arms[1], true);
+  drawArm(-38, arms[0], arms[1], true);
 
-  // Baggy patched clown torso
-  cel(
+  // Soft-painted baggy patched clown torso
+  softPaintedCell(
     ctx,
     (c) => {
       c.moveTo(-42, shY);
@@ -122,12 +173,20 @@ export function drawJoker(rc: RigContext): void {
       c.quadraticCurveTo(-50, -30, -42, shY);
       c.closePath();
     },
-    tone(suitBase, rim),
-    { split: 10 }
+    {
+      baseTop: smiley ? '#731928' : '#606b82',
+      baseMid: smiley ? '#52111d' : '#475063',
+      baseBottom: smiley ? '#29080f' : '#252a36',
+      gradBounds: [0, shY, 0, 26],
+      split: 12,
+      rim,
+      outline: INK_ESPRESSO,
+      lineWidth: 3.8,
+    }
   );
 
-  // Vertical stripes & sewn patch
-  ctx.strokeStyle = smiley ? 'rgba(20,6,10,0.6)' : 'rgba(226,232,240,0.3)';
+  // Stripes & sewn patch
+  ctx.strokeStyle = smiley ? 'rgba(20, 6, 10, 0.55)' : 'rgba(230, 226, 218, 0.25)';
   ctx.lineWidth = 4;
   for (let x = -26; x <= 26; x += 17) {
     ctx.beginPath();
@@ -135,123 +194,125 @@ export function drawJoker(rc: RigContext): void {
     ctx.lineTo(x, 22);
     ctx.stroke();
   }
-  ctx.fillStyle = '#92400e';
-  ctx.fillRect(-26, -34, 22, 22);
-  ctx.strokeStyle = '#07080d';
-  ctx.lineWidth = 2;
-  ctx.strokeRect(-26, -34, 22, 22);
+  softPaintedCell(ctx, (c) => c.rect(-26, -34, 22, 22), {
+    baseTop: '#a16207',
+    baseBottom: '#5c3406',
+    gradBounds: [-26, -34, -4, -12],
+    outline: INK_ESPRESSO,
+    lineWidth: 2.2,
+  });
 
   // Tattered clown collar
-  cel(
+  softPaintedCell(
     ctx,
     (c) => {
-      c.moveTo(-36, shY - 2);
-      c.lineTo(-16, shY + 14);
+      c.moveTo(-38, shY - 2);
+      c.lineTo(-16, shY + 15);
       c.lineTo(0, shY + 4);
-      c.lineTo(16, shY + 14);
-      c.lineTo(36, shY - 2);
+      c.lineTo(16, shY + 15);
+      c.lineTo(38, shY - 2);
       c.lineTo(32, shY - 12);
       c.lineTo(-32, shY - 12);
       c.closePath();
     },
-    tone(smiley ? '#b91c1c' : '#cbd5e1', rim, -0.3),
-    { split: 8, lineWidth: 2 }
+    {
+      baseTop: smiley ? '#c42b2b' : '#dedbd2',
+      baseBottom: smiley ? '#6b1212' : '#9c978c',
+      gradBounds: [0, shY - 12, 0, shY + 16],
+      split: 10,
+      rim,
+      outline: INK_ESPRESSO,
+      lineWidth: 2.8,
+    }
   );
 
-  // Head
+  // Portrait-grade 3/4 head via drawPortraitHead + iconic clown features
   ctx.save();
-  ctx.translate(0, shY - 46);
-  if (pose === 'cower') ctx.rotate(0.24);
+  ctx.translate(0, shY - 56);
+  if (pose === 'cower') ctx.rotate(0.22);
 
-  // Clown tuft hair on sides (red-orange)
-  cel(
-    ctx,
-    (c) => {
-      c.arc(-26, -8, 15, 0, Math.PI * 2);
-      c.arc(26, -8, 15, 0, Math.PI * 2);
-    },
-    tone('#b91c1c', rim, -0.35),
-    { split: 0 }
-  );
+  // Red-orange clown hair tufts behind ears
+  for (const sx of [-28, 28]) {
+    softPaintedCell(ctx, (c) => c.arc(sx, -8, 16, 0, Math.PI * 2), {
+      baseTop: '#c2410c',
+      baseBottom: '#6b1c06',
+      gradBounds: [sx, -24, sx, 8],
+      rim,
+      outline: INK_ESPRESSO,
+      lineWidth: 2.8,
+    });
+  }
 
-  // White painted face / stitched smiley mask
-  cel(
-    ctx,
-    (c) => {
-      c.ellipse(0, 0, 23, 27, 0, 0, Math.PI * 2);
-    },
-    tone(smiley ? '#f5efe6' : '#e6e8ef', rim, -0.22),
-    { split: 8 }
-  );
+  drawPortraitHead(ctx, {
+    scale: 0.45,
+    jawShape: 'angular',
+    yaw: 0.24,
+    ageFactor: 0.34,
+    expression: smiley ? 'smirk' : 'sorrow',
+    skinBase: smiley ? '#ede7dc' : '#e0ddd5',
+    irisColor: smiley ? '#dc2626' : '#334155',
+    hairColor: '#9a3412',
+    hairStyle: 'baldCap',
+    beardStyle: 'none',
+    warmBounceColor: scene.theme.accentGlow,
+    warmBounceIntensity: 0.3,
+    frame,
+    seed: 602,
+    drawNeck: true,
+  });
 
-  // Red clown nose
-  ctx.fillStyle = '#dc2626';
-  ctx.beginPath();
-  ctx.arc(0, 2, 6, 0, Math.PI * 2);
-  ctx.fill();
+  // Iconic Red Clown Nose
+  softPaintedCell(ctx, (c) => c.arc(7, 2, 6.5, 0, Math.PI * 2), {
+    baseTop: '#ef4444',
+    baseBottom: '#7f1d1d',
+    gradBounds: [7, -4, 7, 8],
+    outline: INK_ESPRESSO,
+    lineWidth: 2,
+  });
 
   if (smiley) {
-    // Glowing maniacal eyes & huge stitched grin mask
-    ctx.save();
-    ctx.fillStyle = '#ff2a2a';
-    ctx.shadowColor = '#ff2a2a';
-    ctx.shadowBlur = 12;
-    ctx.beginPath();
-    ctx.arc(-9, -6, 3.8, 0, Math.PI * 2);
-    ctx.arc(9, -6, 3.8, 0, Math.PI * 2);
-    ctx.fill();
-    ctx.restore();
-    // Stitched wide red smile
+    // Grotesque wide stitched red smile over the mask
     ctx.strokeStyle = '#991b1b';
-    ctx.lineWidth = 4;
+    ctx.lineWidth = 4.2;
     ctx.beginPath();
-    ctx.arc(0, 4, 15, 0.1 * Math.PI, 0.9 * Math.PI);
+    ctx.arc(6, 6, 17, 0.12 * Math.PI, 0.88 * Math.PI);
     ctx.stroke();
-    ctx.strokeStyle = '#18181b';
+    ctx.strokeStyle = INK_ESPRESSO;
     ctx.lineWidth = 1.8;
-    for (let sx = -10; sx <= 10; sx += 5) {
+    for (let sx = -6; sx <= 18; sx += 6) {
       ctx.beginPath();
-      ctx.moveTo(sx, 12);
-      ctx.lineTo(sx, 20);
+      ctx.moveTo(sx, 14);
+      ctx.lineTo(sx, 23);
       ctx.stroke();
     }
   } else {
-    // Weeping clown sad blue tear streaks & downturned mouth
-    ctx.fillStyle = '#38bdf8';
+    // Weeping Clown blue tear streaks under both eyes
+    ctx.fillStyle = 'rgba(56, 189, 248, 0.82)';
     ctx.beginPath();
-    ctx.ellipse(-9, 3, 2.5, 7, 0, 0, Math.PI * 2);
-    ctx.ellipse(9, 3, 2.5, 7, 0, 0, Math.PI * 2);
+    ctx.ellipse(-4, 4, 2.6, 8, 0, 0, Math.PI * 2);
+    ctx.ellipse(16, 4, 2.6, 8, 0, 0, Math.PI * 2);
     ctx.fill();
-    ctx.fillStyle = '#18181b';
-    ctx.beginPath();
-    ctx.arc(-9, -6, 3, 0, Math.PI * 2);
-    ctx.arc(9, -6, 3, 0, Math.PI * 2);
-    ctx.fill();
-    ctx.strokeStyle = '#1e293b';
-    ctx.lineWidth = 2.5;
-    ctx.beginPath();
-    ctx.arc(0, 20, 9, Math.PI * 1.15, Math.PI * 1.85);
-    ctx.stroke();
   }
   ctx.restore();
 
-  // Front arm + weapon/prop
-  const frontHand = drawArm(shFront, arms[2], arms[3], false);
-
+  // Front arm + weapon / drooping rose
+  const frontHand = drawArm(38, arms[2], arms[3], false);
   if (smiley && (pose === 'chainsaw' || pose === 'charge')) {
     drawChainsawRocket(ctx, frontHand[0] - 10, frontHand[1] - 4, lf, rim);
   } else if (pose === 'holdFlower') {
-    // Small drooping rose
     ctx.strokeStyle = '#15803d';
     ctx.lineWidth = 3;
     ctx.beginPath();
     ctx.moveTo(frontHand[0], frontHand[1]);
     ctx.lineTo(frontHand[0] + 16, frontHand[1] - 28);
     ctx.stroke();
-    ctx.fillStyle = '#e11d48';
-    ctx.beginPath();
-    ctx.arc(frontHand[0] + 18, frontHand[1] - 30, 8, 0, Math.PI * 2);
-    ctx.fill();
+    softPaintedCell(ctx, (c) => c.arc(frontHand[0] + 18, frontHand[1] - 30, 8, 0, Math.PI * 2), {
+      baseTop: '#f43f5e',
+      baseBottom: '#881337',
+      gradBounds: [frontHand[0] + 18, frontHand[1] - 38, frontHand[0] + 18, frontHand[1] - 22],
+      outline: INK_ESPRESSO,
+      lineWidth: 2,
+    });
   }
 
   ctx.restore();
